@@ -874,6 +874,25 @@
   .tech-calculator.section-gap{margin-bottom:72px;padding:34px 28px}
 }
 </style>
+<style>
+.bf-compare-frame{background:#071a24;border-radius:17px;padding:4px;max-width:900px;margin:auto;box-shadow:0 6px 20px #071a2414}
+.bf-compare-frame .comparer-container{border-radius:13px;box-shadow:none}
+.bf-compare-frame .comparer-help{color:#fff;text-align:center;font-size:14px;font-weight:600;padding:12px 8px 9px;line-height:1.4}
+.bf-compare-note{font-size:12px;line-height:1.5;color:#52646d;text-align:center;margin:10px 8px 0}
+.bf-order-intro{background:#fff;color:#071a24;border:1px solid #d8e3e7;text-align:center}
+.bf-order-intro .bf-eyebrow{color:#007d8e;display:block;margin-top:12px}
+.bf-order-intro p{color:#52636d}
+.bf-order-shield{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#eaf8fa;color:#008394;margin:auto}
+.bf-order-shield svg,.bf-order-benefits svg,.bf-order-actions svg{width:24px;height:24px;flex-shrink:0}
+.bf-order-benefits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0;padding-bottom:22px;border-bottom:1px solid #e2e8eb}
+.bf-order-benefits span{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#34434a;line-height:1.35}
+.bf-order-benefits svg{color:#008394}
+.bf-order-intro h3{font-size:18px;line-height:1.35;margin:0 0 10px;color:#071a24}
+.bf-order-intro .bf-order-actions{flex-direction:column;max-width:480px;margin:auto}
+.bf-order-intro .bf-order-actions a{flex:auto;width:100%;gap:9px}
+.bf-order-intro .bf-direct-order{background:#167d48;color:#fff}
+.bf-order-intro .bf-order-actions .bf-web-order{background:#fff;color:#071a24;border:1px solid #071a24}
+</style>
 </head>
 <body>
 <!-- HEADER -->
@@ -980,23 +999,24 @@
 <h2 class="comparer-h2">MIRÁ LA DIFERENCIA</h2>
 <p class="comparer-subtitle">Compará el aspecto antes y después de aplicar Blindaflex.</p>
 </div>
-<div class="comparer-container" id="comparer-container">
+<div class="bf-compare-frame"><div class="comparer-container" id="comparer-container">
 <img alt="Antes" class="comparer-img-before" src="assets/images/techo-sin-blindaflex.png"/>
 <div class="comparer-label label-before">SIN BLINDAFLEX</div>
 <img alt="Después" class="comparer-img-after" id="comparer-img-after" src="assets/images/techo-con-blindaflex.png"/>
 <div class="comparer-label label-after">CON BLINDAFLEX</div>
 <div class="comparer-divider" id="comparer-divider">
-<div class="comparer-handle" tabindex="0"><svg viewbox="0 0 24 24"><path d="M15.41 16.59L10.83 12l4.58-4.59L18.59 9 15.59 12l3 3zM8.59 16.59L13.17 12 8.59 7.41 7.17 8.83 10.17 12l-3 3z"></path></svg></div>
+<div class="comparer-handle" tabindex="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
 </div>
 </div>
-<div class="comparer-help">Deslizá para comparar</div>
+<div class="comparer-help">← &nbsp; Deslizá para comparar &nbsp; →</div></div>
+<p class="bf-compare-note">Imágenes ilustrativas del resultado tras una correcta preparación de la superficie y aplicación de Blindaje para Techos.</p>
 </section></div>
 <section class="tech-promo-section section-gap"> <!-- 1. IMAGEN PROMOCIONAL PROTAGONISTA -->
 <div class="promo-image-wrapper loading">
 <img alt="Hasta 20 cuotas con Tarjeta Cordobesa y hasta 15 cuotas sin interés con tarjetas y medios de pago." onerror="this.parentElement.classList.remove('loading'); this.parentElement.classList.add('missing-image');" onload="this.parentElement.classList.remove('loading')" src="assets/images/financiacion-blindaflex-20-y-15-cuotas.png"/>
 </div>
 </section>
-<section class="bf-order-intro" aria-labelledby="bf-order-title"><span class="bf-eyebrow">DIRECTO DE FÁBRICA · CÓRDOBA</span><h2 id="bf-order-title">Hacé tu pedido. Pagá al recibir.</h2><p>No ingresás datos de tarjeta ni pagás online. Coordinamos la entrega y abonás el producto cuando lo recibís.</p><div class="bf-order-actions"><a class="bf-web-order" href="#compra">Ver precios y simular mi pedido</a><a class="bf-direct-order" data-bf-event="whatsapp_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos.%20%C2%BFMe%20pueden%20asesorar%3F" target="_blank" rel="noopener noreferrer">Hacer mi pedido por WhatsApp</a></div></section>
+<section class="bf-order-intro" aria-labelledby="bf-order-title"><div class="bf-order-shield"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11zM9 12l2 2 4-4"/></svg></div><span class="bf-eyebrow">COMPRÁ CON TRANQUILIDAD · DIRECTO DE FÁBRICA</span><h2 id="bf-order-title">Hacé tu pedido. Pagá al recibir.</h2><p>No ingresás datos de tarjeta ni pagás online. Coordinamos la entrega y abonás el producto cuando lo recibís.</p><div class="bf-order-benefits"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="3"/><path d="M3 8h18M16 13h5"/></svg>Sin anticipos</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h13v12H2zM15 9h4l3 4v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>Entrega propia en Córdoba</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg>Pagá al recibir</span></div><h3>¿Preferís hacer tu pedido por WhatsApp?</h3><p>Te asesoramos y ayudamos a realizar tu pedido directamente.</p><div class="bf-order-actions"><a class="bf-direct-order" data-bf-event="whatsapp_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos.%20%C2%BFMe%20pueden%20asesorar%3F" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 1-12 7l-5 2 2-5a8 8 0 1 1 15-4z"/></svg>Hacer mi pedido por WhatsApp</a><a class="bf-web-order" href="#compra">Ver precios y simular mi pedido ↓</a></div></section>
 <a class="bf-app-teaser" href="#aplicadores-asociados"><img class="bf-app-teaser-photo" src="assets/images/aplicacion-techos.webp" alt="" width="1199" height="410" loading="lazy" decoding="async"><span class="bf-app-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="15" height="7" rx="2"/><path d="M18 6h3v7h-9v4"/><rect x="10" y="17" width="4" height="5" rx="1"/></svg></span><span class="bf-app-copy"><strong>¿Necesitás un aplicador?</strong><span>También podemos conectarte con profesionales especializados que trabajan con Blindaflex.</span></span><span class="bf-app-teaser-cta">Consultar por aplicación <span aria-hidden="true">↓</span></span></a>
 <section aria-labelledby="tech-calc-title" class="tech-calculator section-gap">
 <h2 id="tech-calc-title">¿CUÁNTA MEMBRANA NECESITÁS?</h2>
