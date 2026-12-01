@@ -818,6 +818,34 @@
         flex-direction: row;
     }
 }
+
+/* Optimización comercial Blindaflex */
+.bf-order-intro,.bf-more-videos,.bf-brand-block{max-width:900px;margin:0 auto 32px;border-radius:16px;padding:clamp(18px,4vw,32px);background:#fff;border:1px solid #dbe5e9}
+.bf-order-intro{background:#071a24;color:white}.bf-order-intro h2,.bf-brand-block h2,.bf-more-videos h2{font-size:clamp(22px,4vw,30px);line-height:1.2;margin:8px 0 12px;font-weight:900}.bf-order-intro p,.bf-brand-block p,.bf-more-videos p{font-size:16px;line-height:1.55;margin-bottom:14px}.bf-eyebrow{font-size:13px;font-weight:800;letter-spacing:.05em;color:#008394}.bf-order-intro .bf-eyebrow,.bf-brand-block .bf-eyebrow{color:#50d7e7}.bf-order-actions{display:flex;flex-wrap:wrap;gap:12px}.bf-order-actions a,.bf-direct-order,.bf-brand-link{display:flex;align-items:center;justify-content:center;min-height:52px;padding:13px 18px;border-radius:10px;font-size:16px;font-weight:800;text-align:center}.bf-order-actions a{flex:1 1 220px}.bf-direct-order{background:#146c43;color:white}.bf-order-actions .bf-web-order{background:#00afc6;color:#071a24}.bf-order-note{font-size:15px;line-height:1.5;margin:-10px 0 20px;color:#34434a;text-align:center}.bf-cash-highlight{margin-top:12px;border-top:1px solid #b9dce1;padding-top:10px;color:#071a24}.bf-cash-highlight strong{display:block;font-size:clamp(23px,5vw,32px);line-height:1.2}.bf-cash-label{font-size:13px;font-weight:900;color:#007382}.bf-cash-saving{font-size:14px;font-weight:800;color:#007382}.bf-cash-methods{font-size:13px;line-height:1.4}.tech-product-info{align-items:flex-start}.tech-product-info>div{min-width:0;flex:1}.tech-product-tax{font-size:12px;color:#52646d}.bf-pay-benefit{color:#007382;font-size:14px}.bf-pay-option[data-method]:not([data-method="credito"]) .bf-pay-benefit{font-weight:900}.bf-video-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scrollbar-color:#00afc6 #e2e8f0}.bf-video-tile{flex:0 0 clamp(136px,40%,205px);scroll-snap-align:start;position:relative;border:0;background:#071a24;color:white;border-radius:12px;overflow:hidden;cursor:pointer;aspect-ratio:9/16}.bf-video-tile img{width:100%;height:100%;object-fit:cover}.bf-video-tile span{position:absolute;inset:0;display:grid;place-items:center;font-size:36px;text-shadow:0 2px 10px #000}.bf-video-tile b{position:absolute;bottom:0;left:0;right:0;background:#071a24e8;padding:12px;font-size:14px}.bf-video-controls{display:flex;justify-content:flex-end;gap:10px;margin:10px 0}.bf-video-controls button,.bf-video-close{min-width:48px;min-height:48px;border:1px solid #b9dce1;border-radius:10px;background:#f2f6f7;color:#071a24;font-size:24px;cursor:pointer}.bf-video-dialog{position:fixed;inset:0;margin:auto;border:0;border-radius:14px;background:#071a24;color:white;padding:12px;width:min(94vw,420px);max-height:94dvh;overflow:auto;z-index:2000}.bf-video-dialog::backdrop{background:#071a24dc}.bf-video-dialog iframe{display:block;width:100%;height:min(68dvh,650px);border:0;margin:10px 0}.bf-video-dialog a{display:block;text-align:center;text-decoration:underline;padding:10px}.bf-video-close{display:block;margin-left:auto}.bf-brand-block{background:#071a24;color:white}.bf-brand-link{background:#00afc6;color:#071a24;width:fit-content}.bf-brand-block .bf-brand-link{margin-top:16px}.bf-order-end{text-align:center}.bf-order-end .bf-direct-order{margin:12px auto;max-width:440px}.bf-cart-note{font-size:14px;line-height:1.5;margin:0 0 12px;color:#34434a}.bf-order-actions a:focus-visible,.bf-direct-order:focus-visible,.bf-video-tile:focus-visible{outline:3px solid #f65a03;outline-offset:3px}#compra{scroll-margin-top:85px}.cart-total{font-size:17px;gap:8px}.faq-answer{font-size:15px}.faq-question{font-size:16px}
+@media(max-width:380px){.tech-product-info img{width:80px;height:100px}.tech-product-info{gap:9px}.bf-cash-methods{font-size:12px}}
+
+/* Ajuste exclusivo de la etiqueta comercial del producto */
+.tech-product-info{align-items:center;gap:clamp(10px,2.5vw,24px)}
+.tech-product-info > img{align-self:center;width:clamp(96px,37%,250px);height:auto;max-height:300px;object-fit:contain;flex:none}
+@media(max-width:380px){.tech-product-info{gap:9px}.tech-product-info > img{width:35%;min-width:0;height:auto}}
+
+/* Fotografía y composición del bloque de aplicadores */
+#aplicadores-asociados{display:grid;grid-template-columns:minmax(0,1fr);padding:0;gap:0;overflow:hidden;align-items:stretch}
+#aplicadores-asociados .bf-app-photo{display:block;width:100%;height:clamp(150px,33vw,300px);object-fit:cover;object-position:55% 50%;border-radius:0}
+#aplicadores-asociados .bf-app-main-copy{padding:24px 24px 0}
+#aplicadores-asociados h2{margin:16px 0 14px;line-height:1.25}
+#aplicadores-asociados p{margin:0 0 20px;line-height:1.65}
+#aplicadores-asociados .bf-app-main-action{padding:22px 24px 24px;gap:14px}
+#aplicadores-asociados .bf-app-main-action a{padding:16px 12px}
+@media(max-width:480px){#aplicadores-asociados .bf-app-main-copy{padding:20px 18px 0}#aplicadores-asociados .bf-app-main-action{padding:20px 18px 22px}}
+</style>
+
+<style>.bf-modal-nav{display:grid;grid-template-columns:52px minmax(0,1fr) 52px;gap:8px;align-items:center}.bf-modal-nav button{min-height:48px;border:1px solid #00afc6;border-radius:9px;background:#173544;color:white;font-size:30px;cursor:pointer}.bf-modal-nav button:disabled{opacity:.35;cursor:default}#bf-modal-swipe{text-align:center;touch-action:pan-y;user-select:none;padding:8px 0}#bf-modal-swipe strong,#bf-modal-swipe span{display:block}#bf-modal-swipe span{font-size:12px;color:#c5d4da}.bf-video-dialog iframe{height:min(62dvh,650px)}.bf-modal-nav button:focus-visible{outline:3px solid #00afc6;outline-offset:2px}</style>
+<style>
+.bf-app-teaser{display:grid;grid-template-columns:48px minmax(0,1fr);align-items:center;gap:12px;padding:15px;margin:0 0 20px;background:#eaf8fa;border:1px solid #00afc6;border-left:5px solid #00afc6;border-radius:13px;color:#071a24!important;text-decoration:none!important;box-shadow:0 4px 12px rgba(7,26,36,.08);box-sizing:border-box}
+.bf-app-icon{width:48px;height:48px;display:grid;place-items:center;background:#071a24;color:#00afc6;border-radius:10px}.bf-app-icon svg{width:28px;height:28px}.bf-app-copy{display:grid;gap:5px}.bf-app-copy strong{font-size:18px;line-height:1.25;font-weight:850}.bf-app-copy>span{font-size:14px;line-height:1.45;color:#34434a}.bf-app-teaser-cta{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:10px;background:#071a24;color:#fff;border-radius:8px;padding:11px;min-height:44px;box-sizing:border-box;font-size:14px;font-weight:800}.bf-app-teaser-cta span{color:#00afc6;font-size:20px}.bf-app-teaser:hover .bf-app-teaser-cta{background:#173747}.bf-app-teaser:focus-visible,.bf-app-main-action a:focus-visible{outline:3px solid #008fa3;outline-offset:3px}
+.bf-app-main{box-sizing:border-box;width:100%;margin:28px auto 34px;padding:26px;background:#071a24;color:#fff;border-radius:16px;display:grid;gap:20px;scroll-margin-top:110px}.bf-app-kicker{display:flex;align-items:center;gap:8px;color:#00afc6;font-size:12px;font-weight:850;letter-spacing:.06em}.bf-app-kicker svg{width:24px;height:24px}.bf-app-main h2{font-size:clamp(21px,3vw,28px);line-height:1.25;color:#fff;margin:10px 0;text-transform:none;letter-spacing:normal}.bf-app-main p{font-size:15px;line-height:1.55;color:#d7e4e9;margin:0 0 12px}.bf-app-zone{font-size:14px;color:#d7e4e9;font-weight:700}.bf-app-main-action{display:grid;gap:10px;align-content:center}.bf-app-main-action a{display:block;background:#00afc6;color:#071a24!important;text-decoration:none!important;text-align:center;padding:14px 12px;border-radius:9px;font-size:15px;font-weight:850;line-height:1.35}.bf-app-main-action a:hover{background:#38d5e7}.bf-app-main-action small{color:#b5c9d1;font-size:12px;line-height:1.5}
+@media(min-width:850px){.bf-app-main{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;padding:30px;gap:28px}}@media(max-width:480px){.bf-app-main{padding:20px}.bf-app-teaser{padding:12px;gap:10px}}
 </style>
 </head>
 <body>
@@ -834,7 +862,7 @@
 <a href="index.html#confianza">Envíos y pagos</a>
 <a href="#footer">Contacto</a>
 </nav>
-<button aria-label="Ver carrito" class="cart-btn" onclick="appPricing.openCart()">
+<button aria-label="Ver mi pedido" class="cart-btn" onclick="appPricing.openCart()">
 <svg height="28" viewbox="0 0 24 24" width="28"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"></path></svg>
 <span class="cart-count" id="cart-counter">0</span>
 </button>
@@ -915,8 +943,9 @@
 </div>
 </section>
 
+<section class="bf-order-intro" aria-labelledby="bf-order-title"><span class="bf-eyebrow">DIRECTO DE FÁBRICA · CÓRDOBA</span><h2 id="bf-order-title">Hacé tu pedido. Pagá al recibir.</h2><p>No ingresás datos de tarjeta ni pagás online. Coordinamos la entrega y abonás el producto cuando lo recibís.</p><div class="bf-order-actions"><a class="bf-web-order" href="#compra">Ver precios y armar mi pedido</a><a class="bf-direct-order" data-bf-event="whatsapp_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos.%20%C2%BFMe%20pueden%20asesorar%3F" target="_blank" rel="noopener noreferrer">Hacer mi pedido por WhatsApp</a></div></section>
 <!-- Financiación, después de los beneficios -->
-<div class="bf-pa-quick"><a aria-label="Conocer el programa de Pintores Asociados Blindaflex" href="#pintores-asociados">Pintores asociados · Conocé el programa ↓</a></div>
+
 <section class="tech-promo-section section-gap"> <!-- 1. IMAGEN PROMOCIONAL PROTAGONISTA -->
 <div class="promo-image-wrapper loading">
 <img alt="Hasta 20 cuotas con Tarjeta Cordobesa y hasta 15 cuotas sin interés con tarjetas y medios de pago." onerror="this.parentElement.classList.remove('loading'); this.parentElement.classList.add('missing-image');" onload="this.parentElement.classList.remove('loading')" src="assets/images/financiacion-blindaflex-20-y-15-cuotas.png"/>
@@ -954,8 +983,9 @@
 </div>
 <!-- 3. CONFIGURACIÓN DEL PEDIDO (Color y Cantidad) -->
 <section class="buy-config-section">
-<h2 class="buy-title-h2">ARMÁ TU PEDIDO</h2>
-<div class="tech-product-info"><img alt="Blindaje para Techos 20 kg" loading="lazy" src="assets/images/balde-blindaje-techo.png"/><div><div class="tech-product-name">Blindaje para Techos<br/>20 kg</div><div class="tech-price-before-row"><del class="tech-price-before" id="tech-price-before">$210.000</del><span class="tech-price-off">20% OFF</span></div><div class="tech-product-price" id="tech-base-price">$168.000</div><div class="tech-product-tax" id="tech-tax-price">Sin impuestos nacionales: $138.843</div></div></div>
+<h2 class="buy-title-h2">ARMÁ TU PEDIDO</h2><p class="bf-order-note">Solo preparás tu pedido. No se realiza ningún cobro online. Pagás los productos al recibirlos.</p><a class="bf-direct-order" style="margin-bottom:20px" data-bf-event="whatsapp_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos.%20%C2%BFMe%20pueden%20asesorar%3F" target="_blank" rel="noopener noreferrer">¿Preferís pedir directamente por WhatsApp? Tocá acá</a>
+<a class="bf-app-teaser" href="#aplicadores-asociados"><span class="bf-app-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="15" height="7" rx="2"/><path d="M18 6h3v7h-9v4"/><rect x="10" y="17" width="4" height="5" rx="1"/></svg></span><span class="bf-app-copy"><strong>¿Necesitás un aplicador?</strong><span>También podemos conectarte con profesionales especializados que trabajan con Blindaflex.</span></span><span class="bf-app-teaser-cta">Consultar por aplicación <span aria-hidden="true">↓</span></span></a>
+<div class="tech-product-info"><img alt="Blindaje para Techos 20 kg" loading="lazy" src="assets/images/balde.techo.png"/><div><div class="tech-product-name">Blindaje para Techos<br/>20 kg</div><div class="tech-price-before-row"><del class="tech-price-before" id="tech-price-before">$210.000</del><span class="tech-price-off">20% OFF</span></div><div class="tech-product-price" id="tech-base-price">$168.000</div><div class="tech-product-tax" id="tech-tax-price">Sin impuestos nacionales: $138.843</div><div class="bf-cash-highlight"><div class="bf-cash-label">12% OFF · PAGO DE CONTADO</div><strong id="bf-cash-price">$147.840</strong><div class="bf-cash-saving" id="bf-cash-saving">Ahorrás $20.160</div><div class="bf-cash-methods">Efectivo, débito, prepaga o transferencia.</div><div class="tech-product-tax" id="bf-cash-tax">Sin impuestos nacionales: $122.182</div></div></div></div>
 <div class="tech-step-label">PASO 01 — ELEGÍ EL COLOR</div>
 <!-- Color -->
 <div class="config-block">
@@ -1070,13 +1100,13 @@
 </div>
 <div aria-live="polite" class="bf-pay-confirm" hidden="" id="bf-pay-confirm" role="alertdialog"></div>
 <button class="btn-primary" disabled="" id="btn-add-cart" onclick="appPricing.addToCart()">
-                                AGREGAR AL CARRITO
+                                AGREGAR A MI PEDIDO
                             </button>
 <!-- Trust Badges Integrados -->
 <div class="trust-badges-inline">
 <div class="tb-item">
 <svg viewbox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"></path></svg>
-<p>PAGÁS CUANDO RECIBÍS TU PEDIDO<span>Seguridad y confianza garantizada.</span></p>
+<p>PAGÁS CUANDO RECIBÍS TU PEDIDO<span>Sin pagos anticipados por los productos.</span></p>
 </div>
 <div class="tb-item">
 <svg viewbox="0 0 24 24"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"></path></svg>
@@ -1108,6 +1138,9 @@
 <p class="tech-shipping-note">La cobertura y el costo de entrega se confirman según tu dirección.</p>
 <a class="tech-shipping-contact" href="https://wa.me/5493512661626?text=Hola%2C%20estoy%20viendo%20Blindaje%20para%20Techos%20y%20quiero%20consultar%20si%20realizan%20entregas%20en%20mi%20zona." rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 4h16v13H8l-4 3V4z"></path></svg>CONSULTÁ TU ZONA POR WHATSAPP</a>
 </section>
+<section class="bf-app-main" id="aplicadores-asociados" aria-labelledby="bf-app-title"><img class="bf-app-photo" src="assets/images/aplicacion-techos.webp" alt="Aplicación de membrana líquida blanca con rodillo sobre un techo de losa" width="1199" height="410" loading="lazy" decoding="async"><div class="bf-app-main-copy"><div class="bf-app-kicker"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="15" height="7" rx="2"/><path d="M18 6h3v7h-9v4"/><rect x="10" y="17" width="4" height="5" rx="1"/></svg> APLICADORES ASOCIADOS</div><h2 id="bf-app-title">¿Necesitás un profesional para impermeabilizar tu techo?</h2><p>Te conectamos con aplicadores que trabajan con productos Blindaflex para que puedas solicitar una evaluación de tu techo y un presupuesto personalizado.</p><div class="bf-app-zone">Córdoba y alrededores</div></div><div class="bf-app-main-action"><a data-bf-event="whatsapp_application" href="https://wa.me/5493512661626?text=Hola%2C%20quisiera%20solicitar%20una%20cotizaci%C3%B3n%20para%20la%20aplicaci%C3%B3n%20de%20Blindaje%20para%20Techos." target="_blank" rel="noopener noreferrer">Solicitar cotización de aplicación</a><small>Servicio prestado y presupuestado por profesionales. Sujeto a evaluación técnica y disponibilidad.</small></div></section>
+<section class="bf-more-videos" aria-labelledby="bf-more-title"><span class="bf-eyebrow">BLINDAFLEX EN ACCIÓN</span><h2 id="bf-more-title">La protección se demuestra, no se promete.</h2><p>Conocé nuestras demostraciones. Tocá un video para verlo sin salir de la tienda.</p><div class="bf-video-controls"><button type="button" id="bf-more-prev" aria-label="Videos anteriores">‹</button><button type="button" id="bf-more-next" aria-label="Videos siguientes">›</button></div><div class="bf-video-track" id="bf-more-track"><button type="button" class="bf-video-tile" data-video-id="YBNPG2GLb0Y" aria-label="Ver demostración 1"><img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/YBNPG2GLb0Y/hqdefault.jpg" alt=""/><span aria-hidden="true">▶</span><b>Video 1</b></button><button type="button" class="bf-video-tile" data-video-id="dPh75I_W298" aria-label="Ver demostración 2"><img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/dPh75I_W298/hqdefault.jpg" alt=""/><span aria-hidden="true">▶</span><b>Video 2</b></button><button type="button" class="bf-video-tile" data-video-id="bADvzYfvZGc" aria-label="Ver demostración 3"><img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/bADvzYfvZGc/hqdefault.jpg" alt=""/><span aria-hidden="true">▶</span><b>Video 3</b></button><button type="button" class="bf-video-tile" data-video-id="bbMAXtjAhco" aria-label="Ver demostración 4"><img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/bbMAXtjAhco/hqdefault.jpg" alt=""/><span aria-hidden="true">▶</span><b>Video 4</b></button><button type="button" class="bf-video-tile" data-video-id="2TMGRnDKHr8" aria-label="Ver demostración 5"><img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/2TMGRnDKHr8/hqdefault.jpg" alt=""/><span aria-hidden="true">▶</span><b>Video 5</b></button></div></section>
+<section class="bf-brand-block"><span class="bf-eyebrow">CONOCÉ BLINDAFLEX</span><h2>Tecnología al servicio de la protección.</h2><p>Desarrollamos y fabricamos soluciones impermeabilizantes. Conocé nuestra marca, nuestra tecnología y nuestros productos.</p><a class="bf-brand-link" href="https://blindaflex.com/blindaje-para-techos.html" target="_blank" rel="noopener noreferrer">Conocé la tecnología detrás de Blindaje para Techos ↗</a></section>
 <!-- CÓMO COMPRAR Y FAQ -->
 <div class="grid-desktop" style="margin-top:40px;">
 <div>
@@ -1120,7 +1153,7 @@
 </div>
 <div class="step-card">
 <div class="step-num">02</div>
-<div class="step-info"><h4>ENVIÁ TU PEDIDO</h4><p>Pasá por el carrito y enviá tus datos por WhatsApp. Sin tarjetas online.</p></div>
+<div class="step-info"><h4>ENVIÁ TU PEDIDO</h4><p>Enviá tu pedido por WhatsApp desde la tienda o pedinos directamente por chat. Sin pagos online.</p></div>
 </div>
 <div class="step-card">
 <div class="step-num">03</div>
@@ -1145,7 +1178,7 @@
 </div>
 <div class="faq-item">
 <button aria-expanded="false" class="faq-question" onclick="toggleFaq(this)">¿Hacen envíos fuera de Córdoba Capital?</button>
-<div class="faq-answer"><p>Sí, llegamos a localidades cercanas y del interior. El costo de envío para zonas extendidas se cotiza de manera personalizada al confirmar tu pedido por WhatsApp.</p></div>
+<div class="faq-answer"><p>Sí, llegamos a localidades cercanas y del interior. Las zonas extendidas habilitadas tienen un costo de $10.000 por pedido. Para otras localidades, consultanos por WhatsApp.</p></div>
 </div>
 </div>
 </section>
@@ -1153,7 +1186,7 @@
 </div>
 
 </div>
-</main>
+<section class="bf-order-end bf-more-videos"><h2>¿Listo para proteger tu techo?</h2><p>Hacé tu pedido sin pagar por adelantado.</p><a class="bf-direct-order" data-bf-event="whatsapp_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos.%20%C2%BFMe%20pueden%20asesorar%3F" target="_blank" rel="noopener noreferrer">Hacer mi pedido por WhatsApp</a><a href="#compra" style="text-decoration:underline;font-weight:800">Volver a precios y pedido</a></section></main>
 <div class="tech-sticky-bar" id="tech-sticky-bar"><strong>BLINDAJE PARA TECHOS</strong><a href="#compra">VER PRECIOS</a></div>
 <!-- FOOTER -->
 <footer id="footer">
@@ -1189,8 +1222,8 @@
 <button class="close-cart" onclick="appPricing.closeCart()">×</button>
 </div>
 <div class="cart-body" id="cart-body"></div>
-<div class="cart-footer">
-<div class="cart-total"><span>Total a pagar:</span><span id="drawer-total">$0</span></div>
+<div class="cart-footer"><p class="bf-cart-note">No se realizará ningún cobro online. El envío se confirma según tu dirección.</p>
+<div class="cart-total"><span>Total al recibir:</span><span id="drawer-total">$0</span></div>
 <button class="btn-primary" disabled="" id="btn-checkout" onclick="appPricing.goToCheckout()">CONTINUAR CON MI PEDIDO</button>
 <button onclick="appPricing.closeCart()" style="width:100%; text-align:center; background:none; border:none; color:var(--c-texto-light); font-size:13px; font-weight:800; padding:12px 0; margin-top:8px; cursor:pointer;">SEGUIR COMPRANDO</button>
 </div>
@@ -1204,7 +1237,7 @@
 </div>
 <div class="grid-desktop">
 <div class="form-card">
-<h3>¿Dónde enviamos tu pedido?</h3>
+<h3>¿Dónde enviamos tu pedido?</h3><p class="bf-cart-note">Completá tus datos y enviá el mensaje por WhatsApp para coordinar la entrega. No ingresás datos de tarjeta ni pagás ahora.</p>
 <form id="checkout-form" onsubmit="appPricing.submitWhatsApp(event)">
 <div class="form-group"><label>Nombre y Apellido *</label><input class="form-control" id="f-nombre" required="" type="text"/></div>
 <div class="form-group"><label>Teléfono / Celular *</label><input class="form-control" id="f-tel" required="" type="tel"/></div>
@@ -1638,6 +1671,10 @@
             document.getElementById('tech-base-price').textContent = fmtMoney(basePrice);
             document.getElementById('tech-price-before').textContent = fmtMoney(refBefore);
             document.getElementById('tech-tax-price').textContent = 'Sin impuestos nacionales: ' + fmtMoney(taxFree);
+            const cashUnit = round2(basePrice * 0.88);
+            document.getElementById('bf-cash-price').textContent = fmtMoney(cashUnit);
+            document.getElementById('bf-cash-saving').textContent = 'Ahorrás ' + fmtMoney(round2(basePrice - cashUnit));
+            document.getElementById('bf-cash-tax').textContent = 'Sin impuestos nacionales: ' + fmtMoney(Math.round(cashUnit / 1.21));
 
             if (state.payment.method === 'credito') {
                 renderCreditInstallmentOptions(document.getElementById('bf-credit-installments'));
@@ -1789,7 +1826,7 @@
         function validatePaymentSelection() {
             const p = state.payment;
             if (!p.method) {
-                showPayError('Seleccioná cómo querés pagar antes de agregar el producto al carrito.');
+                showPayError('Seleccioná cómo querés pagar antes de agregar el producto a tu pedido.');
                 return false;
             }
             if (p.method === 'credito') {
@@ -1855,7 +1892,7 @@
                 };
                 const confirmBox = document.getElementById('bf-pay-confirm');
                 confirmBox.innerHTML = `
-                    <p>Tu carrito ya tiene seleccionada la modalidad <strong>${describePayment(existingPayment)}</strong>.<br/>¿Querés aplicar <strong>${describePayment(currentPayment)}</strong> a todo el pedido?</p>
+                    <p>Tu pedido ya tiene seleccionada la modalidad <strong>${describePayment(existingPayment)}</strong>.<br/>¿Querés aplicar <strong>${describePayment(currentPayment)}</strong> a todo el pedido?</p>
                     <div class="bf-pay-confirm-actions">
                         <button type="button" class="bf-pay-confirm-btn primary" onclick="appPricing.resolveCartPaymentConflict(true)">Aplicar a todo el pedido</button>
                         <button type="button" class="bf-pay-confirm-btn secondary" onclick="appPricing.resolveCartPaymentConflict(false)">Mantener modalidad anterior</button>
@@ -1944,7 +1981,7 @@
             const totalEl = document.getElementById('drawer-total');
 
             if (items.length === 0) {
-                body.innerHTML = '<div class="cart-empty-message">Tu carrito está vacío.</div>';
+                body.innerHTML = '<div class="cart-empty-message">Tu pedido está vacío.</div>';
                 totalEl.textContent = '$0';
                 return;
             }
@@ -2123,6 +2160,7 @@
             rows.push('Envío: A coordinar según zona de entrega.');
             rows.push('Pago: El importe se abona al recibir los productos.');
 
+            window.bfTrackEvent('whatsapp_checkout');
             window.open('https://wa.me/5493512661626?text=' + encodeURIComponent(rows.join('\n')), '_blank');
         }
 
@@ -2490,5 +2528,21 @@
   addEventListener('scroll',update,{passive:true});addEventListener('resize',update);update();
 })();
 </script>
+<dialog class="bf-video-dialog" id="bf-video-dialog" aria-label="Demostración Blindaflex"><button class="bf-video-close" type="button" aria-label="Cerrar video">×</button><div id="bf-video-player"></div><nav class="bf-modal-nav" aria-label="Navegar entre videos"><button type="button" id="bf-modal-prev" aria-label="Video anterior">‹</button><div id="bf-modal-swipe"><strong id="bf-modal-count" aria-live="polite"></strong><span>Deslizá aquí para cambiar de video</span></div><button type="button" id="bf-modal-next" aria-label="Video siguiente">›</button></nav><a id="bf-video-external" target="_blank" rel="noopener noreferrer">Ver en YouTube si no se reproduce</a></dialog>
+<script>
+window.bfTrackEvent=function(name){window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:name,product:'blindaje_techos'});};
+(function(){const track=document.getElementById('bf-more-track'), dialog=document.getElementById('bf-video-dialog'), player=document.getElementById('bf-video-player');let trigger;
+for(const [id,dir] of [['bf-more-prev',-1],['bf-more-next',1]])document.getElementById(id).addEventListener('click',()=>track.scrollBy({left:dir*track.clientWidth*.8,behavior:'smooth'}));
+const tiles=Array.from(track.querySelectorAll('[data-video-id]'));let current=0;
+const prev=document.getElementById('bf-modal-prev'),next=document.getElementById('bf-modal-next'),swipe=document.getElementById('bf-modal-swipe');
+function showVideo(index){if(index<0||index>=tiles.length)return;current=index;const id=tiles[index].dataset.videoId;const f=document.createElement('iframe');f.title='Demostración Blindaflex '+(index+1);f.src='https://www.youtube-nocookie.com/embed/'+id+'?rel=0&playsinline=1';f.allow='encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';player.replaceChildren(f);document.getElementById('bf-video-external').href='https://www.youtube.com/shorts/'+id;document.getElementById('bf-modal-count').textContent='Video '+(index+1)+' de '+tiles.length;prev.disabled=index===0;next.disabled=index===tiles.length-1;}
+track.addEventListener('click',e=>{const b=e.target.closest('[data-video-id]');if(!b)return;trigger=b;showVideo(tiles.indexOf(b));dialog.showModal();});
+prev.addEventListener('click',()=>showVideo(current-1));next.addEventListener('click',()=>showVideo(current+1));
+dialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();showVideo(current+(e.key==='ArrowLeft'?-1:1));}});
+let start=null;swipe.addEventListener('touchstart',e=>{const t=e.changedTouches[0];start=[t.clientX,t.clientY];},{passive:true});swipe.addEventListener('touchend',e=>{if(!start)return;const t=e.changedTouches[0],dx=t.clientX-start[0],dy=t.clientY-start[1];start=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.3)showVideo(current+(dx<0?1:-1));},{passive:true});swipe.addEventListener('touchcancel',()=>{start=null;});
+dialog.querySelector('button').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{player.replaceChildren();if(trigger)trigger.focus();});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a||!a.href.startsWith('https://wa.me/'))return;window.bfTrackEvent(a.dataset.bfEvent||'whatsapp_assistance');});
+})();
+</script><script>document.querySelector('.bf-app-teaser').addEventListener('click',function(e){var target=document.getElementById('aplicadores-asociados');if(!target)return;e.preventDefault();target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});if(window.bfTrackEvent)window.bfTrackEvent('application_section_open');});</script>
 </body>
 </html>
