@@ -847,6 +847,22 @@
 .bf-app-main{box-sizing:border-box;width:100%;margin:28px auto 34px;padding:26px;background:#071a24;color:#fff;border-radius:16px;display:grid;gap:20px;scroll-margin-top:110px}.bf-app-kicker{display:flex;align-items:center;gap:8px;color:#00afc6;font-size:12px;font-weight:850;letter-spacing:.06em}.bf-app-kicker svg{width:24px;height:24px}.bf-app-main h2{font-size:clamp(21px,3vw,28px);line-height:1.25;color:#fff;margin:10px 0;text-transform:none;letter-spacing:normal}.bf-app-main p{font-size:15px;line-height:1.55;color:#d7e4e9;margin:0 0 12px}.bf-app-zone{font-size:14px;color:#d7e4e9;font-weight:700}.bf-app-main-action{display:grid;gap:10px;align-content:center}.bf-app-main-action a{display:block;background:#00afc6;color:#071a24!important;text-decoration:none!important;text-align:center;padding:14px 12px;border-radius:9px;font-size:15px;font-weight:850;line-height:1.35}.bf-app-main-action a:hover{background:#38d5e7}.bf-app-main-action small{color:#b5c9d1;font-size:12px;line-height:1.5}
 @media(min-width:850px){.bf-app-main{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;padding:30px;gap:28px}}@media(max-width:480px){.bf-app-main{padding:20px}.bf-app-teaser{padding:12px;gap:10px}}
 </style>
+<style>
+/* Ritmo visual del recorrido comercial */
+.tech-comparer-wrap.section-gap,.tech-promo-section.section-gap,.bf-order-intro,.tech-calculator.section-gap,.tech-buy-layout,.bf-more-videos,.bf-brand-block,#aplicadores-asociados{margin-bottom:40px}
+.bf-app-teaser{max-width:900px;margin:0 auto 24px;padding:18px;box-shadow:none}
+.bf-order-intro{padding:24px}.bf-order-intro p{margin-bottom:20px}.bf-order-actions{gap:14px}
+.buy-title-h2{text-transform:none;letter-spacing:0;line-height:1.25;margin-bottom:18px}.bf-order-note{margin:0 0 24px;line-height:1.65}.bf-order-note strong{display:inline-block;margin-top:8px}
+.bf-simple-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;text-align:center;padding:12px 0 4px}.bf-simple-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#eaf8fa;color:#007f91;margin:0 auto 12px}.bf-simple-icon svg{width:25px;height:25px}.bf-simple-steps h3{font-size:15px;color:#071a24;margin-bottom:6px;line-height:1.3}.bf-simple-steps p{font-size:13px;line-height:1.45;color:#34434a}.bf-pa-card#pintores-asociados{max-width:900px!important;margin:32px auto 40px}
+@media(min-width:768px){.tech-comparer-wrap.section-gap,.tech-promo-section.section-gap,.bf-order-intro,.tech-calculator.section-gap,.tech-buy-layout,.bf-more-videos,.bf-brand-block,#aplicadores-asociados{margin-bottom:56px}.bf-app-teaser{margin-bottom:32px;padding:22px}.bf-order-intro{padding:32px}.bf-simple-steps{gap:20px}}
+</style>
+
+<style>
+/* Fotografia integrada exclusivamente en el cartel superior de aplicadores */
+.bf-app-teaser{--teaser-pad:16px;padding:0 var(--teaser-pad) var(--teaser-pad);overflow:hidden;gap:12px}
+.bf-app-teaser-photo{display:block;grid-column:1/-1;width:calc(100% + 2 * var(--teaser-pad));max-width:none;height:clamp(135px,35vw,210px);margin:0 calc(-1 * var(--teaser-pad));object-fit:cover;object-position:55% 50%;border-radius:0}
+@media(min-width:768px){.bf-app-teaser{--teaser-pad:22px}.bf-app-teaser-photo{height:200px}}
+</style>
 </head>
 <body>
 <!-- HEADER -->
@@ -943,14 +959,10 @@
 </div>
 </section>
 
-<section class="bf-order-intro" aria-labelledby="bf-order-title"><span class="bf-eyebrow">DIRECTO DE FÁBRICA · CÓRDOBA</span><h2 id="bf-order-title">Hacé tu pedido. Pagá al recibir.</h2><p>No ingresás datos de tarjeta ni pagás online. Coordinamos la entrega y abonás el producto cuando lo recibís.</p><div class="bf-order-actions"><a class="bf-web-order" href="#compra">Ver precios y armar mi pedido</a><a class="bf-direct-order" data-bf-event="whatsapp_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos.%20%C2%BFMe%20pueden%20asesorar%3F" target="_blank" rel="noopener noreferrer">Hacer mi pedido por WhatsApp</a></div></section>
+
 <!-- Financiación, después de los beneficios -->
 
-<section class="tech-promo-section section-gap"> <!-- 1. IMAGEN PROMOCIONAL PROTAGONISTA -->
-<div class="promo-image-wrapper loading">
-<img alt="Hasta 20 cuotas con Tarjeta Cordobesa y hasta 15 cuotas sin interés con tarjetas y medios de pago." onerror="this.parentElement.classList.remove('loading'); this.parentElement.classList.add('missing-image');" onload="this.parentElement.classList.remove('loading')" src="assets/images/financiacion-blindaflex-20-y-15-cuotas.png"/>
-</div>
-</section>
+
 <!-- Antes y después -->
 <div class="tech-comparer-wrap section-gap"> <section class="comparer-section">
 <div class="comparer-header">
@@ -968,6 +980,13 @@
 </div>
 <div class="comparer-help">Deslizá para comparar</div>
 </section></div>
+<section class="tech-promo-section section-gap"> <!-- 1. IMAGEN PROMOCIONAL PROTAGONISTA -->
+<div class="promo-image-wrapper loading">
+<img alt="Hasta 20 cuotas con Tarjeta Cordobesa y hasta 15 cuotas sin interés con tarjetas y medios de pago." onerror="this.parentElement.classList.remove('loading'); this.parentElement.classList.add('missing-image');" onload="this.parentElement.classList.remove('loading')" src="assets/images/financiacion-blindaflex-20-y-15-cuotas.png"/>
+</div>
+</section>
+<section class="bf-order-intro" aria-labelledby="bf-order-title"><span class="bf-eyebrow">DIRECTO DE FÁBRICA · CÓRDOBA</span><h2 id="bf-order-title">Hacé tu pedido. Pagá al recibir.</h2><p>No ingresás datos de tarjeta ni pagás online. Coordinamos la entrega y abonás el producto cuando lo recibís.</p><div class="bf-order-actions"><a class="bf-web-order" href="#compra">Ver precios y simular mi pedido</a><a class="bf-direct-order" data-bf-event="whatsapp_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos.%20%C2%BFMe%20pueden%20asesorar%3F" target="_blank" rel="noopener noreferrer">Hacer mi pedido por WhatsApp</a></div></section>
+<a class="bf-app-teaser" href="#aplicadores-asociados"><img class="bf-app-teaser-photo" src="assets/images/aplicacion-techos.webp" alt="" width="1199" height="410" loading="lazy" decoding="async"><span class="bf-app-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="15" height="7" rx="2"/><path d="M18 6h3v7h-9v4"/><rect x="10" y="17" width="4" height="5" rx="1"/></svg></span><span class="bf-app-copy"><strong>¿Necesitás un aplicador?</strong><span>También podemos conectarte con profesionales especializados que trabajan con Blindaflex.</span></span><span class="bf-app-teaser-cta">Consultar por aplicación <span aria-hidden="true">↓</span></span></a>
 <section aria-labelledby="tech-calc-title" class="tech-calculator section-gap">
 <h2 id="tech-calc-title">¿CUÁNTA MEMBRANA NECESITÁS?</h2>
 <p>Ingresá los m² de tu techo y calculá cuántos baldes de 20 kg podrías necesitar.</p>
@@ -983,8 +1002,8 @@
 </div>
 <!-- 3. CONFIGURACIÓN DEL PEDIDO (Color y Cantidad) -->
 <section class="buy-config-section">
-<h2 class="buy-title-h2">ARMÁ TU PEDIDO</h2><p class="bf-order-note">Solo preparás tu pedido. No se realiza ningún cobro online. Pagás los productos al recibirlos.</p><a class="bf-direct-order" style="margin-bottom:20px" data-bf-event="whatsapp_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos.%20%C2%BFMe%20pueden%20asesorar%3F" target="_blank" rel="noopener noreferrer">¿Preferís pedir directamente por WhatsApp? Tocá acá</a>
-<a class="bf-app-teaser" href="#aplicadores-asociados"><span class="bf-app-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="15" height="7" rx="2"/><path d="M18 6h3v7h-9v4"/><rect x="10" y="17" width="4" height="5" rx="1"/></svg></span><span class="bf-app-copy"><strong>¿Necesitás un aplicador?</strong><span>También podemos conectarte con profesionales especializados que trabajan con Blindaflex.</span></span><span class="bf-app-teaser-cta">Consultar por aplicación <span aria-hidden="true">↓</span></span></a>
+<h2 class="buy-title-h2">Armá tu pedido o simulá tu presupuesto</h2><p class="bf-order-note">Elegí el color, la cantidad y la modalidad de pago para conocer el costo de los materiales, sin compromiso de compra.<br><strong>Sin cobros online. Pagás al recibir.</strong></p>
+
 <div class="tech-product-info"><img alt="Blindaje para Techos 20 kg" loading="lazy" src="assets/images/balde.techo.png"/><div><div class="tech-product-name">Blindaje para Techos<br/>20 kg</div><div class="tech-price-before-row"><del class="tech-price-before" id="tech-price-before">$210.000</del><span class="tech-price-off">20% OFF</span></div><div class="tech-product-price" id="tech-base-price">$168.000</div><div class="tech-product-tax" id="tech-tax-price">Sin impuestos nacionales: $138.843</div><div class="bf-cash-highlight"><div class="bf-cash-label">12% OFF · PAGO DE CONTADO</div><strong id="bf-cash-price">$147.840</strong><div class="bf-cash-saving" id="bf-cash-saving">Ahorrás $20.160</div><div class="bf-cash-methods">Efectivo, débito, prepaga o transferencia.</div><div class="tech-product-tax" id="bf-cash-tax">Sin impuestos nacionales: $122.182</div></div></div></div>
 <div class="tech-step-label">PASO 01 — ELEGÍ EL COLOR</div>
 <!-- Color -->
@@ -1145,25 +1164,12 @@
 <div class="grid-desktop" style="margin-top:40px;">
 <div>
 <section class="section-gap card" style="background: transparent; border: none; box-shadow: none;">
-<h2 class="block-header-h2" style="text-align: left;">COMPRAR ES MUY FÁCIL</h2>
-<div class="steps-grid">
-<div class="step-card">
-<div class="step-num">01</div>
-<div class="step-info"><h4>ELEGÍ</h4><p>Configurá la modalidad de pago, el color y la cantidad en la web.</p></div>
-</div>
-<div class="step-card">
-<div class="step-num">02</div>
-<div class="step-info"><h4>ENVIÁ TU PEDIDO</h4><p>Enviá tu pedido por WhatsApp desde la tienda o pedinos directamente por chat. Sin pagos online.</p></div>
-</div>
-<div class="step-card">
-<div class="step-num">03</div>
-<div class="step-info"><h4>RECIBÍ Y PAGÁ</h4><p>Coordinamos la entrega. Abonás directamente cuando recibís el producto en tus manos.</p></div>
-</div>
-</div>
+<h2 class="block-header-h2" style="text-align: center;">COMPRAR ES MUY FÁCIL</h2>
+<div class="bf-simple-steps"><div><span class="bf-simple-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2 3h3l3 13h12l2-9H6"/></svg></span><h3>Elegí</h3><p>Prepará tu pedido.</p></div><div><span class="bf-simple-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-3.6-.8L3 21l1.8-4.9A8.5 8.5 0 1 1 21 11.5Z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Confirmá</h3><p>Coordinamos por WhatsApp.</p></div><div><span class="bf-simple-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h12v13H3zM15 10h4l3 4v4h-7"/><circle cx="7" cy="19" r="2"/><circle cx="18" cy="19" r="2"/></svg></span><h3>Recibí y pagá</h3><p>Sin anticipos por los productos.</p></div></div>
 </section>
 </div>
 <div>
-<section aria-labelledby="bf-pa-title" class="bf-pa-card bf-pa-anchor" id="pintores-asociados" style="width:100%;max-width:none;"><div><h2 id="bf-pa-title">¿Sos pintor o aplicador?</h2><p>Tenemos beneficios exclusivos para profesionales como vos.</p></div><a class="bf-pa-cta" href="https://wa.me/5493512661626?text=Hola%2C%20soy%20pintor/aplicador%20y%20me%20interesa%20formar%20parte%20del%20Programa%20de%20Pintores%20Asociados%20Blindaflex.%20Quisiera%20recibir%20m%C3%A1s%20informaci%C3%B3n%20sobre%20c%C3%B3mo%20funciona%20y%20cu%C3%A1les%20son%20los%20beneficios.%20%C2%A1Gracias%21" rel="noopener noreferrer" target="_blank">QUIERO SER PINTOR ASOCIADO</a></section><section class="section-gap card">
+<section class="section-gap card">
 <div style="margin-bottom:16px;">
 <h2 style="font-size: 20px; font-weight: 900; color: var(--c-azul); text-transform: uppercase;">PREGUNTAS FRECUENTES</h2>
 </div>
@@ -1186,7 +1192,9 @@
 </div>
 
 </div>
-<section class="bf-order-end bf-more-videos"><h2>¿Listo para proteger tu techo?</h2><p>Hacé tu pedido sin pagar por adelantado.</p><a class="bf-direct-order" data-bf-event="whatsapp_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos.%20%C2%BFMe%20pueden%20asesorar%3F" target="_blank" rel="noopener noreferrer">Hacer mi pedido por WhatsApp</a><a href="#compra" style="text-decoration:underline;font-weight:800">Volver a precios y pedido</a></section></main>
+<section class="bf-order-end bf-more-videos"><h2>¿Listo para proteger tu techo?</h2><p>Hacé tu pedido sin pagar por adelantado.</p><a class="bf-direct-order" data-bf-event="whatsapp_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos.%20%C2%BFMe%20pueden%20asesorar%3F" target="_blank" rel="noopener noreferrer">Hacer mi pedido por WhatsApp</a><a href="#compra" style="text-decoration:underline;font-weight:800">Volver a precios y pedido</a></section>
+<section aria-labelledby="bf-pa-title" class="bf-pa-card bf-pa-anchor" id="pintores-asociados" style="width:100%;max-width:none;"><div><h2 id="bf-pa-title">¿Sos pintor o aplicador?</h2><p>Tenemos beneficios exclusivos para profesionales como vos.</p></div><a class="bf-pa-cta" href="https://wa.me/5493512661626?text=Hola%2C%20soy%20pintor/aplicador%20y%20me%20interesa%20formar%20parte%20del%20Programa%20de%20Pintores%20Asociados%20Blindaflex.%20Quisiera%20recibir%20m%C3%A1s%20informaci%C3%B3n%20sobre%20c%C3%B3mo%20funciona%20y%20cu%C3%A1les%20son%20los%20beneficios.%20%C2%A1Gracias%21" rel="noopener noreferrer" target="_blank">QUIERO SER PINTOR ASOCIADO</a></section>
+</main>
 <div class="tech-sticky-bar" id="tech-sticky-bar"><strong>BLINDAJE PARA TECHOS</strong><a href="#compra">VER PRECIOS</a></div>
 <!-- FOOTER -->
 <footer id="footer">
