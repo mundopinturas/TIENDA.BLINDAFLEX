@@ -1057,6 +1057,27 @@ html{scroll-behavior:smooth;scroll-padding-top:86px}
 #main-store .bf-offer-cash{background:linear-gradient(180deg,#e7f8fa 0%,#f5fbfc 100%)!important;border:1px solid #b8e5eb!important;border-top:4px solid #00afc6!important}
 #main-store .bf-offer-cash .bf-offer-main,#main-store .bf-offer-cash .bf-offer-main em,#main-store .bf-offer-cash .bf-off-word{color:#008da1!important}
 @media(max-width:480px){#main-store .bf-trust-strip{margin-bottom:26px!important}}
+</style><style>
+/* Resumen de compra restaurado y calculadora compacta */
+#main-store #dynamic-summary{display:block!important;visibility:visible!important;opacity:1!important;min-height:100px;margin:16px 0 14px;padding:20px 18px;background:linear-gradient(145deg,#071a24,#123749);border:1px solid #2c5968;border-radius:15px;color:#fff}
+#main-store #dynamic-summary .ds-title{text-align:center;font-size:17px;line-height:1.35;color:#fff;letter-spacing:.01em;margin-bottom:16px}
+#main-store #dynamic-summary .ds-row{gap:12px;font-size:15px;line-height:1.5;align-items:flex-start}
+#main-store #dynamic-summary .ds-row span{flex:0 0 38%;color:#d3e7ed}
+#main-store #dynamic-summary .ds-row strong{flex:1;text-align:right;color:#fff;overflow-wrap:anywhere}
+#main-store #dynamic-summary .ds-total-box{align-items:center;gap:12px}
+#main-store #dynamic-summary .ds-total-lbl{font-size:15px;color:#d3e7ed}
+#main-store #dynamic-summary .ds-total-val{font-size:clamp(26px,6vw,34px)}
+#main-store .tech-calculator.section-gap{max-width:690px;margin:12px auto 24px!important;padding:19px 18px!important;border-radius:15px}
+#main-store .tech-calculator h2{font-size:clamp(20px,4vw,25px);margin:0 0 6px}
+#main-store .tech-calculator>p{margin:5px auto 8px;font-size:15px;line-height:1.4}
+#main-store .tech-calculator .tech-calc-input{margin:12px 0 10px;padding:12px 14px;border-radius:10px}
+#main-store .tech-calculator .tech-calc-input label{margin-bottom:6px;font-size:15px}
+#main-store .tech-calculator .tech-calc-field input{font-size:20px;padding:7px;width:120px}
+#main-store .tech-calculator .tech-calc-result{padding:11px 12px;gap:2px;border-radius:10px;font-size:15px}
+#main-store .tech-calculator .tech-calc-result strong{font-size:24px}
+#main-store .tech-calculator .tech-calc-buckets{font-size:18px}
+#main-store .tech-calculator .tech-calc-note{margin:9px 0 0;font-size:14px;text-align:center}
+@media(max-width:420px){#main-store #dynamic-summary{padding:16px 12px}#main-store #dynamic-summary .ds-row{font-size:14px;gap:8px}#main-store .tech-calculator.section-gap{padding:16px 12px!important}}
 </style></head>
 <body>
 <!-- HEADER -->
@@ -1270,26 +1291,6 @@ html{scroll-behavior:smooth;scroll-padding-top:86px}
 <div class="tech-calc-input"><label for="calc-area">Superficie a impermeabilizar</label><div class="tech-calc-field"><input id="calc-area" inputmode="decimal" min="1" oninput="appPricing.calculateSurface()" placeholder="Ej.: 40" step="1" type="number"/><span>m²</span></div></div>
 <div aria-live="polite" class="tech-calc-result" id="calc-result">Estimación orientativa: consumo mínimo de 1 kg/m².</div>
 <p class="tech-calc-note">El consumo real depende del estado de la superficie.</p>
-</section><section class="bf-steps-final">
-<h2 class="block-header-h2">COMPRAR ES MUY FÁCIL</h2>
-<div class="bf-simple-steps"><div><span class="bf-simple-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><circle cx="9" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2 3h3l3 13h12l2-9H6"></path></svg></span><h3>Elegí</h3><p>Prepará tu pedido.</p></div><div><span class="bf-simple-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-3.6-.8L3 21l1.8-4.9A8.5 8.5 0 1 1 21 11.5Z"></path><path d="m9 12 2 2 4-4"></path></svg></span><h3>Confirmá</h3><p>Coordinamos por WhatsApp.</p></div><div><span class="bf-simple-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M3 5h12v13H3zM15 10h4l3 4v4h-7"></path><circle cx="7" cy="19" r="2"></circle><circle cx="18" cy="19" r="2"></circle></svg></span><h3>Recibí y pagá</h3><p>Sin anticipos por los productos.</p></div></div>
-</section><section aria-labelledby="tech-shipping-title" class="tech-shipping-section">
-<svg aria-hidden="true" class="tech-shipping-icon" viewbox="0 0 24 24"><path d="M3 6h11v11H3zM14 10h4l3 3v4h-7zM7.5 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM18 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"></path></svg>
-<h2 id="tech-shipping-title">ENVÍOS Y ENTREGAS</h2>
-<p class="tech-shipping-lead">ENTREGA RÁPIDA EN CÓRDOBA</p>
-<p class="tech-shipping-desc">En Córdoba, los pedidos confirmados antes de las 11 h pueden entregarse en el día, según disponibilidad y zona. Los posteriores se programan habitualmente para el día siguiente. Coordinamos franjas horarias.</p>
-<div class="tech-shipping-options">
-<div class="tech-shipping-option">
-<span aria-hidden="true" class="tech-shipping-option-icon"><svg viewbox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3 8 8 11 5-3 8-6 8-11V5z"></path></svg></span>
-<div><strong>ENVÍO GRATIS</strong><p>Córdoba Capital (anillo Circunvalación) y zonas cercanas habilitadas.</p></div>
-</div>
-<div class="tech-shipping-option extended">
-<span aria-hidden="true" class="tech-shipping-option-icon"><svg viewbox="0 0 24 24"><path d="M12 21s7-7 7-12a7 7 0 1 0-14 0c0 5 7 12 7 12z"></path><circle cx="12" cy="9" r="2"></circle></svg></span>
-<div><strong>ZONAS EXTENDIDAS</strong><p>$10.000 por pedido.</p><p>Costo fijo por compra completa, sin importar cantidad.</p></div>
-</div>
-</div>
-<p class="tech-shipping-note">La cobertura y el costo de entrega se confirman según tu dirección.</p>
-<a class="tech-shipping-contact" href="https://wa.me/5493512661626?text=Hola%2C%20estoy%20viendo%20Blindaje%20para%20Techos%20y%20quiero%20consultar%20si%20realizan%20entregas%20en%20mi%20zona." rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 4h16v13H8l-4 3V4z"></path></svg>CONSULTÁ TU ZONA POR WHATSAPP</a>
 </section><div class="tech-comparer-wrap section-gap"> <section class="comparer-section">
 <div class="comparer-header">
 <h2 class="comparer-h2">MIRÁ LA DIFERENCIA</h2>
@@ -1814,7 +1815,8 @@ html{scroll-behavior:smooth;scroll-padding-top:86px}
             const taxFree = Math.round(basePrice / 1.21);
 
             document.getElementById('tech-base-price').textContent = fmtMoney(basePrice);
-            document.getElementById('tech-price-before').textContent = fmtMoney(refBefore);
+            const oldPriceEl = document.getElementById('tech-price-before');
+            if (oldPriceEl) oldPriceEl.textContent = fmtMoney(refBefore);
             document.getElementById('tech-tax-price').textContent = 'Sin impuestos nacionales: ' + fmtMoney(taxFree);
             const cashUnit = round2(basePrice * 0.88);
             document.getElementById('bf-cash-price').textContent = fmtMoney(cashUnit);
