@@ -1078,6 +1078,24 @@ html{scroll-behavior:smooth;scroll-padding-top:86px}
 #main-store .tech-calculator .tech-calc-buckets{font-size:18px}
 #main-store .tech-calculator .tech-calc-note{margin:9px 0 0;font-size:14px;text-align:center}
 @media(max-width:420px){#main-store #dynamic-summary{padding:16px 12px}#main-store #dynamic-summary .ds-row{font-size:14px;gap:8px}#main-store .tech-calculator.section-gap{padding:16px 12px!important}}
+</style><style>
+/* Ajustes de respiración entre secciones y eliminación visual del precio duplicado */
+#main-store .buy-config-section > .tech-product-info {display:none!important}
+/* Cada sección comienza con una separación clara respecto de la anterior. */
+#main-store .tech-buy-layout + .tech-calculator.section-gap {margin-top:46px!important;margin-bottom:0!important}
+#main-store .tech-calculator.section-gap + .tech-comparer-wrap.section-gap {margin-top:52px!important;margin-bottom:0!important}
+#main-store .tech-comparer-wrap.section-gap + .bf-app-main {margin-top:54px!important;margin-bottom:0!important}
+#main-store .bf-app-main + .bf-more-videos {margin-top:56px!important;margin-bottom:0!important}
+#main-store .bf-more-videos + .bf-brand-block {margin-top:56px!important;margin-bottom:0!important}
+#main-store .bf-brand-block + .bf-faq-final {margin-top:56px!important}
+@media(max-width:600px){
+ #main-store .tech-buy-layout + .tech-calculator.section-gap {margin-top:36px!important}
+ #main-store .tech-calculator.section-gap + .tech-comparer-wrap.section-gap {margin-top:42px!important}
+ #main-store .tech-comparer-wrap.section-gap + .bf-app-main {margin-top:44px!important}
+ #main-store .bf-app-main + .bf-more-videos {margin-top:44px!important}
+ #main-store .bf-more-videos + .bf-brand-block {margin-top:44px!important}
+ #main-store .bf-brand-block + .bf-faq-final {margin-top:44px!important}
+}
 </style></head>
 <body>
 <!-- HEADER -->
