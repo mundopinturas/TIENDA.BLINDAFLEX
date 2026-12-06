@@ -1429,6 +1429,13 @@
 .roof-compare{position:relative;max-width:680px;margin:auto;overflow:hidden;border-radius:12px;background:#dbe5e9;isolation:isolate}.roof-compare img{width:100%;height:auto;display:block}.roof-compare .roof-before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(0 calc(100% - var(--split)) 0 0)}.roof-tag{position:absolute;top:10px;padding:5px 9px;border-radius:5px;font-size:12px;font-weight:800;background:#071a24;color:white;pointer-events:none}.roof-tag.before{left:10px}.roof-tag.after{right:10px;background:#00afc6;color:#071a24}.roof-divider{position:absolute;top:0;bottom:0;left:var(--split);width:3px;background:white;transform:translateX(-50%);pointer-events:none}.roof-divider span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:white;color:#071a24;border:2px solid #00afc6;display:grid;place-items:center;font-size:23px;font-weight:800}.roof-compare input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}.roof-compare:focus-within{outline:3px solid #00899c;outline-offset:3px}.compare-hint{text-align:center;font-size:13px;font-weight:600;margin-top:8px}.factory-card img[hidden]{display:none}.factory-body{padding:14px}.factory-body .illustrative-note{font-size:11px}
 @media(min-width:768px){.channel-card{padding:16px 22px}.channel-body{gap:10px 22px}.benefit-head{font-size:15px}.benefit-sub{font-size:13px}.finance-label{font-size:15px}.specs-list{font-size:15px}}
 
+
+/* Primera pantalla comercial */
+.product-hero{padding:12px 0 8px}.product-title{margin-bottom:9px;font-size:clamp(24px,6.6vw,38px)}
+.hero-offer{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);align-items:center;gap:8px;max-width:680px;margin:0 auto 10px}.hero-offer .product-bucket-wrap{margin:0;min-width:0}.hero-offer .product-bucket-wrap img{width:100%;max-width:230px;max-height:155px;object-fit:contain}.hero-offer .price-ticket{width:100%;min-width:0;padding:10px 5px;border-radius:10px}.hero-offer .price-main{font-size:clamp(26px,8.3vw,48px);letter-spacing:-.045em}.hero-offer .price-label{font-size:10px;margin-bottom:5px}.hero-offer .price-sub{font-size:13px;margin-top:5px}.hero-offer .tax-price{font-size:10px;line-height:1.25;margin-top:5px}
+.quick-heading{font-size:19px;line-height:1.2;margin:0 0 8px;font-weight:850}.quick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:680px;margin:auto}.quick-card{min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;padding:9px 6px 7px;border-radius:12px;color:#071a24}.quick-cba{background:#00afc6}.quick-ml{background:#ffe600}.quick-card h3{font-size:clamp(11px,3.5vw,17px);line-height:1.15;font-weight:900;margin:0}.quick-zone{font-size:12px;font-weight:650;margin:2px 0 4px}.quick-finance{display:flex;flex-direction:column;align-items:center;line-height:1.05}.quick-finance span{font-size:11px}.quick-finance strong{font-size:42px;font-weight:900;line-height:1}.quick-finance b{font-size:clamp(10px,3.15vw,14px);line-height:1.15}.quick-note{font-size:10px;line-height:1.2;margin:4px 0}.quick-shipping{font-size:11px;font-weight:650;line-height:1.2;margin:3px 0 7px;flex:1}.quick-buy{display:flex;flex-direction:column;justify-content:center;align-items:center;width:100%;min-height:44px;padding:6px 2px;border-radius:8px;background:#071a24;color:white;font-weight:900;font-size:14px;line-height:1.15;text-decoration:none}.quick-buy span{font-size:10px;font-weight:600;margin-top:2px}.quick-ml .quick-buy{background:#1765c7;color:white}.quick-more{display:inline-block;font-size:12px;font-weight:650;color:#34434a;margin-top:8px;padding:5px}.channels-heading{scroll-margin-top:75px}.card-cordoba .benefit-head svg{color:#075c36;background:#d9f7e4;border-radius:5px;padding:2px;box-sizing:content-box;flex-shrink:0}.card-cordoba .channel-trust-box svg{color:#168a4b}.product-details{margin-top:0}.product-details .product-info{margin:auto}
+@media(min-width:768px){.hero-offer .product-bucket-wrap img{max-height:200px}.quick-card{padding:12px}.quick-finance strong{font-size:50px}.quick-note,.quick-shipping{font-size:13px}.quick-buy{font-size:17px}.quick-buy span{font-size:13px}}
+
 </style>
 </head>
 <body>
@@ -1449,64 +1456,27 @@
             <div class="container">
                 <h1 class="product-title" id="product-heading">Blindaje para Techos</h1>
 
-                <div class="product-bucket-wrap">
+<div class="hero-offer">                <div class="product-bucket-wrap">
                     <img src="assets/images/balde.techo.png" alt="Blindaje para Techos de 20 kg – Blindaflex" fetchpriority="high"/>
-                </div>
+                </div><div class="price-ticket"><span class="price-label">PRECIO FINAL</span><div class="price-main">$168.000</div><p class="price-sub">Balde de 20 kg</p><p class="tax-price">Precio sin impuestos nacionales: $138.842,98</p></div></div>
+<h2 class="quick-heading">Elegí dónde comprar</h2>
+<div class="quick-grid" aria-label="Financiación y compra directa">
+<article class="quick-card quick-cba"><h3>CÓRDOBA CAPITAL</h3><p class="quick-zone">Y alrededores</p><div class="quick-finance"><span>Hasta</span><strong>15</strong><b>CUOTAS SIN INTERÉS</b></div><p class="quick-note">Según tarjeta y banco</p><p class="quick-shipping">Envío gratis en ciudad de Córdoba</p><a class="quick-buy" href="https://wa.me/5493512661626?text=Hola%2C%20estoy%20interesado%20en%20comprar%20Blindaje%20para%20Techos%20de%2020%20kg.%20Quisiera%20consultar%20las%20opciones%20de%20pago%20y%20entrega." target="_blank" rel="noopener noreferrer" data-bf-event="buy_whatsapp_cordoba" data-bf-position="hero">COMPRÁ ACÁ<span>Por WhatsApp</span></a></article>
+<article class="quick-card quick-ml"><h3>RESTO DEL PAÍS</h3><p class="quick-zone">Mercado Libre</p><div class="quick-finance"><span>Hasta</span><strong>9</strong><b>CUOTAS SIN INTERÉS</b></div><p class="quick-note">Según publicación</p><p class="quick-shipping">Envío gratis según publicación</p><a class="quick-buy" href="https://www.mercadolibre.com.ar/membrana-liquida-impermeabilizante-techos-20kg-blindaflex/up/MLAU5969930032?wid=MLA4215477568" target="_blank" rel="noopener noreferrer" data-bf-event="buy_mercadolibre" data-bf-position="hero">COMPRÁ ACÁ<span>Por Mercado Libre</span></a></article></div>
+<a class="quick-more" href="#channels-heading">↓ Conocé todos los beneficios</a>
 
-                <div class="product-info"><div class="product-summary"><p class="product-desc">Membrana líquida impermeabilizante elastomérica 100% acrílica con nanotecnología hidrorrepelente. Forma una película flexible que protege tu techo de las filtraciones y la humedad.</p>
 
-                <div class="features-row" aria-label="Características principales">
-                    <div class="feature-item">
-                        <span class="feature-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
-                        </span>
-                        <span class="feature-label">Hidrorrepelente</span>
-                    </div>
-                    <div class="feature-item">
-                        <span class="feature-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-                        </span>
-                        <span class="feature-label">Resistencia UV</span>
-                    </div>
-                    <div class="feature-item">
-                        <span class="feature-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24"><path d="M4 12h3c2-4 6-4 8 0h5"/><path d="M7 8l-4 4 4 4"/><path d="M17 8l4 4-4 4"/></svg>
-                        </span>
-                        <span class="feature-label">Alta elasticidad</span>
-                    </div>
-                    <div class="feature-item">
-                        <span class="feature-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24"><path d="M3 8h18" stroke-width="2.4"/><path d="M11 8l-2 4 3 3-1 5"/></svg>
-                        </span>
-                        <span class="feature-label">Cubre microfisuras</span>
-                    </div>
-                </div>
-
-                </div><ul class="specs-list" aria-label="Especificaciones técnicas">
-                    <li><span><strong>Presentación:</strong> 20 kg.</span></li>
-                    <li><span><strong>Superficies:</strong> Losa y chapa.</span></li>
-                    <li><span><strong>Colores:</strong> blanco y gris.</span></li>
-                    <li><span><strong>Consumo mínimo recomendado:</strong> 1 kg/m² para el sistema completo.</span></li>
-                    <li><span><strong>Aplicación:</strong> 3 a 4 manos.</span></li>
-                </ul></div>
             </div>
         </section>
 
-        <!-- BLOQUE 3 — PRECIO -->
-        <section class="price-block" aria-label="Precio del producto">
-            <div class="container">
-                <div class="price-ticket"><span class="price-label">PRECIO DEL PRODUCTO</span>
-                <div class="price-main">$168.000</div>
-                <p class="price-sub">Precio final · Presentación de 20 kg</p><p class="tax-price">Precio sin impuestos nacionales: $138.842,98</p></div>
-            </div>
-        </section>
+
 
         <!-- BLOQUE 4 — SELECCIÓN DEL CANAL DE COMPRA -->
         <section class="channels-section" aria-labelledby="channels-heading">
             <div class="container">
                 <h2 class="channels-heading" id="channels-heading">¿Desde dónde nos comprás?</h2>
 
-                <nav class="channel-jumps" aria-label="Elegí tu zona de compra"><a href="#compra-cordoba">Córdoba y alrededores ↓</a><a href="#compra-nacional">Resto del país · Mercado Libre ↓</a></nav><div class="channels-grid">
+                <div class="channels-grid">
                     <!-- BLOQUE IZQUIERDO — CÓRDOBA CAPITAL Y ALREDEDORES -->
                     <article class="channel-card card-cordoba" id="compra-cordoba" aria-labelledby="card-cba-title">
                         <div class="channel-body">
@@ -1640,6 +1610,42 @@
         <div class="info-band">
             <div class="container">
 
+                <section class="info-block product-details" aria-label="Características de Blindaje para Techos">                <div class="product-info"><div class="product-summary"><p class="product-desc">Membrana líquida impermeabilizante elastomérica 100% acrílica con nanotecnología hidrorrepelente. Forma una película flexible que protege tu techo de las filtraciones y la humedad.</p>
+
+                <div class="features-row" aria-label="Características principales">
+                    <div class="feature-item">
+                        <span class="feature-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                        </span>
+                        <span class="feature-label">Hidrorrepelente</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                        </span>
+                        <span class="feature-label">Resistencia UV</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M4 12h3c2-4 6-4 8 0h5"/><path d="M7 8l-4 4 4 4"/><path d="M17 8l4 4-4 4"/></svg>
+                        </span>
+                        <span class="feature-label">Alta elasticidad</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M3 8h18" stroke-width="2.4"/><path d="M11 8l-2 4 3 3-1 5"/></svg>
+                        </span>
+                        <span class="feature-label">Cubre microfisuras</span>
+                    </div>
+                </div>
+
+                </div><ul class="specs-list" aria-label="Especificaciones técnicas">
+                    <li><span><strong>Presentación:</strong> 20 kg.</span></li>
+                    <li><span><strong>Superficies:</strong> Losa y chapa.</span></li>
+                    <li><span><strong>Colores:</strong> blanco y gris.</span></li>
+                    <li><span><strong>Consumo mínimo recomendado:</strong> 1 kg/m² para el sistema completo.</span></li>
+                    <li><span><strong>Aplicación:</strong> 3 a 4 manos.</span></li>
+                </ul></div></section>
                 <!-- BLOQUE 6 — LA PROTECCIÓN SE DEMUESTRA -->
                 <section class="info-block" id="demostracion" aria-labelledby="demo-heading">
                     <h2 class="block-title" id="demo-heading">La protección se demuestra</h2>
@@ -1811,7 +1817,7 @@
             <span class="footer-logo">
                 <img src="assets/images/logo.png" alt="Blindaflex" loading="lazy"/>
             </span>
-            <p class="footer-company">MUNDO PINTURAS SAS</p>
+            <p class="footer-company">BLINDAFLEX</p>
             <p class="footer-origin">Industria Argentina · Córdoba, Argentina</p>
             <div class="footer-links">
                 <a data-bf-event="institutional_click" data-bf-position="footer" href="https://blindaflex.com/" target="_blank" rel="noopener noreferrer">Sitio institucional</a>
