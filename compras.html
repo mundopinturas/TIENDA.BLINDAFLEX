@@ -3,40 +3,98 @@
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0"/>
-    <title>Comprar Blindaje para Techos | Blindaflex</title>
-    <meta name="description" content="Comprá Blindaje para Techos directo de fábrica. Envío gratis y hasta 15 cuotas sin interés en Córdoba y alrededores, o comprá desde todo el país por Mercado Libre."/>
-    <link rel="canonical" href="https://tienda.blindaflex.com/compras.html"/>
+    <title>Blindaje para Techos 20 kg | Membrana Líquida – Blindaflex</title>
+    <meta name="description" content="Blindaje para Techos de 20 kg: membrana líquida impermeabilizante elastomérica 100% acrílica con nanotecnología hidrorrepelente. Precio $168.000. Comprá directo en Córdoba o por Mercado Libre en todo el país."/>
+    <link rel="canonical" href="https://tienda.blindaflex.com/compras"/>
     <meta name="robots" content="index, follow"/>
-    <meta property="og:title" content="Comprar Blindaje para Techos | Blindaflex"/>
-    <meta property="og:description" content="Sellá tu techo con Blindaje para Techos. Elegí tu ubicación para comprar en Córdoba con envío gratis o desde todo el país."/>
-    <meta property="og:type" content="website"/>
-    <meta property="og:url" content="https://tienda.blindaflex.com/compras.html"/>
-    <meta property="og:image" content="https://tienda.blindaflex.com/assets/images/compra.png"/>
+    <meta property="og:title" content="Blindaje para Techos 20 kg | Blindaflex"/>
+    <meta property="og:description" content="Membrana líquida impermeabilizante elastomérica 100% acrílica. Precio final $168.000. Comprá por WhatsApp en Córdoba Capital y alrededores o por Mercado Libre en todo el país."/>
+    <meta property="og:type" content="product"/>
+    <meta property="og:url" content="https://tienda.blindaflex.com/compras"/>
+    <meta property="og:image" content="https://tienda.blindaflex.com/assets/images/balde.techo.png"/>
     <meta name="twitter:card" content="summary_large_image"/>
+
+    <link rel="icon" href="/favicon.ico" sizes="any"/>
+    <link rel="icon" href="/blindaflex-favicon-32.png" sizes="32x32" type="image/png"/>
+    <link rel="apple-touch-icon" href="/blindaflex-favicon-180.png"/>
 
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
 
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org/",
+      "@type": "Product",
+      "name": "Blindaje para Techos",
+      "image": "https://tienda.blindaflex.com/assets/images/balde.techo.png",
+      "description": "Membrana líquida impermeabilizante elastomérica 100% acrílica con nanotecnología hidrorrepelente. Presentación de 20 kg.",
+      "category": "Membrana líquida impermeabilizante para techos",
+      "brand": { "@type": "Brand", "name": "Blindaflex" },
+      "manufacturer": { "@type": "Organization", "name": "MUNDO PINTURAS SAS" },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://tienda.blindaflex.com/compras",
+        "priceCurrency": "ARS",
+        "price": "168000",
+        "itemCondition": "https://schema.org/NewCondition",
+        "availability": "https://schema.org/InStock",
+        "seller": { "@type": "Organization", "name": "Blindaflex" }
+      }
+    }
+    </script>
+
+    <!-- Preparación de medición publicitaria (GA4 y TikTok Pixel) -->
+    <script>
+        window.BF_TRACKING_CONFIG = {
+            ga4Id: '',
+            tiktokPixelId: ''
+        };
+
+        window.dataLayer = window.dataLayer || [];
+        window.bfTrackEvent = function (eventName, params) {
+            var payload = Object.assign({
+                event: eventName,
+                product: 'blindaje_para_techos_20kg',
+                price: 168000,
+                currency: 'ARS'
+            }, params || {});
+
+            try {
+                window.dataLayer.push(payload);
+            } catch (e) {}
+
+            try {
+                if (typeof window.gtag === 'function') {
+                    window.gtag('event', eventName, payload);
+                }
+            } catch (e) {}
+
+            try {
+                if (window.ttq && typeof window.ttq.track === 'function') {
+                    window.ttq.track(eventName, payload);
+                }
+            } catch (e) {}
+        };
+    </script>
+
     <style>
         :root {
             --c-turquesa: #00AFC6;
-            --c-turquesa-dark: #0097ab;
+            --c-turquesa-dark: #00899c;
             --c-azul: #071A24;
-            --c-azul-grad: linear-gradient(135deg, #071A24 0%, #0d2c3d 100%);
             --c-blanco: #FFFFFF;
             --c-gris-claro: #F2F6F7;
-            --c-gris-oscuro: #34434A;
-            --c-gris-borde: #dce5e8;
+            --c-gris-comp: #34434A;
+            --c-gris-borde: #dbe5e9;
+            --c-naranja: #F65A03;
             --c-ml-amarillo: #FFE600;
             --c-ml-azul: #3483FA;
-            --c-ml-azul-hover: #2968c8;
-            --c-ml-marino: #090080;
+            --c-ml-azul-hover: #256ce0;
             --c-wsp: #25D366;
-            --c-wsp-dark: #1da851;
+            --c-wsp-btn: #168a4b;
+            --c-wsp-btn-hover: #11713d;
             --font-main: 'Inter', system-ui, -apple-system, sans-serif;
-            --shadow-sm: 0 4px 14px rgba(7, 26, 36, 0.06);
-            --shadow-md: 0 10px 28px rgba(7, 26, 36, 0.12);
         }
 
         *, *::before, *::after {
@@ -47,17 +105,18 @@
 
         html {
             scroll-behavior: smooth;
+            max-width: 100%;
+            overflow-x: clip;
         }
 
         body {
             font-family: var(--font-main);
-            background-color: var(--c-gris-claro);
-            color: var(--c-gris-oscuro);
+            background-color: var(--c-blanco);
+            color: var(--c-gris-comp);
             line-height: 1.45;
             -webkit-font-smoothing: antialiased;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
+            max-width: 100%;
+            overflow-x: clip;
         }
 
         a {
@@ -65,7 +124,7 @@
             color: inherit;
         }
 
-        img {
+        img, video {
             max-width: 100%;
             display: block;
         }
@@ -74,722 +133,2368 @@
             font-family: inherit;
         }
 
+        .container {
+            width: 100%;
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0 12px;
+        }
+
+        @media (min-width: 480px) {
+            .container {
+                padding: 0 18px;
+            }
+        }
+
         /* =========================================================
-           ENCABEZADO Y MENÚ HAMBURGUESA DISCRETO
+           BLOQUE 1 — ENCABEZADO COMPACTO
            ========================================================= */
         .site-header {
-            background: var(--c-azul-grad);
+            background-color: var(--c-azul);
             color: var(--c-blanco);
-            height: 64px;
+            border-bottom: 2px solid var(--c-turquesa);
             position: sticky;
             top: 0;
             z-index: 100;
-            border-bottom: 2px solid var(--c-turquesa);
-            box-shadow: 0 4px 16px rgba(7, 26, 36, 0.16);
         }
 
         .header-inner {
-            width: 100%;
-            max-width: 720px;
-            height: 100%;
+            max-width: 960px;
             margin: 0 auto;
-            padding: 0 16px;
-            display: grid;
-            grid-template-columns: 44px 1fr 44px;
-            align-items: center;
-        }
-
-        .menu-toggle {
-            width: 44px;
-            height: 44px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            background: transparent;
-            border: 0;
-            color: var(--c-blanco);
-            cursor: pointer;
-            border-radius: 8px;
-            transition: background-color 0.2s ease;
-            -webkit-tap-highlight-color: transparent;
-        }
-
-        .menu-toggle:hover,
-        .menu-toggle:focus-visible {
-            background: rgba(255, 255, 255, 0.1);
-            outline: 2px solid var(--c-turquesa);
-            outline-offset: -2px;
-        }
-
-        .menu-toggle svg {
-            width: 24px;
-            height: 24px;
-            fill: currentColor;
-        }
-
-        .header-logo {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            height: 100%;
-            padding: 6px 0;
-        }
-
-        .header-logo img {
-            height: 46px;
-            width: auto;
-            max-width: 200px;
-            object-fit: contain;
-        }
-
-        /* Menú lateral */
-        .drawer-overlay {
-            position: fixed;
-            inset: 0;
-            background: rgba(7, 26, 36, 0.78);
-            backdrop-filter: blur(2px);
-            z-index: 1000;
-            opacity: 0;
-            visibility: hidden;
-            transition: opacity 0.25s ease, visibility 0.25s ease;
-        }
-
-        .drawer-overlay.is-open {
-            opacity: 1;
-            visibility: visible;
-        }
-
-        .nav-drawer {
-            position: fixed;
-            top: 0;
-            left: -100%;
-            width: 84%;
-            max-width: 320px;
-            height: 100%;
-            background: var(--c-azul);
-            color: var(--c-blanco);
-            z-index: 1001;
-            transition: left 0.28s ease;
-            display: flex;
-            flex-direction: column;
-            overflow-y: auto;
-            box-shadow: 8px 0 28px rgba(0, 0, 0, 0.25);
-        }
-
-        .nav-drawer.is-open {
-            left: 0;
-        }
-
-        .drawer-header {
+            padding: 8px 14px;
+            min-height: 52px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            padding: 18px 20px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            gap: 12px;
         }
 
-        .drawer-header img {
-            height: 32px;
-            width: auto;
-        }
-
-        .drawer-close {
-            width: 40px;
-            height: 40px;
+        .header-logo {
             display: inline-flex;
             align-items: center;
-            justify-content: center;
-            background: transparent;
-            border: 0;
-            color: var(--c-blanco);
-            font-size: 28px;
-            line-height: 1;
-            cursor: pointer;
-            border-radius: 8px;
+            flex-shrink: 0;
         }
 
-        .drawer-close:focus-visible {
-            outline: 2px solid var(--c-turquesa);
+        .header-logo img {
+            height: 32px;
+            width: auto;
+            max-width: 150px;
+            object-fit: contain;
         }
 
-        .drawer-nav {
-            padding: 18px 20px 28px;
-            display: flex;
-            flex-direction: column;
-            gap: 2px;
-        }
-
-        .drawer-link {
-            display: block;
-            padding: 13px 0;
-            font-size: 14px;
+        .header-tagline {
+            font-size: 10px;
             font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.02em;
-            color: var(--c-blanco);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            letter-spacing: 0.08em;
+            color: rgba(255, 255, 255, 0.78);
+            text-align: right;
+            line-height: 1.2;
         }
 
-        .drawer-link:hover,
-        .drawer-link:focus-visible {
-            color: var(--c-turquesa);
-        }
-
-        .drawer-group-label {
-            font-size: 13px;
-            font-weight: 800;
-            color: var(--c-turquesa);
-            letter-spacing: 0.04em;
-            padding: 16px 0 6px;
-            text-transform: uppercase;
-        }
-
-        .drawer-sublist {
-            display: flex;
-            flex-direction: column;
-            padding: 0 0 10px 12px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-        }
-
-        .drawer-sublist a {
-            display: block;
-            padding: 9px 0;
-            font-size: 14px;
-            font-weight: 600;
-            color: rgba(255, 255, 255, 0.82);
-        }
-
-        .drawer-sublist a:hover,
-        .drawer-sublist a:focus-visible {
-            color: var(--c-blanco);
+        @media (min-width: 480px) {
+            .header-logo img {
+                height: 36px;
+            }
+            .header-tagline {
+                font-size: 11px;
+            }
         }
 
         /* =========================================================
-           CONTENIDO PRINCIPAL
+           BLOQUE 2 — PRESENTACIÓN DEL PRODUCTO
            ========================================================= */
-        main {
-            flex: 1;
-            width: 100%;
+        .product-hero {
+            padding: 18px 0 10px;
+            text-align: center;
+            background-color: var(--c-blanco);
+        }
+
+        .product-title {
+            font-size: clamp(26px, 6.8vw, 38px);
+            font-weight: 900;
+            color: var(--c-azul);
+            line-height: 1.12;
+            letter-spacing: -0.025em;
+            margin-bottom: 14px;
+        }
+
+        .product-bucket-wrap {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 14px;
+        }
+
+        .product-bucket-wrap img {
+            width: auto;
+            max-width: min(74%, 250px);
+            max-height: 205px;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .product-desc {
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--c-gris-comp);
+            line-height: 1.5;
+            max-width: 660px;
+            margin: 0 auto 16px;
+        }
+
+        .features-row {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 6px;
             max-width: 680px;
+            margin: 0 auto 16px;
+            padding: 10px 4px;
+            border-top: 1px solid var(--c-gris-borde);
+            border-bottom: 1px solid var(--c-gris-borde);
+        }
+
+        .feature-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            text-align: center;
+            min-width: 0;
+        }
+
+        .feature-icon {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background-color: var(--c-gris-claro);
+            color: var(--c-turquesa-dark);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .feature-icon svg {
+            width: 18px;
+            height: 18px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .feature-label {
+            font-size: clamp(10.5px, 2.7vw, 13px);
+            font-weight: 700;
+            color: var(--c-azul);
+            line-height: 1.2;
+            overflow-wrap: break-word;
+        }
+
+        .specs-list {
+            max-width: 580px;
             margin: 0 auto;
-            padding: 18px 16px 40px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 14px;
+            font-size: 14px;
+            line-height: 1.45;
+            color: var(--c-gris-comp);
         }
 
-        /* Imagen promocional principal */
-        .promo-hero {
+        .specs-list li {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .specs-list li::before {
+            content: "";
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: var(--c-turquesa);
+            flex-shrink: 0;
+        }
+
+        .specs-list strong {
+            color: var(--c-azul);
+            font-weight: 700;
+        }
+
+        /* =========================================================
+           BLOQUE 3 — PRECIO (SIN TARJETA COMERCIAL)
+           ========================================================= */
+        .price-block {
+            padding: 20px 0 22px;
+            text-align: center;
+            background-color: var(--c-blanco);
+        }
+
+        .price-main {
+            font-size: clamp(40px, 11.5vw, 58px);
+            font-weight: 900;
+            color: var(--c-azul);
+            line-height: 1;
+            letter-spacing: -0.03em;
+            white-space: nowrap;
+        }
+
+        .price-sub {
+            margin-top: 8px;
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--c-gris-comp);
+        }
+
+        /* =========================================================
+           BLOQUE 4 — SELECCIÓN DEL CANAL DE COMPRA (SIEMPRE 2 COLUMNAS)
+           ========================================================= */
+        .channels-section {
+            padding: 6px 0 28px;
+            background-color: var(--c-blanco);
+        }
+
+        .channels-heading {
+            font-size: clamp(21px, 5.5vw, 29px);
+            font-weight: 900;
+            color: var(--c-azul);
+            text-align: center;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+
+        .channels-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 8px;
+            align-items: stretch;
+        }
+
+        @media (min-width: 480px) {
+            .channels-grid {
+                gap: 14px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .channels-grid {
+                gap: 20px;
+            }
+        }
+
+        .channel-card {
+            min-width: 0;
+            border-radius: 14px;
+            padding: 13px 9px 12px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: center;
+        }
+
+        @media (min-width: 420px) {
+            .channel-card {
+                padding: 16px 12px 14px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .channel-card {
+                border-radius: 18px;
+                padding: 24px 22px 22px;
+            }
+        }
+
+        .channel-body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            flex: 1 1 auto;
+            min-width: 0;
+        }
+
+        .channel-geo {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 3px;
+            margin-bottom: 6px;
+        }
+
+        .channel-geo-title {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            font-size: clamp(13px, 3.7vw, 20px);
+            font-weight: 900;
+            line-height: 1.15;
+            letter-spacing: -0.015em;
+            color: var(--c-azul);
+        }
+
+        .channel-geo-title svg {
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2.3;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .channel-geo-sub {
+            font-size: clamp(12px, 3.2vw, 15px);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .channel-kicker {
+            font-size: clamp(11px, 2.9vw, 14px);
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 8px;
+        }
+
+        /* Financiación equivalente (15 vs 9) */
+        .channel-finance {
             width: 100%;
-            border-radius: 18px;
-            overflow: hidden;
-            background: var(--c-blanco);
-            border: 1px solid var(--c-gris-borde);
-            box-shadow: var(--shadow-sm);
-            margin-bottom: 26px;
+            padding: 8px 4px;
+            margin-bottom: 10px;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
 
-        .promo-hero img {
+        .finance-prefix {
+            font-size: clamp(11px, 2.9vw, 14px);
+            font-weight: 700;
+            line-height: 1.15;
+        }
+
+        .finance-number {
+            font-size: clamp(38px, 10.5vw, 56px);
+            font-weight: 900;
+            line-height: 0.96;
+            letter-spacing: -0.04em;
+            margin: 2px 0;
+        }
+
+        .finance-label {
+            font-size: clamp(11px, 3vw, 15px);
+            font-weight: 900;
+            line-height: 1.18;
+        }
+
+        .finance-note {
+            font-size: clamp(10.5px, 2.6vw, 12px);
+            font-weight: 600;
+            line-height: 1.25;
+            margin-top: 3px;
+        }
+
+        /* Lista de beneficios en ambos bloques */
+        .channel-benefits {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+
+        .channel-benefit {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2px;
+        }
+
+        .benefit-head {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            font-size: clamp(11.5px, 3.1vw, 15px);
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .benefit-head svg {
+            width: 15px;
+            height: 15px;
+            flex-shrink: 0;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2.2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .benefit-sub {
+            font-size: clamp(10.5px, 2.7vw, 13px);
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        /* Bloque interno destacado blanco equivalente en ambas columnas */
+        .channel-trust-box {
+            width: 100%;
+            background-color: var(--c-blanco);
+            color: var(--c-azul);
+            border-radius: 9px;
+            padding: 8px 6px;
+            margin-top: auto;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            font-size: clamp(11px, 2.9vw, 14px);
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .channel-trust-box svg {
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2.2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        /* Colores específicos: Bloque Córdoba */
+        .card-cordoba {
+            background-color: var(--c-turquesa);
+            color: var(--c-azul);
+            border: 1px solid #009cb1;
+        }
+
+        .card-cordoba .channel-geo-sub {
+            color: var(--c-blanco);
+        }
+
+        .card-cordoba .channel-kicker {
+            color: var(--c-azul);
+        }
+
+        .card-cordoba .channel-finance {
+            background-color: rgba(255, 255, 255, 0.22);
+            color: var(--c-azul);
+        }
+
+        .card-cordoba .benefit-priority {
+            background-color: rgba(7, 26, 36, 0.1);
+            border-radius: 8px;
+            padding: 6px 5px;
+        }
+
+        .card-cordoba .channel-trust-box svg {
+            color: var(--c-turquesa-dark);
+        }
+
+        /* Colores específicos: Bloque Mercado Libre */
+        .card-ml {
+            background-color: var(--c-ml-amarillo);
+            color: var(--c-azul);
+            border: 1px solid #ebd300;
+        }
+
+        .card-ml .channel-geo-sub {
+            color: var(--c-gris-comp);
+        }
+
+        .ml-logo-wrap {
+            background-color: var(--c-blanco);
+            border-radius: 10px;
+            padding: 7px 10px;
+            margin-bottom: 10px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            max-width: 100%;
+        }
+
+        .ml-logo-wrap img {
+            width: clamp(92px, 26vw, 152px);
+            height: auto;
+            object-fit: contain;
+        }
+
+        .card-ml .channel-finance {
+            background-color: rgba(255, 255, 255, 0.45);
+            color: var(--c-azul);
+        }
+
+        .card-ml .channel-trust-box svg {
+            color: var(--c-ml-azul);
+        }
+
+        .ml-disclaimer {
+            font-size: clamp(10px, 2.5vw, 12px);
+            font-weight: 500;
+            line-height: 1.3;
+            color: var(--c-gris-comp);
+            margin-bottom: 10px;
+        }
+
+        /* Botones de compra alineados inferiormente */
+        .channel-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 3px;
+            width: 100%;
+            min-height: 54px;
+            padding: 10px 6px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.15s ease, background-color 0.15s ease;
+        }
+
+        .channel-btn:active {
+            transform: translateY(1px);
+        }
+
+        .channel-btn:focus-visible {
+            outline: 3px solid var(--c-naranja);
+            outline-offset: 2px;
+        }
+
+        .btn-main-row {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            font-size: clamp(13px, 3.6vw, 17px);
+            font-weight: 900;
+            line-height: 1.15;
+            letter-spacing: 0.01em;
+        }
+
+        .btn-main-row svg {
+            width: 17px;
+            height: 17px;
+            flex-shrink: 0;
+        }
+
+        .btn-sub-row {
+            font-size: clamp(10px, 2.6vw, 13px);
+            font-weight: 600;
+            line-height: 1.2;
+            opacity: 0.94;
+        }
+
+        .btn-buy-cordoba {
+            background-color: var(--c-azul);
+            color: var(--c-blanco);
+        }
+
+        .btn-buy-cordoba:hover {
+            background-color: #0e2c3c;
+        }
+
+        .btn-buy-ml {
+            background-color: var(--c-ml-azul);
+            color: var(--c-blanco);
+        }
+
+        .btn-buy-ml:hover {
+            background-color: var(--c-ml-azul-hover);
+        }
+
+        /* =========================================================
+           BLOQUE 5 — CONTACTO DIRECTO
+           ========================================================= */
+        .contact-section {
+            padding: 12px 0 32px;
+            background-color: var(--c-blanco);
+            text-align: center;
+        }
+
+        .contact-heading {
+            font-size: clamp(20px, 5vw, 26px);
+            font-weight: 900;
+            color: var(--c-azul);
+            margin-bottom: 14px;
+            line-height: 1.2;
+        }
+
+        .btn-contact-wa {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 2px;
+            width: 100%;
+            min-height: 58px;
+            padding: 12px 16px;
+            border-radius: 12px;
+            background-color: var(--c-wsp-btn);
+            color: var(--c-blanco);
+            transition: background-color 0.15s ease;
+        }
+
+        .btn-contact-wa:hover {
+            background-color: var(--c-wsp-btn-hover);
+        }
+
+        .btn-contact-wa:focus-visible {
+            outline: 3px solid var(--c-azul);
+            outline-offset: 2px;
+        }
+
+        .btn-contact-wa-top {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-size: 17px;
+            font-weight: 900;
+        }
+
+        .btn-contact-wa-top svg {
+            width: 21px;
+            height: 21px;
+            fill: currentColor;
+            flex-shrink: 0;
+        }
+
+        .btn-contact-wa-sub {
+            font-size: 13px;
+            font-weight: 600;
+            opacity: 0.95;
+        }
+
+        .scroll-cue {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            margin-top: 22px;
+            padding: 6px 12px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--c-gris-comp);
+        }
+
+        .scroll-cue:hover {
+            color: var(--c-azul);
+        }
+
+        /* =========================================================
+           SEPARACIÓN NIVEL 2 — INFORMACIÓN Y CONFIANZA
+           ========================================================= */
+        .info-band {
+            background-color: var(--c-gris-claro);
+            padding: 32px 0 36px;
+            border-top: 1px solid var(--c-gris-borde);
+        }
+
+        .info-block {
+            margin-bottom: 42px;
+        }
+
+        .info-block:last-child {
+            margin-bottom: 0;
+        }
+
+        .block-title {
+            font-size: clamp(22px, 5.4vw, 28px);
+            font-weight: 900;
+            color: var(--c-azul);
+            text-align: center;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+
+        /* =========================================================
+           BLOQUE 6 — CARRUSEL COMPACTO DE VIDEOS (9:16 + PEEK + FULLSCREEN)
+           ========================================================= */
+        .bf-vcarousel-wrap {
+            max-width: 460px;
+            margin: 0 auto;
+        }
+
+        .bf-c-stage {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 9 / 11.2;
+            overflow: hidden;
+            touch-action: pan-y;
+        }
+
+        .bf-c-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 68%;
+            height: 100%;
+            border-radius: 14px;
+            overflow: hidden;
+            background-color: var(--c-azul);
+            will-change: transform;
+            cursor: pointer;
+        }
+
+        .bf-c-slide video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            background-color: var(--c-azul);
+            pointer-events: none;
+        }
+
+        .bf-c-slide:not(.is-active)::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(7, 26, 36, 0.25);
+            pointer-events: none;
+        }
+
+        .bf-c-controls {
+            position: absolute;
+            right: 8px;
+            bottom: 8px;
+            left: 8px;
+            z-index: 4;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.2s ease;
+        }
+
+        .bf-c-slide.is-active .bf-c-controls {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .bf-c-ctrl-group {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .bf-c-ctrl {
+            height: 36px;
+            min-width: 36px;
+            padding: 0 10px;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.45);
+            background: rgba(7, 26, 36, 0.72);
+            color: var(--c-blanco);
+            font-size: 12px;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            cursor: pointer;
+            backdrop-filter: blur(4px);
+        }
+
+        .bf-c-ctrl:focus-visible {
+            outline: 2px solid var(--c-turquesa);
+            outline-offset: 2px;
+        }
+
+        .bf-c-center-play {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 3;
+            width: 54px;
+            height: 54px;
+            border-radius: 50%;
+            border: 1.5px solid rgba(255, 255, 255, 0.75);
+            background: rgba(7, 26, 36, 0.68);
+            color: var(--c-blanco);
+            font-size: 20px;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            pointer-events: none;
+        }
+
+        .bf-c-slide.is-active.is-paused .bf-c-center-play {
+            display: flex;
+        }
+
+        .bf-c-footer {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            margin-top: 12px;
+        }
+
+        .bf-c-arrow {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            border: 1px solid var(--c-gris-borde);
+            background: var(--c-blanco);
+            color: var(--c-azul);
+            font-size: 20px;
+            font-weight: 700;
+            line-height: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .bf-c-dots {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+        }
+
+        .bf-c-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 999px;
+            border: 0;
+            padding: 0;
+            background: #b7c8ce;
+            cursor: pointer;
+            transition: width 0.2s ease, background-color 0.2s ease;
+        }
+
+        .bf-c-dot.is-selected {
+            width: 22px;
+            background: var(--c-turquesa);
+        }
+
+        /* Visor de pantalla completa propio */
+        .bf-vfs[hidden] {
+            display: none !important;
+        }
+
+        .bf-vfs {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background-color: #051118;
+            color: var(--c-blanco);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 12px;
+        }
+
+        .bf-vfs-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            z-index: 3;
+        }
+
+        .bf-vfs-counter {
+            font-size: 13px;
+            font-weight: 700;
+            color: rgba(255, 255, 255, 0.85);
+            padding: 6px 10px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.12);
+        }
+
+        .bf-vfs-close {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            background: rgba(7, 26, 36, 0.85);
+            color: var(--c-blanco);
+            font-size: 26px;
+            line-height: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .bf-vfs-stage {
+            position: relative;
+            flex: 1 1 auto;
+            min-height: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 8px 0;
+            touch-action: pan-y;
+        }
+
+        .bf-vfs-stage video {
+            width: 100%;
+            height: 100%;
+            max-width: 450px;
+            max-height: 100%;
+            object-fit: contain;
+            border-radius: 12px;
+            background: #000;
+        }
+
+        .bf-vfs-pause-badge {
+            position: absolute;
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background: rgba(7, 26, 36, 0.72);
+            border: 1.5px solid rgba(255, 255, 255, 0.7);
+            color: var(--c-blanco);
+            font-size: 24px;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            pointer-events: none;
+        }
+
+        .bf-vfs.is-paused .bf-vfs-pause-badge {
+            display: flex;
+        }
+
+        .bf-vfs-bottom {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            z-index: 3;
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+
+        .bf-vfs-btn {
+            min-height: 42px;
+            padding: 8px 14px;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            background: rgba(255, 255, 255, 0.12);
+            color: var(--c-blanco);
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        /* =========================================================
+           BLOQUE 7 — MIRÁ LA DIFERENCIA (ANTES | DESPUÉS EN PARALELO)
+           ========================================================= */
+        .compare-header-bar {
+            text-align: center;
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--c-azul);
+            letter-spacing: 0.06em;
+            margin-bottom: 12px;
+        }
+
+        .compare-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+            max-width: 780px;
+            margin: 0 auto;
+        }
+
+        .compare-figure {
+            background: var(--c-blanco);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--c-gris-borde);
+        }
+
+        .compare-figure img {
             width: 100%;
             height: auto;
             display: block;
         }
 
-        /* Selector de ubicación */
-        .location-section {
-            margin-bottom: 24px;
-        }
-
-        .section-title {
-            font-size: clamp(22px, 5vw, 28px);
+        .compare-caption {
+            padding: 8px 10px;
+            text-align: center;
+            font-size: 13px;
             font-weight: 900;
+            letter-spacing: 0.04em;
             color: var(--c-azul);
-            text-align: center;
-            line-height: 1.2;
-            letter-spacing: -0.02em;
-            margin-bottom: 18px;
+            background-color: var(--c-blanco);
         }
 
-        .cards-stack {
-            display: flex;
-            flex-direction: column;
-            gap: 18px;
-        }
-
-        /* Tarjeta base */
-        .channel-card {
-            border-radius: 18px;
-            padding: 24px 20px;
-            box-shadow: var(--shadow-md);
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-        }
-
-        .channel-card-top {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-
-        .channel-title {
-            font-size: clamp(21px, 4.8vw, 25px);
-            font-weight: 900;
-            line-height: 1.2;
-            letter-spacing: -0.015em;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .channel-title svg {
-            width: 24px;
-            height: 24px;
-            flex: none;
-        }
-
-        .cta-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            width: 100%;
-            min-height: 54px;
-            padding: 15px 20px;
-            border-radius: 12px;
-            font-size: 16px;
-            font-weight: 800;
-            text-align: center;
-            line-height: 1.2;
-            transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
-            -webkit-tap-highlight-color: transparent;
-        }
-
-        .cta-btn:active {
-            transform: translateY(1px);
-        }
-
-        .cta-btn:focus-visible {
-            outline: 3px solid var(--c-azul);
-            outline-offset: 2px;
-        }
-
-        /* =========================================================
-           TARJETA 1: CÓRDOBA Y ALREDEDORES
-           ========================================================= */
-        .card-cordoba {
+        .compare-caption.after {
             background-color: var(--c-turquesa);
-            color: var(--c-blanco);
+            color: var(--c-azul);
         }
 
-        .card-cordoba .channel-title svg {
-            fill: none;
-            stroke: var(--c-blanco);
-            stroke-width: 2.2;
-            stroke-linecap: round;
-            stroke-linejoin: round;
-        }
-
-        .financing-highlight {
-            display: inline-flex;
-            align-items: center;
-            align-self: flex-start;
-            gap: 8px;
-            background: rgba(7, 26, 36, 0.22);
-            border: 1.5px solid rgba(255, 255, 255, 0.55);
-            color: var(--c-blanco);
-            font-size: 16px;
-            font-weight: 900;
-            padding: 9px 14px;
-            border-radius: 10px;
-            letter-spacing: -0.01em;
-        }
-
-        .financing-highlight svg {
-            width: 20px;
-            height: 20px;
-            fill: none;
-            stroke: var(--c-blanco);
-            stroke-width: 2.2;
-            stroke-linecap: round;
-            stroke-linejoin: round;
-            flex: none;
-        }
-
-        .cordoba-perks {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-        }
-
-        .cordoba-perks li {
-            display: flex;
-            align-items: center;
-            gap: 9px;
-            font-size: 15px;
-            font-weight: 700;
-            color: var(--c-blanco);
-        }
-
-        .cordoba-perks svg {
-            width: 19px;
-            height: 19px;
-            fill: none;
-            stroke: var(--c-blanco);
-            stroke-width: 2.4;
-            stroke-linecap: round;
-            stroke-linejoin: round;
-            flex: none;
-        }
-
-        .btn-cordoba {
-            background-color: var(--c-azul);
-            color: var(--c-blanco);
-            box-shadow: 0 6px 16px rgba(7, 26, 36, 0.25);
-        }
-
-        .btn-cordoba:hover {
-            background-color: #0c2938;
-        }
-
-        .btn-cordoba:focus-visible {
-            outline-color: var(--c-blanco);
+        .illustrative-note {
+            text-align: center;
+            font-size: 12px;
+            color: var(--c-gris-comp);
+            margin-top: 10px;
+            line-height: 1.45;
         }
 
         /* =========================================================
-           TARJETA 2: RESTO DEL PAÍS (MERCADO LIBRE)
+           BLOQUE 8 — SOMOS FABRICANTES
            ========================================================= */
-        .card-mercadolibre {
-            background-color: var(--c-ml-amarillo);
-            color: var(--c-azul);
-            border: 1px solid rgba(7, 26, 36, 0.08);
+        .factory-card {
+            max-width: 780px;
+            margin: 0 auto;
+            background: var(--c-blanco);
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid var(--c-gris-borde);
         }
 
-        .ml-header-row {
+        .factory-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .factory-body {
+            padding: 18px 16px;
+            text-align: center;
+        }
+
+        .factory-body p {
+            font-size: 15px;
+            line-height: 1.55;
+            color: var(--c-gris-comp);
+        }
+
+        /* =========================================================
+           BLOQUE 9 — PREGUNTAS FRECUENTES (ACORDEÓN CERRADO)
+           ========================================================= */
+        .faq-list {
+            max-width: 780px;
+            margin: 0 auto;
+            background: var(--c-blanco);
+            border-radius: 14px;
+            border: 1px solid var(--c-gris-borde);
+            overflow: hidden;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--c-gris-borde);
+        }
+
+        .faq-item:last-child {
+            border-bottom: 0;
+        }
+
+        .faq-btn {
+            width: 100%;
+            background: transparent;
+            border: 0;
+            padding: 15px 16px;
+            text-align: left;
+            font-size: 15px;
+            font-weight: 800;
+            color: var(--c-azul);
             display: flex;
             align-items: center;
             justify-content: space-between;
             gap: 12px;
-            flex-wrap: wrap;
+            cursor: pointer;
+            line-height: 1.35;
         }
 
-        .card-mercadolibre .channel-title {
-            color: var(--c-azul);
+        .faq-btn:focus-visible {
+            outline: 2px solid var(--c-turquesa);
+            outline-offset: -2px;
         }
 
-        .card-mercadolibre .channel-title svg {
-            fill: none;
-            stroke: var(--c-ml-marino);
-            stroke-width: 2.2;
-            stroke-linecap: round;
-            stroke-linejoin: round;
-        }
-
-        .ml-brand-badge {
+        .faq-symbol {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: var(--c-gris-claro);
+            color: var(--c-turquesa-dark);
+            font-size: 18px;
+            font-weight: 700;
+            line-height: 1;
             display: inline-flex;
             align-items: center;
-            gap: 7px;
-            background: var(--c-blanco);
-            color: var(--c-ml-marino);
-            padding: 6px 11px;
-            border-radius: 999px;
-            font-size: 12px;
-            font-weight: 800;
-            letter-spacing: -0.01em;
-            box-shadow: 0 2px 6px rgba(9, 0, 128, 0.12);
+            justify-content: center;
+            flex-shrink: 0;
         }
 
-        .ml-brand-mark {
-            width: 24px;
-            height: 17px;
-            flex: none;
-        }
-
-        .ml-subtitle {
-            font-size: 15px;
-            font-weight: 700;
-            color: #2c2f36;
-        }
-
-        .btn-mercadolibre {
-            background-color: var(--c-ml-azul);
-            color: var(--c-blanco);
-            box-shadow: 0 6px 16px rgba(52, 131, 250, 0.28);
-        }
-
-        .btn-mercadolibre:hover {
-            background-color: var(--c-ml-azul-hover);
-        }
-
-        /* =========================================================
-           SECCIÓN DE ASESORAMIENTO (DISCRETA)
-           ========================================================= */
-        .advice-section {
-            background-color: var(--c-blanco);
-            border: 1px solid var(--c-gris-borde);
-            border-radius: 16px;
-            padding: 20px;
-            text-align: center;
-            box-shadow: var(--shadow-sm);
-        }
-
-        .advice-title {
-            font-size: 17px;
-            font-weight: 800;
-            color: var(--c-azul);
-            margin-bottom: 4px;
-        }
-
-        .advice-text {
+        .faq-panel {
+            display: none;
+            padding: 0 16px 16px;
             font-size: 14px;
-            font-weight: 500;
-            color: var(--c-gris-oscuro);
-            margin-bottom: 14px;
+            line-height: 1.55;
+            color: var(--c-gris-comp);
         }
 
-        .btn-whatsapp {
-            background: linear-gradient(180deg, var(--c-wsp) 0%, var(--c-wsp-dark) 100%);
-            color: var(--c-blanco);
-            box-shadow: 0 5px 14px rgba(37, 211, 102, 0.24);
-            font-size: 15px;
-            min-height: 50px;
-        }
-
-        .btn-whatsapp:hover {
-            filter: brightness(0.97);
-        }
-
-        .btn-whatsapp svg {
-            width: 22px;
-            height: 22px;
-            fill: var(--c-blanco);
-            flex: none;
+        .faq-item.is-open .faq-panel {
+            display: block;
         }
 
         /* =========================================================
-           PIE MÍNIMO CORPORATIVO
+           BLOQUE 10 — CONOCÉ LA TECNOLOGÍA BLINDAFLEX
+           ========================================================= */
+        .tech-block {
+            max-width: 780px;
+            margin: 0 auto;
+            background: var(--c-blanco);
+            border: 1px solid var(--c-gris-borde);
+            border-radius: 14px;
+            padding: 22px 18px;
+            text-align: center;
+        }
+
+        .tech-block p {
+            font-size: 15px;
+            line-height: 1.55;
+            color: var(--c-gris-comp);
+            max-width: 560px;
+            margin: 0 auto 16px;
+        }
+
+        .btn-institutional {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 46px;
+            padding: 11px 22px;
+            border-radius: 10px;
+            border: 2px solid var(--c-azul);
+            background: transparent;
+            color: var(--c-azul);
+            font-size: 14px;
+            font-weight: 800;
+            transition: background-color 0.15s ease, color 0.15s ease;
+        }
+
+        .btn-institutional:hover {
+            background: var(--c-azul);
+            color: var(--c-blanco);
+        }
+
+        /* =========================================================
+           BLOQUE 11 — CIERRE COMERCIAL COMPACTO
+           ========================================================= */
+        .closing-section {
+            background: var(--c-blanco);
+            padding: 28px 0 34px;
+            text-align: center;
+            border-top: 1px solid var(--c-gris-borde);
+        }
+
+        .closing-price {
+            font-size: clamp(36px, 10vw, 48px);
+            font-weight: 900;
+            color: var(--c-azul);
+            line-height: 1;
+            margin-bottom: 18px;
+            white-space: nowrap;
+        }
+
+        .closing-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 8px;
+            align-items: stretch;
+        }
+
+        @media (min-width: 480px) {
+            .closing-grid {
+                gap: 14px;
+            }
+        }
+
+        .closing-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            min-height: 70px;
+            padding: 12px 8px;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.15s ease;
+        }
+
+        .closing-btn:active {
+            transform: translateY(1px);
+        }
+
+        .closing-btn-title {
+            font-size: clamp(13px, 3.5vw, 17px);
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .closing-btn-sub {
+            font-size: clamp(11px, 2.9vw, 14px);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .closing-cordoba {
+            background-color: var(--c-turquesa);
+            color: var(--c-azul);
+        }
+
+        .closing-ml {
+            background-color: var(--c-ml-amarillo);
+            color: var(--c-azul);
+        }
+
+        /* =========================================================
+           BLOQUE 12 — PIE DE PÁGINA
            ========================================================= */
         .site-footer {
-            background: var(--c-azul);
-            color: rgba(255, 255, 255, 0.65);
-            text-align: center;
-            font-size: 12px;
-            font-weight: 500;
-            padding: 18px 16px;
+            background-color: var(--c-azul);
+            color: var(--c-blanco);
+            padding: 28px 16px 22px;
             border-top: 3px solid var(--c-turquesa);
+            text-align: center;
         }
 
-        @media (min-width: 640px) {
-            main {
-                padding: 28px 20px 52px;
-            }
-            .channel-card {
-                padding: 28px 28px;
-            }
-            .advice-section {
-                padding: 24px 28px;
-            }
+        .footer-inner {
+            max-width: 780px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
         }
-        /* Composición compacta, sin ocultar contenido en pantallas pequeñas. */
-        .site-header { height: 52px; flex-shrink: 0; }
-        .header-logo img { height: 36px; }
-        main { padding: 10px 14px 12px; }
-        .promo-hero { margin-bottom: 12px; border-radius: 12px; border: 0; }
-        .promo-hero img { width: 100%; height: auto; display: block; }
-        .location-section { margin-bottom: 10px; }
-        .section-title { font-size: clamp(18px, 4.7vw, 24px); margin-bottom: 10px; }
-        .cards-stack { gap: 10px; }
-        .channel-card { padding: 13px 15px; gap: 9px; border-radius: 15px; }
-        .channel-card-top { gap: 7px; }
-        .channel-title { font-size: clamp(17px, 4.5vw, 23px); gap: 7px; }
-        .channel-title svg { width: 20px; height: 20px; }
-        .financing-highlight { padding: 5px 9px; font-size: 14px; }
-        .financing-highlight svg { width: 17px; height: 17px; }
-        .cordoba-perks { gap: 4px 12px; flex-direction: row; flex-wrap: wrap; }
-        .cordoba-perks li { font-size: 13px; gap: 4px; }
-        .cordoba-perks svg { width: 16px; height: 16px; }
-        .cta-btn { min-height: 44px; padding: 10px 12px; font-size: 15px; }
-        .ml-header-row { gap: 6px; }
-        .ml-brand-badge { padding: 3px 8px; border-radius: 8px; box-shadow: none; }
-        .ml-brand-badge img { width: clamp(100px, 31vw, 155px); height: auto; max-height: 54px; object-fit: contain; }
-        .ml-payment { display: flex; align-items: center; justify-content: center; gap: 7px; font-size: 11px; font-weight: 600; color: var(--c-ml-marino); }
-        .ml-payment img { width: 90px; height: auto; max-height: 28px; object-fit: contain; }
-        .ml-payment-logo { background: white; padding: 3px 6px; border-radius: 4px; }
-        .ml-payment-logo[hidden] { display: none; }
-        .ml-subtitle { font-size: 13px; line-height: 1.35; }
-        .advice-section { padding: 10px 14px; border-radius: 14px; }
-        .advice-title { font-size: 15px; margin-bottom: 6px; }
-        .btn-whatsapp { min-height: 44px; }
-        .site-footer { padding: 7px 12px; font-size: 10px; border-top-width: 2px; }
-        @media (min-width: 640px) {
-            main { padding: 14px 20px; }
-            .promo-hero { max-height: none; }
-            .channel-card { padding: 15px 20px; }
+
+        .footer-logo img {
+            height: 44px;
+            width: auto;
+            object-fit: contain;
         }
-        /* Espaciado adaptable: prioriza las opciones de compra sobre el espacio vacío. */
-        @media (max-width: 639px) {
-            .promo-hero { margin-bottom: clamp(12px, calc(10svh - 58px), 24px); }
-            .section-title { margin-bottom: clamp(10px, calc(6svh - 32px), 17px); }
-            .cards-stack { gap: clamp(10px, calc(7svh - 39px), 19px); }
-            .location-section { margin-bottom: clamp(10px, calc(7svh - 39px), 19px); }
+
+        .footer-company {
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 0.04em;
         }
-        @media (min-width: 640px) {
-            .promo-hero { margin-bottom: 24px; }
-            .section-title { margin-bottom: 17px; }
-            .cards-stack { gap: 19px; }
-            .location-section { margin-bottom: 19px; }
+
+        .footer-origin {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.78);
         }
-    </style>
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px 18px;
+            margin-top: 4px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .footer-links a {
+            color: var(--c-turquesa);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .footer-legal {
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.62);
+            margin-top: 4px;
+        }
+    
+/* Ajustes de presentación y conversión, exclusivos de esta página */
+.product-info{max-width:680px;margin:0 auto;border:1px solid #dbe5e9;border-radius:14px;overflow:hidden;text-align:left}
+.product-summary{background:#102e3d;padding:13px 10px 10px;color:white}
+.product-desc{color:white;text-align:center;font-size:14px;line-height:1.45;margin:0 auto 10px}
+.features-row{border-top:1px solid #45606c;border-bottom:0;margin:0 auto;padding:10px 0 0;gap:5px}
+.feature-icon{background:#244653;color:#63e2ee;width:32px;height:32px}.feature-label{color:white;font-size:clamp(10px,2.7vw,13px)}
+.specs-list{display:grid;grid-template-columns:1fr 1fr;gap:0 12px;max-width:none;background:#f2f6f7;padding:7px 12px;font-size:13px;text-align:left}
+.specs-list li{display:block;padding:6px 0;border-bottom:1px solid #dbe5e9;line-height:1.35}.specs-list li::before{display:none}.specs-list li:nth-child(4){grid-column:1/-1;grid-row:3}.specs-list li:nth-child(4){border-bottom:0}
+.price-block{padding:12px 0 18px}.price-ticket{max-width:680px;margin:auto;background:#f2f6f7;border:1px solid #dbe5e9;border-top:3px solid #00afc6;border-radius:12px;padding:13px 10px}.price-label{font-size:11px;font-weight:800;letter-spacing:.09em;display:block;margin-bottom:6px}.price-sub{font-size:15px;margin-top:7px}.tax-price{font-size:12px;margin-top:5px;color:#52636b}
+.channels-heading{margin-bottom:10px}.channel-jumps{display:grid;grid-template-columns:1fr 1fr;gap:7px;max-width:680px;margin:0 auto 10px}.channel-jumps a{padding:9px 5px;border-radius:8px;background:#e4f6f8;color:#071a24;font-size:12px;font-weight:800;text-align:center;display:flex;align-items:center;justify-content:center;min-height:44px}.channel-jumps a:last-child{background:#fff2a1}.channels-grid{grid-template-columns:1fr;gap:12px;max-width:680px;margin:auto}.channel-card{padding:12px;scroll-margin-top:75px;gap:8px}.channel-body{display:grid;grid-template-columns:minmax(0, .9fr) minmax(0,1.1fr);gap:7px 10px;align-items:center}.channel-geo{grid-column:1/-1;margin:0;flex-direction:row;justify-content:center;flex-wrap:wrap;gap:4px 7px}.channel-geo-title{font-size:17px}.channel-geo-sub{font-size:13px}.card-cordoba .channel-geo-sub{color:#071a24}.channel-kicker{grid-column:1/-1;margin:0;font-size:13px}.channel-finance{margin:0;padding:8px 4px}.finance-number{font-size:46px}.finance-label{font-size:12px}.finance-note,.finance-prefix{font-size:12px}.channel-benefits{margin:0;gap:7px;text-align:left}.channel-benefit{align-items:flex-start}.benefit-head{font-size:12px;justify-content:flex-start}.benefit-sub{font-size:11px}.card-cordoba .benefit-priority{background:transparent;padding:0}.channel-trust-box{grid-column:1/-1;margin:0;padding:8px;font-size:13px}.channel-btn{min-height:48px;padding:8px}.btn-main-row{font-size:16px}.btn-sub-row{font-size:12px}.card-ml .channel-kicker{display:none}.ml-logo-wrap{grid-column:1/-1;margin:0 auto;padding:3px 12px}.ml-logo-wrap img{width:115px;max-height:45px;object-fit:contain}.ml-disclaimer{grid-column:1/-1;margin:0;font-size:11px}.channels-section{padding-bottom:18px}
+.roof-compare{position:relative;max-width:680px;margin:auto;overflow:hidden;border-radius:12px;background:#dbe5e9;isolation:isolate}.roof-compare img{width:100%;height:auto;display:block}.roof-compare .roof-before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(0 calc(100% - var(--split)) 0 0)}.roof-tag{position:absolute;top:10px;padding:5px 9px;border-radius:5px;font-size:12px;font-weight:800;background:#071a24;color:white;pointer-events:none}.roof-tag.before{left:10px}.roof-tag.after{right:10px;background:#00afc6;color:#071a24}.roof-divider{position:absolute;top:0;bottom:0;left:var(--split);width:3px;background:white;transform:translateX(-50%);pointer-events:none}.roof-divider span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:white;color:#071a24;border:2px solid #00afc6;display:grid;place-items:center;font-size:23px;font-weight:800}.roof-compare input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}.roof-compare:focus-within{outline:3px solid #00899c;outline-offset:3px}.compare-hint{text-align:center;font-size:13px;font-weight:600;margin-top:8px}.factory-card img[hidden]{display:none}.factory-body{padding:14px}.factory-body .illustrative-note{font-size:11px}
+@media(min-width:768px){.channel-card{padding:16px 22px}.channel-body{gap:10px 22px}.benefit-head{font-size:15px}.benefit-sub{font-size:13px}.finance-label{font-size:15px}.specs-list{font-size:15px}}
+
+
+/* Primera pantalla comercial */
+.product-hero{padding:12px 0 8px}.product-title{margin-bottom:9px;font-size:clamp(24px,6.6vw,38px)}
+.hero-offer{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);align-items:center;gap:8px;max-width:680px;margin:0 auto 10px}.hero-offer .product-bucket-wrap{margin:0;min-width:0}.hero-offer .product-bucket-wrap img{width:100%;max-width:230px;max-height:155px;object-fit:contain}.hero-offer .price-ticket{width:100%;min-width:0;padding:10px 5px;border-radius:10px}.hero-offer .price-main{font-size:clamp(26px,8.3vw,48px);letter-spacing:-.045em}.hero-offer .price-label{font-size:10px;margin-bottom:5px}.hero-offer .price-sub{font-size:13px;margin-top:5px}.hero-offer .tax-price{font-size:10px;line-height:1.25;margin-top:5px}
+.quick-heading{font-size:19px;line-height:1.2;margin:0 0 8px;font-weight:850}.quick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:680px;margin:auto}.quick-card{min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;padding:9px 6px 7px;border-radius:12px;color:#071a24}.quick-cba{background:#00afc6}.quick-ml{background:#ffe600}.quick-card h3{font-size:clamp(11px,3.5vw,17px);line-height:1.15;font-weight:900;margin:0}.quick-zone{font-size:12px;font-weight:650;margin:2px 0 4px}.quick-finance{display:flex;flex-direction:column;align-items:center;line-height:1.05}.quick-finance span{font-size:11px}.quick-finance strong{font-size:42px;font-weight:900;line-height:1}.quick-finance b{font-size:clamp(10px,3.15vw,14px);line-height:1.15}.quick-note{font-size:10px;line-height:1.2;margin:4px 0}.quick-shipping{font-size:11px;font-weight:650;line-height:1.2;margin:3px 0 7px;flex:1}.quick-buy{display:flex;flex-direction:column;justify-content:center;align-items:center;width:100%;min-height:44px;padding:6px 2px;border-radius:8px;background:#071a24;color:white;font-weight:900;font-size:14px;line-height:1.15;text-decoration:none}.quick-buy span{font-size:10px;font-weight:600;margin-top:2px}.quick-ml .quick-buy{background:#1765c7;color:white}.quick-more{display:inline-block;font-size:12px;font-weight:650;color:#34434a;margin-top:8px;padding:5px}.channels-heading{scroll-margin-top:75px}.card-cordoba .benefit-head svg{color:#075c36;background:#d9f7e4;border-radius:5px;padding:2px;box-sizing:content-box;flex-shrink:0}.card-cordoba .channel-trust-box svg{color:#168a4b}.product-details{margin-top:0}.product-details .product-info{margin:auto}
+@media(min-width:768px){.hero-offer .product-bucket-wrap img{max-height:200px}.quick-card{padding:12px}.quick-finance strong{font-size:50px}.quick-note,.quick-shipping{font-size:13px}.quick-buy{font-size:17px}.quick-buy span{font-size:13px}}
+
+
+/* Ajuste de composición comercial móvil */
+.hero-offer{display:flex;flex-direction:column;gap:8px;max-width:680px;margin:0 auto 12px}
+.hero-offer .product-bucket-wrap{width:100%;margin:0;display:flex;justify-content:center}
+.hero-offer .product-bucket-wrap img{width:auto;max-width:72%;height:auto;max-height:clamp(125px,37vw,175px)}
+.hero-offer .price-ticket{width:100%;padding:9px 12px;border-radius:12px}
+.hero-offer .price-main{font-size:clamp(36px,10.5vw,56px);letter-spacing:-.035em}
+.hero-offer .price-label{margin-bottom:4px;font-size:10px}.hero-offer .price-sub{margin-top:4px;font-size:14px}.hero-offer .tax-price{font-size:11px;margin-top:4px}
+.quick-card{padding-top:8px}.quick-finance strong{font-size:38px}.quick-zone{margin-bottom:3px}.quick-more{margin-top:5px}
+.product-details-band{padding:12px 0 20px;background:#fff}.product-details{scroll-margin-top:75px}.product-details-band .product-info{max-width:680px;margin:auto}
+@media(min-width:768px){.hero-offer .product-bucket-wrap img{max-height:200px}.quick-finance strong{font-size:50px}}
+
+
+/* Refinamiento de espacios y beneficios de compra */
+.hero-offer{margin-bottom:24px}
+.quick-heading{margin-bottom:12px}
+.quick-grid{gap:10px}
+.quick-brand-slot{height:32px;display:flex;align-items:center;justify-content:center;margin:3px 0 5px;width:100%}
+.quick-brand-slot img{display:block;width:106px;height:30px;object-fit:contain;background:#fff;border-radius:5px;padding:2px 5px}
+.quick-reembolso{display:flex;align-items:center;justify-content:center;gap:3px;background:#fff;border-radius:5px;padding:4px 3px;font-size:10px;font-weight:800;line-height:1.15;width:100%;min-height:30px;color:#071a24}
+.quick-reembolso svg{width:14px;height:14px;flex-shrink:0;stroke:#168a4b;fill:none;stroke-width:2}
+.product-details-band{padding-bottom:34px}
+.channels-section{padding-top:12px}
+.channels-grid{gap:26px}
+.channels-heading{margin-bottom:16px}
+
+
+/* Jerarquía comercial: precio y ubicación */
+.product-hero .product-title{font-size:clamp(23px,6.3vw,36px)}
+.hero-offer .price-ticket{padding:12px 12px 13px}
+.price-discount{display:flex;align-items:center;justify-content:center;gap:12px;margin:5px 0 4px;line-height:1.2}
+.price-discount del{font-size:clamp(19px,5.5vw,28px);font-weight:650;color:#697980;text-decoration-thickness:2px}
+.price-discount span{background:#00afc6;color:#071a24;font-size:clamp(13px,4vw,19px);font-weight:900;padding:5px 9px;border-radius:5px;white-space:nowrap}
+.quick-card{padding-top:12px}
+.quick-card h3{font-size:clamp(17px,5.1vw,25px);line-height:1.04;letter-spacing:-.025em;font-weight:900}
+.quick-card .quick-zone{font-size:clamp(13px,3.8vw,17px);font-weight:750;margin:5px 0 7px}
+
+
+/* Ajuste de legibilidad y espacio inicial */
+.product-hero .product-title{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
+.quick-card .quick-note{font-size:clamp(12px,3.5vw,15px);line-height:1.3;font-weight:500}
+.quick-card .quick-shipping{font-size:clamp(12px,3.6vw,16px);line-height:1.25;font-weight:700}
+
+</style>
 </head>
 <body>
-    <!-- ENCABEZADO -->
+
+    <!-- BLOQUE 1 — ENCABEZADO -->
     <header class="site-header">
         <div class="header-inner">
-            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-drawer">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
-            </button>
-            <a class="header-logo" href="index.html" aria-label="Ir al inicio de Blindaflex">
-                <img src="assets/images/logo.png" alt="BLINDAFLEX"/>
-            </a>
-            <div aria-hidden="true"></div>
+            <span class="header-logo">
+                <img src="assets/images/logo.png" alt="Blindaflex"/>
+            </span>
+            <span class="header-tagline">TECNOLOGÍA EN IMPERMEABILIZACIÓN</span>
         </div>
     </header>
 
-    <!-- MENÚ HAMBURGUESA DESPLEGABLE -->
-    <div class="drawer-overlay" id="drawer-overlay"></div>
-    <nav class="nav-drawer" id="nav-drawer" aria-label="Menú principal" aria-hidden="true">
-        <div class="drawer-header">
-            <img src="assets/images/logo.png" alt="Blindaflex"/>
-            <button type="button" class="drawer-close" id="drawer-close" aria-label="Cerrar menú">&times;</button>
-        </div>
-        <div class="drawer-nav">
-            <a class="drawer-link" href="index.html">Inicio</a>
-            <div class="drawer-group-label">Productos</div>
-            <div class="drawer-sublist">
-                <a href="tienda-barrera-impermeable.html">Barrera Impermeable</a>
-                <a href="tienda-blindaje-techos.html">Blindaje para Techos</a>
-                <a href="tienda-blindaje-atermico.html">Blindaje Atérmico</a>
-                <a href="tienda-bindaje-transparente.html">Blindaje Transparente</a>
-                <a href="tienda-barrera-antihongo.html">Barrera Antihongo</a>
-            </div>
-            <a class="drawer-link" href="index.html#confianza">Envíos y pagos</a>
-            <a class="drawer-link" href="index.html#mayoristas">Ventas mayoristas</a>
-            <a class="drawer-link" href="https://wa.me/5493512661626" target="_blank" rel="noopener noreferrer">Contacto</a>
-        </div>
-    </nav>
-
     <main>
-        <!-- IMAGEN PROMOCIONAL PRINCIPAL -->
-        <section class="promo-hero" aria-label="Promoción Blindaje para Techos">
-            <img src="assets/images/compra.png" alt="Sellá tu techo. Blindaje para Techos – Blindaflex"/>
-        </section>
+        <!-- BLOQUE 2 — PRESENTACIÓN DEL PRODUCTO -->
+        <section class="product-hero" aria-labelledby="product-heading">
+            <div class="container">
+                <h1 class="product-title" id="product-heading">Blindaje para Techos</h1>
 
-        <!-- SELECTOR DE UBICACIÓN -->
-        <section class="location-section" aria-labelledby="location-heading">
-            <h1 class="section-title" id="location-heading">¿Desde dónde nos comprás?</h1>
+<div class="hero-offer">                <div class="product-bucket-wrap">
+                    <img src="assets/images/balde.techo.png" alt="Blindaje para Techos de 20 kg – Blindaflex" fetchpriority="high"/>
+                </div><div class="price-ticket"><span class="price-label">PRECIO FINAL</span><div class="price-discount"><del aria-label="Precio anterior: 210.000 pesos">$210.000</del><span>20% OFF</span></div><div class="price-main">$168.000</div><p class="price-sub">Balde de 20 kg</p><p class="tax-price">Precio sin impuestos nacionales: $138.842,98</p></div></div>
+<h2 class="quick-heading">Elegí dónde comprar</h2>
+<div class="quick-grid" aria-label="Financiación y compra directa">
+<article class="quick-card quick-cba"><h3>CÓRDOBA<br>CAPITAL</h3><p class="quick-zone">Y alrededores</p><div class="quick-brand-slot"><span class="quick-reembolso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>PAGO CONTRA REEMBOLSO</span></div><div class="quick-finance"><span>Hasta</span><strong>15</strong><b>CUOTAS SIN INTERÉS</b></div><p class="quick-note">Según tarjeta y banco</p><p class="quick-shipping">Envío gratis en ciudad de Córdoba</p><a class="quick-buy" href="https://wa.me/5493512661626?text=Hola%2C%20estoy%20interesado%20en%20comprar%20Blindaje%20para%20Techos%20de%2020%20kg.%20Quisiera%20consultar%20las%20opciones%20de%20pago%20y%20entrega." target="_blank" rel="noopener noreferrer" data-bf-event="buy_whatsapp_cordoba" data-bf-position="hero">COMPRÁ ACÁ<span>Por WhatsApp</span></a></article>
+<article class="quick-card quick-ml"><h3>RESTO<br>DEL PAÍS</h3><p class="quick-zone">Argentina</p><div class="quick-brand-slot"><img src="assets/images/mercadolibre.png" alt="Mercado Libre" width="106" height="30"/></div><div class="quick-finance"><span>Hasta</span><strong>9</strong><b>CUOTAS SIN INTERÉS</b></div><p class="quick-note">Según publicación</p><p class="quick-shipping">Envío gratis según publicación</p><a class="quick-buy" href="https://www.mercadolibre.com.ar/membrana-liquida-impermeabilizante-techos-20kg-blindaflex/up/MLAU5969930032?wid=MLA4215477568" target="_blank" rel="noopener noreferrer" data-bf-event="buy_mercadolibre" data-bf-position="hero">COMPRÁ ACÁ<span>Por Mercado Libre</span></a></article></div>
+<a class="quick-more" href="#product-details">↓ Conocé todos los beneficios</a>
 
-            <div class="cards-stack">
-                <!-- TARJETA CÓRDOBA Y ALREDEDORES -->
-                <article class="channel-card card-cordoba" aria-labelledby="cordoba-title">
-                    <div class="channel-card-top">
-                        <h2 class="channel-title" id="cordoba-title">
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.3-7-11.5a7 7 0 1 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-                            Córdoba y alrededores
-                        </h2>
-                        <div class="financing-highlight">
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
-                            <span>Hasta 15 cuotas sin interés</span>
-                        </div>
-                        <ul class="cordoba-perks">
-                            <li>
-                                <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                                <span>Pagá al recibir tu pedido.</span>
-                            </li>
-                            <li>
-                                <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                                <span>Envío gratis.</span>
-                            </li>
-                        </ul>
-                    </div>
-                    <a class="cta-btn btn-cordoba" href="https://tienda.blindaflex.com/tienda-blindaje-techos.html">
-                        Hacé tu pedido
-                    </a>
-                </article>
 
-                <!-- TARJETA RESTO DEL PAÍS (MERCADO LIBRE) -->
-                <article class="channel-card card-mercadolibre" aria-labelledby="ml-title">
-                    <div class="channel-card-top">
-                        <div class="ml-header-row">
-                            <h2 class="channel-title" id="ml-title">
-                                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="3" width="15" height="13" rx="1.5"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-                                Resto del país
-                            </h2>
-                            <span class="ml-brand-badge"><img src="assets/images/mercadolibre.png" alt="Mercado Libre" width="120" height="36"/></span>
-                        </div>
-                        <p class="ml-subtitle">Comprá desde cualquier lugar de Argentina.<br/>Consultá las cuotas sin interés disponibles.</p>
-                    </div>
-                    <a class="cta-btn btn-mercadolibre" href="https://www.mercadolibre.com.ar/membrana-liquida-impermeabilizante-techos-20kg--blindaflex/up/MLAU5969930034?pdp_filters=item_id:MLA4215451588" target="_blank" rel="noopener noreferrer">
-                        Comprar por Mercado Libre
-                    </a>
-                    <div class="ml-payment">Pagás a través de <span class="ml-payment-logo"><img src="assets/images/mercadopago.png" alt="Mercado Pago" onerror="this.parentElement.hidden=true; this.parentElement.nextElementSibling.hidden=false"/></span><span hidden>Mercado Pago</span></div>
-                </article>
             </div>
         </section>
 
-        <!-- SECCIÓN DE ASESORAMIENTO -->
-        <section class="advice-section" aria-labelledby="advice-heading">
-            <h2 class="advice-title" id="advice-heading">¿Necesitás asesoramiento?</h2>
-            <a class="cta-btn btn-whatsapp" href="https://wa.me/5493512661626" target="_blank" rel="noopener noreferrer">
-                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.01 3.2A12.7 12.7 0 0 0 5.1 22.4L3.3 29l6.8-1.8A12.8 12.8 0 1 0 16 3.2zm0 23.3c-2 0-4-.5-5.6-1.6l-.4-.2-4 1.1 1.1-3.9-.3-.4A10.6 10.6 0 1 1 16 26.5zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.2 1.4 3.4c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.6.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg>
-                Contactanos por WhatsApp
-            </a>
+
+
+        <div class="product-details-band"><div class="container"><section class="product-details" id="product-details" aria-label="Características de Blindaje para Techos">                <div class="product-info"><div class="product-summary"><p class="product-desc">Membrana líquida impermeabilizante elastomérica 100% acrílica con nanotecnología hidrorrepelente. Forma una película flexible que protege tu techo de las filtraciones y la humedad.</p>
+
+                <div class="features-row" aria-label="Características principales">
+                    <div class="feature-item">
+                        <span class="feature-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                        </span>
+                        <span class="feature-label">Hidrorrepelente</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                        </span>
+                        <span class="feature-label">Resistencia UV</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M4 12h3c2-4 6-4 8 0h5"/><path d="M7 8l-4 4 4 4"/><path d="M17 8l4 4-4 4"/></svg>
+                        </span>
+                        <span class="feature-label">Alta elasticidad</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M3 8h18" stroke-width="2.4"/><path d="M11 8l-2 4 3 3-1 5"/></svg>
+                        </span>
+                        <span class="feature-label">Cubre microfisuras</span>
+                    </div>
+                </div>
+
+                </div><ul class="specs-list" aria-label="Especificaciones técnicas">
+                    <li><span><strong>Presentación:</strong> 20 kg.</span></li>
+                    <li><span><strong>Superficies:</strong> Losa y chapa.</span></li>
+                    <li><span><strong>Colores:</strong> blanco y gris.</span></li>
+                    <li><span><strong>Consumo mínimo recomendado:</strong> 1 kg/m² para el sistema completo.</span></li>
+                    <li><span><strong>Aplicación:</strong> 3 a 4 manos.</span></li>
+                </ul></div></section></div></div>
+
+        <!-- BLOQUE 4 — SELECCIÓN DEL CANAL DE COMPRA -->
+        <section class="channels-section" aria-labelledby="channels-heading">
+            <div class="container">
+                <h2 class="channels-heading" id="channels-heading">¿Desde dónde nos comprás?</h2>
+
+                <div class="channels-grid">
+                    <!-- BLOQUE IZQUIERDO — CÓRDOBA CAPITAL Y ALREDEDORES -->
+                    <article class="channel-card card-cordoba" id="compra-cordoba" aria-labelledby="card-cba-title">
+                        <div class="channel-body">
+                            <header class="channel-geo">
+                                <h3 class="channel-geo-title" id="card-cba-title">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.3-7-11.5a7 7 0 1 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+                                    <span>CÓRDOBA CAPITAL</span>
+                                </h3>
+                                <span class="channel-geo-sub">Y alrededores</span>
+                            </header>
+
+                            <p class="channel-kicker">Compra directa de fábrica</p>
+
+                            <div class="channel-finance">
+                                <span class="finance-prefix">Hasta</span>
+                                <strong class="finance-number">15</strong>
+                                <span class="finance-label">CUOTAS SIN INTERÉS</span>
+                                <span class="finance-note">Según tarjeta y banco.</span>
+                            </div>
+
+                            <div class="channel-benefits">
+                                <div class="channel-benefit">
+                                    <span class="benefit-head">
+                                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="14" height="12" rx="1.5"/><path d="M15 8h4l3 3v5h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+                                        <span>ENVÍO GRATIS</span>
+                                    </span>
+                                    <span class="benefit-sub">En ciudad de Córdoba.</span>
+                                </div>
+
+                                <div class="channel-benefit benefit-priority">
+                                    <span class="benefit-head">
+                                        <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                                        <span>ENTREGA EN EL DÍA</span>
+                                    </span>
+                                    <span class="benefit-sub">Pedidos antes de las 11 h. Sujeto a zona de cobertura y disponibilidad.</span>
+                                </div>
+                            </div>
+
+                            <div class="channel-trust-box">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                                <span>PAGÁ CUANDO RECIBÍS</span>
+                            </div>
+                        </div>
+
+                        <a class="channel-btn btn-buy-cordoba" data-bf-event="buy_whatsapp_cordoba" data-bf-position="main" href="https://wa.me/5493512661626?text=Hola%2C%20estoy%20interesado%20en%20comprar%20Blindaje%20para%20Techos%20de%2020%20kg.%20Quisiera%20consultar%20las%20opciones%20de%20pago%20y%20entrega." target="_blank" rel="noopener noreferrer">
+                            <span class="btn-main-row">
+                                <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#25D366" d="M16.01 3.2A12.7 12.7 0 0 0 5.1 22.4L3.3 29l6.8-1.8A12.8 12.8 0 1 0 16 3.2zm0 23.3c-2 0-4-.5-5.6-1.6l-.4-.2-4 1.1 1.1-3.9-.3-.4A10.6 10.6 0 1 1 16 26.5zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.2 1.4 3.4c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.6.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg>
+                                <span>COMPRÁ ACÁ</span>
+                            </span>
+                            <span class="btn-sub-row">Atención por WhatsApp</span>
+                        </a>
+                    </article>
+
+                    <!-- BLOQUE DERECHO — RESTO DEL PAÍS (MERCADO LIBRE) -->
+                    <article class="channel-card card-ml" id="compra-nacional" aria-labelledby="card-ml-title">
+                        <div class="channel-body">
+                            <header class="channel-geo">
+                                <h3 class="channel-geo-title" id="card-ml-title">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.3-7-11.5a7 7 0 1 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+                                    <span>RESTO DEL PAÍS</span>
+                                </h3>
+                                <span class="channel-geo-sub">Argentina</span>
+                            </header>
+
+                            <p class="channel-kicker">Comprá a través de</p>
+
+                            <div class="ml-logo-wrap">
+                                <img src="assets/images/mercadolibre.png" alt="Mercado Libre"/>
+                            </div>
+
+                            <div class="channel-finance">
+                                <span class="finance-prefix">Hasta</span>
+                                <strong class="finance-number">9</strong>
+                                <span class="finance-label">CUOTAS SIN INTERÉS</span>
+                            </div>
+
+                            <div class="channel-benefits">
+                                <div class="channel-benefit">
+                                    <span class="benefit-head">
+                                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="14" height="12" rx="1.5"/><path d="M15 8h4l3 3v5h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+                                        <span>ENVÍO GRATIS</span>
+                                    </span>
+                                    <span class="benefit-sub">Según condiciones de la publicación.</span>
+                                </div>
+
+                                <div class="channel-benefit">
+                                    <span class="benefit-head">
+                                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                                        <span>COMPRA PROTEGIDA</span>
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="channel-trust-box">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                                <span>PAGÁ CON SEGURIDAD</span>
+                            </div>
+
+                            <p class="ml-disclaimer">Financiación, envío y protección de compra sujetos a las condiciones vigentes de Mercado Libre.</p>
+                        </div>
+
+                        <a class="channel-btn btn-buy-ml" data-bf-event="buy_mercadolibre" data-bf-position="main" href="https://www.mercadolibre.com.ar/membrana-liquida-impermeabilizante-techos-20kg-blindaflex/up/MLAU5969930032?wid=MLA4215477568" target="_blank" rel="noopener noreferrer">
+                            <span class="btn-main-row">COMPRÁ ACÁ</span>
+                            <span class="btn-sub-row">A través de Mercado Libre</span>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOQUE 5 — CONTACTO DIRECTO -->
+        <section class="contact-section" aria-labelledby="contact-heading">
+            <div class="container">
+                <h2 class="contact-heading" id="contact-heading">¿Querés comunicarte con nosotros?</h2>
+                <a class="btn-contact-wa" data-bf-event="contact_whatsapp" href="https://wa.me/5493512661626?text=Hola%2C%20quisiera%20recibir%20m%C3%A1s%20informaci%C3%B3n%20y%20asesoramiento%20sobre%20Blindaje%20para%20Techos." target="_blank" rel="noopener noreferrer">
+                    <span class="btn-contact-wa-top">
+                        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.01 3.2A12.7 12.7 0 0 0 5.1 22.4L3.3 29l6.8-1.8A12.8 12.8 0 1 0 16 3.2zm0 23.3c-2 0-4-.5-5.6-1.6l-.4-.2-4 1.1 1.1-3.9-.3-.4A10.6 10.6 0 1 1 16 26.5zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.2 1.4 3.4c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.6.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg>
+                        <span>Atención por WhatsApp</span>
+                    </span>
+                    <span class="btn-contact-wa-sub">Te asesoramos directamente.</span>
+                </a>
+
+                <a class="scroll-cue" href="#demostracion">
+                    <span aria-hidden="true">↓</span>
+                    <span>Conocé más sobre nuestro producto.</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- NIVEL 2 — INFORMACIÓN COMPLEMENTARIA Y CONFIANZA -->
+        <div class="info-band">
+            <div class="container">
+
+                
+                <!-- BLOQUE 6 — LA PROTECCIÓN SE DEMUESTRA -->
+                <section class="info-block" id="demostracion" aria-labelledby="demo-heading">
+                    <h2 class="block-title" id="demo-heading">La protección se demuestra</h2>
+
+                    <div class="bf-vcarousel-wrap" id="bf-vcarousel">
+                        <div class="bf-c-stage" id="bf-c-stage" aria-label="Videos demostrativos de Blindaje para Techos">
+                            <div class="bf-c-slide" data-index="0">
+                                <video id="bf-vid-0" playsinline webkit-playsinline muted preload="none" data-src="assets/videos/blindaje-techos-1-hidrorrepelencia.mp4"></video>
+                                <span class="bf-c-center-play" aria-hidden="true">▶</span>
+                                <div class="bf-c-controls">
+                                    <div class="bf-c-ctrl-group">
+                                        <button type="button" class="bf-c-ctrl" data-action="pause" aria-label="Pausar o reanudar video">⏸</button>
+                                        <button type="button" class="bf-c-ctrl" data-action="sound" aria-label="Activar o silenciar sonido">🔇 Sonido</button>
+                                    </div>
+                                    <button type="button" class="bf-c-ctrl" data-action="expand" aria-label="Ampliar a pantalla completa">⛶ Ampliar</button>
+                                </div>
+                            </div>
+
+                            <div class="bf-c-slide" data-index="1">
+                                <video id="bf-vid-1" playsinline webkit-playsinline muted preload="none" data-src="assets/videos/blindaje-techos-2-elasticidad.mp4"></video>
+                                <span class="bf-c-center-play" aria-hidden="true">▶</span>
+                                <div class="bf-c-controls">
+                                    <div class="bf-c-ctrl-group">
+                                        <button type="button" class="bf-c-ctrl" data-action="pause" aria-label="Pausar o reanudar video">⏸</button>
+                                        <button type="button" class="bf-c-ctrl" data-action="sound" aria-label="Activar o silenciar sonido">🔇 Sonido</button>
+                                    </div>
+                                    <button type="button" class="bf-c-ctrl" data-action="expand" aria-label="Ampliar a pantalla completa">⛶ Ampliar</button>
+                                </div>
+                            </div>
+
+                            <div class="bf-c-slide" data-index="2">
+                                <video id="bf-vid-2" playsinline webkit-playsinline muted preload="none" data-src="assets/videos/blindaje-techos-3-blindaje-integral.mp4"></video>
+                                <span class="bf-c-center-play" aria-hidden="true">▶</span>
+                                <div class="bf-c-controls">
+                                    <div class="bf-c-ctrl-group">
+                                        <button type="button" class="bf-c-ctrl" data-action="pause" aria-label="Pausar o reanudar video">⏸</button>
+                                        <button type="button" class="bf-c-ctrl" data-action="sound" aria-label="Activar o silenciar sonido">🔇 Sonido</button>
+                                    </div>
+                                    <button type="button" class="bf-c-ctrl" data-action="expand" aria-label="Ampliar a pantalla completa">⛶ Ampliar</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bf-c-footer">
+                            <button type="button" class="bf-c-arrow" id="bf-c-prev" aria-label="Video anterior">‹</button>
+                            <div class="bf-c-dots" id="bf-c-dots">
+                                <button type="button" class="bf-c-dot is-selected" data-dot="0" aria-label="Ver video 1"></button>
+                                <button type="button" class="bf-c-dot" data-dot="1" aria-label="Ver video 2"></button>
+                                <button type="button" class="bf-c-dot" data-dot="2" aria-label="Ver video 3"></button>
+                            </div>
+                            <button type="button" class="bf-c-arrow" id="bf-c-next" aria-label="Siguiente video">›</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- BLOQUE 7 — MIRÁ LA DIFERENCIA -->
+                <section class="info-block" aria-labelledby="compare-heading">
+                    <h2 class="block-title" id="compare-heading">Mirá la diferencia</h2>
+                    
+                    <div class="roof-compare" style="--split:50%">
+                        <img src="assets/images/techo-con-blindaflex.png" alt="Techo protegido con Blindaflex" loading="lazy" decoding="async"/>
+                        <img class="roof-before" src="assets/images/techo-sin-blindaflex.png" alt="Techo antes de la aplicación" loading="lazy" decoding="async"/>
+                        <span class="roof-tag before">ANTES</span><span class="roof-tag after">DESPUÉS</span>
+                        <div class="roof-divider" aria-hidden="true"><span>↔</span></div>
+                        <input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después" oninput="this.parentElement.style.setProperty('--split',this.value+'%')"/>
+                    </div><p class="compare-hint">Deslizá para descubrir la diferencia.</p>
+                    <p class="illustrative-note">Imágenes ilustrativas del resultado tras una correcta preparación de la superficie y aplicación de Blindaje para Techos.</p>
+                </section>
+
+                <!-- BLOQUE 8 — SOMOS FABRICANTES -->
+                <section class="info-block" aria-labelledby="factory-heading">
+                    <h2 class="block-title" id="factory-heading">Somos fabricantes</h2>
+                    <figure class="factory-card">
+                        <img src="assets/images/somos-fabricantes.jpeg" onerror="this.hidden=true" alt="Blindaflex, fabricantes argentinos de pinturas impermeabilizantes" loading="lazy" decoding="async"/>
+                        <figcaption class="factory-body">
+                            <p>Somos fabricantes argentinos de pinturas impermeabilizantes y recubrimientos hidrorrepelentes. Desarrollamos nuestros productos en Córdoba y brindamos asesoramiento directo del fabricante.</p>
+                            
+                        </figcaption>
+                    </figure>
+                </section>
+
+                <!-- BLOQUE 9 — PREGUNTAS FRECUENTES -->
+                <section class="info-block" aria-labelledby="faq-heading">
+                    <h2 class="block-title" id="faq-heading">Preguntas frecuentes</h2>
+                    <div class="faq-list" id="faq-list">
+                        <div class="faq-item">
+                            <button type="button" class="faq-btn" aria-expanded="false">
+                                <span>¿Cómo se aplica Blindaje para Techos?</span>
+                                <span class="faq-symbol" aria-hidden="true">+</span>
+                            </button>
+                            <div class="faq-panel">Se aplica con rodillo o pincel sobre una superficie limpia, firme y correctamente preparada. Aplicar una primera mano diluida con un 20% de agua y completar el sistema con las manos restantes. Respetar un tiempo de secado de 6 a 8 horas entre manos. Aplicar entre 3 y 4 manos en total.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button type="button" class="faq-btn" aria-expanded="false">
+                                <span>¿Cuánto producto necesito?</span>
+                                <span class="faq-symbol" aria-hidden="true">+</span>
+                            </button>
+                            <div class="faq-panel">El consumo mínimo recomendado es de 1 kg por m² para el sistema completo. Un balde de 20 kg permite cubrir hasta 20 m², dependiendo de las características y el estado de la superficie.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button type="button" class="faq-btn" aria-expanded="false">
+                                <span>¿Sobre qué superficies puedo aplicarlo?</span>
+                                <span class="faq-symbol" aria-hidden="true">+</span>
+                            </button>
+                            <div class="faq-panel">Es apto para techos de losa y chapa correctamente preparada. Las chapas galvanizadas deben recibir la preparación correspondiente y estar libres de óxido. Los tornillos, solapes y puntos críticos deben tratarse previamente.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button type="button" class="faq-btn" aria-expanded="false">
+                                <span>¿Puedo aplicarlo sobre membrana asfáltica?</span>
+                                <span class="faq-symbol" aria-hidden="true">+</span>
+                            </button>
+                            <div class="faq-panel">Sí, siempre que la membrana existente se encuentre limpia, firme, en buen estado y correctamente adherida a la superficie.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button type="button" class="faq-btn" aria-expanded="false">
+                                <span>¿En qué colores está disponible?</span>
+                                <span class="faq-symbol" aria-hidden="true">+</span>
+                            </button>
+                            <div class="faq-panel">Blanco y gris.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button type="button" class="faq-btn" aria-expanded="false">
+                                <span>¿Es apto para techos transitables?</span>
+                                <span class="faq-symbol" aria-hidden="true">+</span>
+                            </button>
+                            <div class="faq-panel">Admite tránsito esporádico para mantenimiento, pero no está diseñado para superficies sometidas a tránsito continuo.</div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- BLOQUE 10 — CONOCÉ LA TECNOLOGÍA BLINDAFLEX -->
+                <section class="info-block" aria-labelledby="tech-heading">
+                    <div class="tech-block">
+                        <h2 class="block-title" id="tech-heading">Conocé la tecnología Blindaflex</h2>
+                        <p>Descubrí quiénes somos, nuestra tecnología y cómo desarrollamos productos para proteger tu hogar.</p>
+                        <a class="btn-institutional" data-bf-event="institutional_click" data-bf-position="technology" href="https://blindaflex.com/blindaje-para-techos.html" target="_blank" rel="noopener noreferrer">Conocé más sobre Blindaje para Techos</a>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+        <!-- BLOQUE 11 — CIERRE COMERCIAL -->
+        <section class="closing-section" aria-label="Opciones de compra">
+            <div class="container">
+                <div class="closing-price">$168.000</div>
+                <div class="closing-grid">
+                    <a class="closing-btn closing-cordoba" data-bf-event="buy_whatsapp_cordoba" data-bf-position="closing" href="https://wa.me/5493512661626?text=Hola%2C%20estoy%20interesado%20en%20comprar%20Blindaje%20para%20Techos%20de%2020%20kg.%20Quisiera%20consultar%20las%20opciones%20de%20pago%20y%20entrega." target="_blank" rel="noopener noreferrer">
+                        <span class="closing-btn-title">Córdoba Capital y alrededores</span>
+                        <span class="closing-btn-sub">Comprar por WhatsApp</span>
+                    </a>
+                    <a class="closing-btn closing-ml" data-bf-event="buy_mercadolibre" data-bf-position="closing" href="https://www.mercadolibre.com.ar/membrana-liquida-impermeabilizante-techos-20kg-blindaflex/up/MLAU5969930032?wid=MLA4215477568" target="_blank" rel="noopener noreferrer">
+                        <span class="closing-btn-title">Resto del país</span>
+                        <span class="closing-btn-sub">Comprar por Mercado Libre</span>
+                    </a>
+                </div>
+            </div>
         </section>
     </main>
 
+    <!-- BLOQUE 12 — PIE DE PÁGINA -->
     <footer class="site-footer">
-        © 2026 BLINDAFLEX · Córdoba, Argentina
+        <div class="footer-inner">
+            <span class="footer-logo">
+                <img src="assets/images/logo.png" alt="Blindaflex" loading="lazy"/>
+            </span>
+            <p class="footer-company">BLINDAFLEX</p>
+            <p class="footer-origin">Industria Argentina · Córdoba, Argentina</p>
+            <div class="footer-links">
+                <a data-bf-event="institutional_click" data-bf-position="footer" href="https://blindaflex.com/" target="_blank" rel="noopener noreferrer">Sitio institucional</a>
+                <a data-bf-event="contact_whatsapp" data-bf-position="footer" href="https://wa.me/5493512661626?text=Hola%2C%20quisiera%20recibir%20m%C3%A1s%20informaci%C3%B3n%20y%20asesoramiento%20sobre%20Blindaje%20para%20Techos." target="_blank" rel="noopener noreferrer">WhatsApp +54 351 2661626</a>
+            </div>
+            <p class="footer-legal">© 2026 BLINDAFLEX. Todos los derechos reservados.</p>
+        </div>
     </footer>
+
+    <!-- VISOR DE VIDEO EN PANTALLA COMPLETA PROPIO -->
+    <div class="bf-vfs" id="bf-vfs" hidden role="dialog" aria-modal="true" aria-label="Video demostrativo ampliado">
+        <div class="bf-vfs-top">
+            <span class="bf-vfs-counter" id="bf-vfs-counter">Video 1 de 3</span>
+            <button type="button" class="bf-vfs-close" id="bf-vfs-close" aria-label="Cerrar pantalla completa">&times;</button>
+        </div>
+        <div class="bf-vfs-stage" id="bf-vfs-stage">
+            <video id="bf-vfs-video" playsinline webkit-playsinline muted preload="auto"></video>
+            <span class="bf-vfs-pause-badge" aria-hidden="true">▶</span>
+        </div>
+        <div class="bf-vfs-bottom">
+            <button type="button" class="bf-vfs-btn" id="bf-vfs-prev">‹ Anterior</button>
+            <button type="button" class="bf-vfs-btn" id="bf-vfs-play">⏸ Pausar</button>
+            <button type="button" class="bf-vfs-btn" id="bf-vfs-sound">🔇 Activar sonido</button>
+            <button type="button" class="bf-vfs-btn" id="bf-vfs-next">Siguiente ›</button>
+        </div>
+    </div>
 
     <script>
         (function () {
             'use strict';
-            const toggleBtn = document.getElementById('menu-toggle');
-            const closeBtn = document.getElementById('drawer-close');
-            const drawer = document.getElementById('nav-drawer');
-            const overlay = document.getElementById('drawer-overlay');
 
-            if (!toggleBtn || !drawer || !overlay) return;
-
-            function setMenuState(open) {
-                drawer.classList.toggle('is-open', open);
-                overlay.classList.toggle('is-open', open);
-                toggleBtn.setAttribute('aria-expanded', String(open));
-                drawer.setAttribute('aria-hidden', String(!open));
-                document.body.style.overflow = open ? 'hidden' : '';
-                if (open && closeBtn) {
-                    closeBtn.focus();
-                } else if (!open) {
-                    toggleBtn.focus();
-                }
-            }
-
-            toggleBtn.addEventListener('click', function () {
-                setMenuState(!drawer.classList.contains('is-open'));
+            /* 1. Medición publicitaria */
+            window.bfTrackEvent('landing_view', {
+                page_path: window.location.pathname
             });
 
-            if (closeBtn) {
-                closeBtn.addEventListener('click', function () {
-                    setMenuState(false);
+            document.addEventListener('click', function (e) {
+                var target = e.target.closest('[data-bf-event]');
+                if (!target) return;
+                var eventName = target.getAttribute('data-bf-event');
+                var pos = target.getAttribute('data-bf-position');
+                var params = {};
+                if (pos) params.location = pos;
+                if (eventName === 'buy_whatsapp_cordoba') params.channel = 'whatsapp_cordoba';
+                if (eventName === 'buy_mercadolibre') params.channel = 'mercadolibre';
+                window.bfTrackEvent(eventName, params);
+            });
+
+            /* 2. Acordeón Preguntas Frecuentes (inicialmente cerrado) */
+            var faqList = document.getElementById('faq-list');
+            if (faqList) {
+                faqList.addEventListener('click', function (e) {
+                    var btn = e.target.closest('.faq-btn');
+                    if (!btn) return;
+                    var item = btn.parentElement;
+                    var isOpen = item.classList.toggle('is-open');
+                    btn.setAttribute('aria-expanded', String(isOpen));
+                    var symbol = btn.querySelector('.faq-symbol');
+                    if (symbol) symbol.textContent = isOpen ? '−' : '+';
                 });
             }
 
-            overlay.addEventListener('click', function () {
-                setMenuState(false);
+            /* 3. Carrusel infinito de 3 videos (9:16 con peek y pantalla completa sincronizada) */
+            var root = document.getElementById('bf-vcarousel');
+            var stage = document.getElementById('bf-c-stage');
+            if (!root || !stage) return;
+
+            var VIDEO_SOURCES = [
+                'assets/videos/blindaje-techos-1-hidrorrepelencia.mp4',
+                'assets/videos/blindaje-techos-2-elasticidad.mp4',
+                'assets/videos/blindaje-techos-3-blindaje-integral.mp4'
+            ];
+
+            var slides = Array.prototype.slice.call(stage.querySelectorAll('.bf-c-slide'));
+            var videos = slides.map(function (s) { return s.querySelector('video'); });
+            var dots = Array.prototype.slice.call(document.querySelectorAll('#bf-c-dots .bf-c-dot'));
+            var prevBtn = document.getElementById('bf-c-prev');
+            var nextBtn = document.getElementById('bf-c-next');
+
+            var fsOverlay = document.getElementById('bf-vfs');
+            var fsStage = document.getElementById('bf-vfs-stage');
+            var fsVideo = document.getElementById('bf-vfs-video');
+            var fsCounter = document.getElementById('bf-vfs-counter');
+            var fsCloseBtn = document.getElementById('bf-vfs-close');
+            var fsPrevBtn = document.getElementById('bf-vfs-prev');
+            var fsNextBtn = document.getElementById('bf-vfs-next');
+            var fsPlayBtn = document.getElementById('bf-vfs-play');
+            var fsSoundBtn = document.getElementById('bf-vfs-sound');
+
+            var active = 0;
+            var desiredSound = false;
+            var explicitlyPaused = false;
+            var carouselVisible = false;
+            var isAnimating = false;
+            var isFullscreen = false;
+            var mediaBootstrapped = false;
+            var animTimer = null;
+            var lastTrackedVideo = -1;
+
+            function getStepPx() {
+                var w = stage.clientWidth || 300;
+                var slideW = w * 0.68;
+                var gap = w < 420 ? 10 : 14;
+                return slideW + gap;
+            }
+
+            function ensureVideoSource(index) {
+                var v = videos[index];
+                if (!v) return;
+                if (!v.getAttribute('src')) {
+                    var src = v.getAttribute('data-src') || VIDEO_SOURCES[index];
+                    v.setAttribute('src', src);
+                    v.preload = (index === active) ? 'auto' : 'metadata';
+                    v.load();
+                }
+            }
+
+            function bootstrapCarouselMedia() {
+                if (mediaBootstrapped) return;
+                mediaBootstrapped = true;
+                ensureVideoSource(active);
+                ensureVideoSource((active + 1) % 3);
+            }
+
+            function syncSlideClasses() {
+                slides.forEach(function (slide, idx) {
+                    var isActive = idx === active;
+                    slide.classList.toggle('is-active', isActive);
+                    var paused = isActive && (explicitlyPaused || videos[idx].paused);
+                    slide.classList.toggle('is-paused', paused);
+                    slide.style.zIndex = isActive ? '3' : '1';
+                });
+                dots.forEach(function (dot, idx) {
+                    dot.classList.toggle('is-selected', idx === active);
+                });
+            }
+
+            function arrangeAtRest() {
+                var step = getStepPx();
+                var nextIdx = (active + 1) % 3;
+                var thirdIdx = (active + 2) % 3;
+
+                slides[active].style.transition = 'none';
+                slides[active].style.transform = 'translate3d(0px, 0, 0)';
+
+                slides[nextIdx].style.transition = 'none';
+                slides[nextIdx].style.transform = 'translate3d(' + step + 'px, 0, 0)';
+
+                slides[thirdIdx].style.transition = 'none';
+                slides[thirdIdx].style.transform = 'translate3d(' + (step * 2) + 'px, 0, 0)';
+
+                syncSlideClasses();
+            }
+
+            function updateSoundUI() {
+                var soundOn = desiredSound;
+                slides.forEach(function (slide) {
+                    var btn = slide.querySelector('[data-action="sound"]');
+                    if (btn) {
+                        btn.textContent = soundOn ? '🔊 Silenciar' : '🔇 Sonido';
+                    }
+                });
+                if (fsSoundBtn) {
+                    fsSoundBtn.textContent = soundOn ? '🔊 Silenciar' : '🔇 Activar sonido';
+                }
+            }
+
+            function updatePauseUI() {
+                var activeVid = videos[active];
+                var paused = explicitlyPaused || (isFullscreen ? fsVideo.paused : activeVid.paused);
+
+                slides.forEach(function (slide, idx) {
+                    var isAct = idx === active;
+                    slide.classList.toggle('is-paused', isAct && paused);
+                    var btn = slide.querySelector('[data-action="pause"]');
+                    if (btn) btn.textContent = (isAct && paused) ? '▶' : '⏸';
+                });
+
+                if (fsOverlay) {
+                    fsOverlay.classList.toggle('is-paused', isFullscreen && paused);
+                }
+                if (fsPlayBtn) {
+                    fsPlayBtn.textContent = paused ? '▶ Reanudar' : '⏸ Pausar';
+                }
+            }
+
+            function pauseAllCarouselVideos(exceptIdx) {
+                videos.forEach(function (v, idx) {
+                    if (idx === exceptIdx) return;
+                    if (!v.paused) {
+                        try { v.pause(); } catch (e) {}
+                    }
+                    v.muted = true;
+                });
+            }
+
+            function tryPlayCarouselActive() {
+                if (isFullscreen || !carouselVisible || document.hidden || explicitlyPaused) {
+                    updatePauseUI();
+                    return;
+                }
+                ensureVideoSource(active);
+                ensureVideoSource((active + 1) % 3);
+                pauseAllCarouselVideos(active);
+
+                var v = videos[active];
+                v.muted = !desiredSound;
+                var promise = v.play();
+                if (promise && typeof promise.then === 'function') {
+                    promise.then(function () {
+                        if (lastTrackedVideo !== active) {
+                            lastTrackedVideo = active;
+                            window.bfTrackEvent('video_play', { video_index: active + 1 });
+                        }
+                        updateSoundUI();
+                        updatePauseUI();
+                    }).catch(function () {
+                        if (!v.muted) {
+                            v.muted = true;
+                            desiredSound = false;
+                            v.play().then(function () {
+                                if (lastTrackedVideo !== active) {
+                                    lastTrackedVideo = active;
+                                    window.bfTrackEvent('video_play', { video_index: active + 1 });
+                                }
+                                updateSoundUI();
+                                updatePauseUI();
+                            }).catch(function () {
+                                updateSoundUI();
+                                updatePauseUI();
+                            });
+                        } else {
+                            updateSoundUI();
+                            updatePauseUI();
+                        }
+                    });
+                } else {
+                    updateSoundUI();
+                    updatePauseUI();
+                }
+            }
+
+            function goToSlide(direction) {
+                if (isAnimating) return;
+                if (direction !== 1 && direction !== -1) return;
+
+                isAnimating = true;
+                clearTimeout(animTimer);
+
+                var step = getStepPx();
+                var from = active;
+                var to = (from + direction + 3) % 3;
+                var other = 3 - from - to;
+
+                ensureVideoSource(to);
+                ensureVideoSource(other);
+                pauseAllCarouselVideos(-1);
+
+                try { videos[to].currentTime = 0; } catch (e) {}
+
+                var motion = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 340;
+
+                if (direction === 1) {
+                    slides[from].style.transition = 'none';
+                    slides[from].style.transform = 'translate3d(0px, 0, 0)';
+                    slides[to].style.transition = 'none';
+                    slides[to].style.transform = 'translate3d(' + step + 'px, 0, 0)';
+                    slides[other].style.transition = 'none';
+                    slides[other].style.transform = 'translate3d(' + (step * 2) + 'px, 0, 0)';
+                    void stage.offsetWidth;
+
+                    slides[from].style.transition = 'transform ' + motion + 'ms ease-out';
+                    slides[to].style.transition = 'transform ' + motion + 'ms ease-out';
+                    slides[other].style.transition = 'transform ' + motion + 'ms ease-out';
+
+                    slides[from].style.transform = 'translate3d(' + (-step) + 'px, 0, 0)';
+                    slides[to].style.transform = 'translate3d(0px, 0, 0)';
+                    slides[other].style.transform = 'translate3d(' + step + 'px, 0, 0)';
+                } else {
+                    slides[to].style.transition = 'none';
+                    slides[to].style.transform = 'translate3d(' + (-step) + 'px, 0, 0)';
+                    slides[from].style.transition = 'none';
+                    slides[from].style.transform = 'translate3d(0px, 0, 0)';
+                    slides[other].style.transition = 'none';
+                    slides[other].style.transform = 'translate3d(' + step + 'px, 0, 0)';
+                    void stage.offsetWidth;
+
+                    slides[to].style.transition = 'transform ' + motion + 'ms ease-out';
+                    slides[from].style.transition = 'transform ' + motion + 'ms ease-out';
+                    slides[other].style.transition = 'transform ' + motion + 'ms ease-out';
+
+                    slides[to].style.transform = 'translate3d(0px, 0, 0)';
+                    slides[from].style.transform = 'translate3d(' + step + 'px, 0, 0)';
+                    slides[other].style.transform = 'translate3d(' + (step * 2) + 'px, 0, 0)';
+                }
+
+                active = to;
+                explicitlyPaused = false;
+                syncSlideClasses();
+                tryPlayCarouselActive();
+
+                animTimer = setTimeout(function () {
+                    arrangeAtRest();
+                    isAnimating = false;
+                }, motion + 30);
+            }
+
+            function jumpToIndex(targetIdx) {
+                if (targetIdx === active || isAnimating) return;
+                if (targetIdx === (active + 1) % 3) {
+                    goToSlide(1);
+                    return;
+                }
+                if (targetIdx === (active + 2) % 3) {
+                    goToSlide(-1);
+                }
+            }
+
+            /* Eventos de cada video del carrusel */
+            videos.forEach(function (v, idx) {
+                v.addEventListener('ended', function () {
+                    if (!isFullscreen && idx === active && carouselVisible && !explicitlyPaused) {
+                        goToSlide(1);
+                    }
+                });
+                v.addEventListener('play', function () {
+                    if (idx === active) updatePauseUI();
+                });
+                v.addEventListener('pause', function () {
+                    if (idx === active) updatePauseUI();
+                });
+            });
+
+            /* Controles en tarjetas del carrusel */
+            slides.forEach(function (slide, idx) {
+                slide.addEventListener('click', function (e) {
+                    var actionBtn = e.target.closest('[data-action]');
+                    if (actionBtn) {
+                        e.stopPropagation();
+                        var act = actionBtn.getAttribute('data-action');
+                        if (act === 'pause') {
+                            if (idx !== active) {
+                                jumpToIndex(idx);
+                                return;
+                            }
+                            if (videos[active].paused) {
+                                explicitlyPaused = false;
+                                tryPlayCarouselActive();
+                            } else {
+                                explicitlyPaused = true;
+                                pauseAllCarouselVideos(-1);
+                                updatePauseUI();
+                            }
+                        } else if (act === 'sound') {
+                            desiredSound = !desiredSound;
+                            videos[active].muted = !desiredSound;
+                            if (videos[active].paused && !explicitlyPaused) {
+                                tryPlayCarouselActive();
+                            }
+                            updateSoundUI();
+                        } else if (act === 'expand') {
+                            if (idx !== active) {
+                                jumpToIndex(idx);
+                            }
+                            openFullscreen();
+                        }
+                        return;
+                    }
+
+                    if (idx !== active) {
+                        jumpToIndex(idx);
+                    } else {
+                        openFullscreen();
+                    }
+                });
+            });
+
+            if (prevBtn) prevBtn.addEventListener('click', function () { goToSlide(-1); });
+            if (nextBtn) nextBtn.addEventListener('click', function () { goToSlide(1); });
+            dots.forEach(function (dot) {
+                dot.addEventListener('click', function () {
+                    var target = Number(dot.getAttribute('data-dot'));
+                    jumpToIndex(target);
+                });
+            });
+
+            /* Deslizamiento táctil horizontal en carrusel */
+            var swipeStart = null;
+            stage.addEventListener('pointerdown', function (e) {
+                if (e.target.closest('[data-action]')) return;
+                swipeStart = { x: e.clientX, y: e.clientY };
+            });
+            stage.addEventListener('pointerup', function (e) {
+                if (!swipeStart) return;
+                var dx = e.clientX - swipeStart.x;
+                var dy = e.clientY - swipeStart.y;
+                swipeStart = null;
+                if (Math.abs(dx) > 36 && Math.abs(dx) > Math.abs(dy) * 1.15) {
+                    goToSlide(dx < 0 ? 1 : -1);
+                }
+            });
+            stage.addEventListener('pointercancel', function () { swipeStart = null; });
+
+            /* =========================================================
+               VISOR PROPIO EN PANTALLA COMPLETA
+               ========================================================= */
+            function loadFullscreenVideo(index, seekTime, shouldPlay) {
+                active = index;
+                arrangeAtRest();
+                ensureVideoSource(active);
+
+                fsCounter.textContent = 'Video ' + (active + 1) + ' de 3';
+                fsVideo.src = VIDEO_SOURCES[active];
+                fsVideo.muted = !desiredSound;
+
+                function applySeekAndPlay() {
+                    if (seekTime > 0 && isFinite(fsVideo.duration) && seekTime < fsVideo.duration) {
+                        try { fsVideo.currentTime = seekTime; } catch (e) {}
+                    }
+                    if (shouldPlay) {
+                        var p = fsVideo.play();
+                        if (p && typeof p.catch === 'function') {
+                            p.catch(function () {
+                                if (!fsVideo.muted) {
+                                    fsVideo.muted = true;
+                                    desiredSound = false;
+                                    fsVideo.play().catch(function () {});
+                                }
+                                updateSoundUI();
+                                updatePauseUI();
+                            });
+                        }
+                    } else {
+                        try { fsVideo.pause(); } catch (e) {}
+                    }
+                    updateSoundUI();
+                    updatePauseUI();
+                }
+
+                if (fsVideo.readyState >= 1) {
+                    applySeekAndPlay();
+                } else {
+                    fsVideo.addEventListener('loadedmetadata', applySeekAndPlay, { once: true });
+                    fsVideo.load();
+                }
+            }
+
+            function openFullscreen() {
+                if (isFullscreen) return;
+                ensureVideoSource(active);
+                var currentCarVid = videos[active];
+                var currentTime = currentCarVid.currentTime || 0;
+                var wasPaused = explicitlyPaused || currentCarVid.paused;
+
+                pauseAllCarouselVideos(-1);
+                isFullscreen = true;
+                fsOverlay.hidden = false;
+                document.body.style.overflow = 'hidden';
+
+                window.bfTrackEvent('video_fullscreen', { video_index: active + 1 });
+                loadFullscreenVideo(active, currentTime, !wasPaused);
+                if (fsCloseBtn) fsCloseBtn.focus();
+            }
+
+            function closeFullscreen() {
+                if (!isFullscreen) return;
+                var returnTime = fsVideo.currentTime || 0;
+                var wasPaused = explicitlyPaused || fsVideo.paused;
+
+                try { fsVideo.pause(); } catch (e) {}
+                fsVideo.removeAttribute('src');
+                fsVideo.load();
+
+                isFullscreen = false;
+                fsOverlay.hidden = true;
+                document.body.style.overflow = '';
+
+                ensureVideoSource(active);
+                arrangeAtRest();
+                var carVid = videos[active];
+                carVid.muted = !desiredSound;
+
+                function syncReturnTime() {
+                    if (returnTime > 0 && isFinite(carVid.duration) && returnTime < carVid.duration) {
+                        try { carVid.currentTime = returnTime; } catch (e) {}
+                    }
+                    if (!wasPaused) {
+                        explicitlyPaused = false;
+                        tryPlayCarouselActive();
+                    } else {
+                        explicitlyPaused = true;
+                        updatePauseUI();
+                    }
+                }
+
+                if (carVid.readyState >= 1) {
+                    syncReturnTime();
+                } else {
+                    carVid.addEventListener('loadedmetadata', syncReturnTime, { once: true });
+                }
+                updateSoundUI();
+            }
+
+            fsVideo.addEventListener('ended', function () {
+                if (!isFullscreen) return;
+                var nextIdx = (active + 1) % 3;
+                explicitlyPaused = false;
+                loadFullscreenVideo(nextIdx, 0, true);
+            });
+            fsVideo.addEventListener('play', updatePauseUI);
+            fsVideo.addEventListener('pause', updatePauseUI);
+
+            fsStage.addEventListener('click', function () {
+                if (fsVideo.paused) {
+                    explicitlyPaused = false;
+                    fsVideo.muted = !desiredSound;
+                    fsVideo.play().catch(function () {});
+                } else {
+                    explicitlyPaused = true;
+                    fsVideo.pause();
+                }
+                updatePauseUI();
+            });
+
+            fsPlayBtn.addEventListener('click', function () {
+                if (fsVideo.paused) {
+                    explicitlyPaused = false;
+                    fsVideo.muted = !desiredSound;
+                    fsVideo.play().catch(function () {});
+                } else {
+                    explicitlyPaused = true;
+                    fsVideo.pause();
+                }
+                updatePauseUI();
+            });
+
+            fsSoundBtn.addEventListener('click', function () {
+                desiredSound = !desiredSound;
+                fsVideo.muted = !desiredSound;
+                if (fsVideo.paused && !explicitlyPaused) {
+                    fsVideo.play().catch(function () {});
+                }
+                updateSoundUI();
+            });
+
+            fsPrevBtn.addEventListener('click', function () {
+                explicitlyPaused = false;
+                loadFullscreenVideo((active + 2) % 3, 0, true);
+            });
+
+            fsNextBtn.addEventListener('click', function () {
+                explicitlyPaused = false;
+                loadFullscreenVideo((active + 1) % 3, 0, true);
+            });
+
+            fsCloseBtn.addEventListener('click', closeFullscreen);
+
+            /* Swipe en pantalla completa */
+            var fsSwipe = null;
+            fsStage.addEventListener('pointerdown', function (e) {
+                fsSwipe = { x: e.clientX, y: e.clientY };
+            });
+            fsStage.addEventListener('pointerup', function (e) {
+                if (!fsSwipe) return;
+                var dx = e.clientX - fsSwipe.x;
+                var dy = e.clientY - fsSwipe.y;
+                fsSwipe = null;
+                if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+                    explicitlyPaused = false;
+                    var dir = dx < 0 ? 1 : -1;
+                    loadFullscreenVideo((active + dir + 3) % 3, 0, true);
+                }
             });
 
             document.addEventListener('keydown', function (e) {
-                if (e.key === 'Escape' && drawer.classList.contains('is-open')) {
-                    setMenuState(false);
+                if (!isFullscreen) return;
+                if (e.key === 'Escape') closeFullscreen();
+                if (e.key === 'ArrowRight') {
+                    explicitlyPaused = false;
+                    loadFullscreenVideo((active + 1) % 3, 0, true);
+                }
+                if (e.key === 'ArrowLeft') {
+                    explicitlyPaused = false;
+                    loadFullscreenVideo((active + 2) % 3, 0, true);
                 }
             });
+
+            /* Carga diferida al acercarse y reproducción automática cuando es visible */
+            if ('IntersectionObserver' in window) {
+                var preloadObserver = new IntersectionObserver(function (entries) {
+                    if (entries[0].isIntersecting) {
+                        bootstrapCarouselMedia();
+                        preloadObserver.disconnect();
+                    }
+                }, { rootMargin: '450px 0px', threshold: 0 });
+                preloadObserver.observe(root);
+
+                var playObserver = new IntersectionObserver(function (entries) {
+                    carouselVisible = entries[0].isIntersecting;
+                    if (carouselVisible) {
+                        bootstrapCarouselMedia();
+                        tryPlayCarouselActive();
+                    } else if (!isFullscreen) {
+                        pauseAllCarouselVideos(-1);
+                        updatePauseUI();
+                    }
+                }, { threshold: 0.35 });
+                playObserver.observe(root);
+            } else {
+                carouselVisible = true;
+                bootstrapCarouselMedia();
+                tryPlayCarouselActive();
+            }
+
+            document.addEventListener('visibilitychange', function () {
+                if (document.hidden) {
+                    pauseAllCarouselVideos(-1);
+                    if (isFullscreen) {
+                        try { fsVideo.pause(); } catch (e) {}
+                    }
+                    updatePauseUI();
+                } else if (isFullscreen && !explicitlyPaused) {
+                    fsVideo.play().catch(function () {});
+                } else if (carouselVisible && !explicitlyPaused) {
+                    tryPlayCarouselActive();
+                }
+            });
+
+            window.addEventListener('resize', arrangeAtRest);
+            arrangeAtRest();
+            updateSoundUI();
+            updatePauseUI();
         })();
     </script>
 </body>
