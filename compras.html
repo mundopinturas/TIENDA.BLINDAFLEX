@@ -1479,6 +1479,28 @@
 .quick-card .quick-note{font-size:clamp(12px,3.5vw,15px);line-height:1.3;font-weight:500}
 .quick-card .quick-shipping{font-size:clamp(12px,3.6vw,16px);line-height:1.25;font-weight:700}
 
+
+/* Compactación final: conservar legibilidad y mostrar continuidad */
+.hero-offer{gap:6px;margin-bottom:17px}
+.hero-offer .product-bucket-wrap img{max-height:clamp(119px,35vw,166px)}
+.hero-offer .price-ticket{padding:6px 10px 7px}
+.hero-offer .price-label{margin-bottom:1px}
+.price-discount{margin:2px 0;line-height:1.05}
+.price-discount span{padding:3px 8px}
+.hero-offer .price-main{line-height:1.04}
+.hero-offer .price-sub,.hero-offer .tax-price{margin-top:2px}
+.quick-heading{margin-bottom:9px}
+.quick-card{padding-top:8px}
+.quick-card .quick-zone{margin:3px 0 4px}
+.quick-brand-slot{margin:2px 0 3px}
+.quick-brand-slot img{width:132px;max-width:100%;height:32px;padding:0 2px}
+.quick-card .quick-note{margin:3px 0}
+.quick-card .quick-shipping{margin:2px 0 5px}
+.quick-more{display:flex;flex-direction:column;align-items:center;gap:0;margin:5px auto 0;padding:3px 0;font-size:14px;line-height:1.2;width:fit-content;min-height:44px;justify-content:center}
+.quick-more-arrow{color:#00899c;font-size:21px;line-height:1}
+.product-details-band{padding-top:5px;padding-bottom:22px}
+@media(min-width:768px){.hero-offer .product-bucket-wrap img{max-height:190px}}
+
 </style>
 </head>
 <body>
@@ -1506,7 +1528,7 @@
 <div class="quick-grid" aria-label="Financiación y compra directa">
 <article class="quick-card quick-cba"><h3>CÓRDOBA<br>CAPITAL</h3><p class="quick-zone">Y alrededores</p><div class="quick-brand-slot"><span class="quick-reembolso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>PAGO CONTRA REEMBOLSO</span></div><div class="quick-finance"><span>Hasta</span><strong>15</strong><b>CUOTAS SIN INTERÉS</b></div><p class="quick-note">Según tarjeta y banco</p><p class="quick-shipping">Envío gratis en ciudad de Córdoba</p><a class="quick-buy" href="https://wa.me/5493512661626?text=Hola%2C%20estoy%20interesado%20en%20comprar%20Blindaje%20para%20Techos%20de%2020%20kg.%20Quisiera%20consultar%20las%20opciones%20de%20pago%20y%20entrega." target="_blank" rel="noopener noreferrer" data-bf-event="buy_whatsapp_cordoba" data-bf-position="hero">COMPRÁ ACÁ<span>Por WhatsApp</span></a></article>
 <article class="quick-card quick-ml"><h3>RESTO<br>DEL PAÍS</h3><p class="quick-zone">Argentina</p><div class="quick-brand-slot"><img src="assets/images/mercadolibre.png" alt="Mercado Libre" width="106" height="30"/></div><div class="quick-finance"><span>Hasta</span><strong>9</strong><b>CUOTAS SIN INTERÉS</b></div><p class="quick-note">Según publicación</p><p class="quick-shipping">Envío gratis según publicación</p><a class="quick-buy" href="https://www.mercadolibre.com.ar/membrana-liquida-impermeabilizante-techos-20kg-blindaflex/up/MLAU5969930032?wid=MLA4215477568" target="_blank" rel="noopener noreferrer" data-bf-event="buy_mercadolibre" data-bf-position="hero">COMPRÁ ACÁ<span>Por Mercado Libre</span></a></article></div>
-<a class="quick-more" href="#product-details">↓ Conocé todos los beneficios</a>
+<a class="quick-more" href="#product-details"><span>Conocé más sobre el producto</span><span class="quick-more-arrow" aria-hidden="true">↓</span></a>
 
 
             </div>
@@ -1550,122 +1572,6 @@
                     <li><span><strong>Consumo mínimo recomendado:</strong> 1 kg/m² para el sistema completo.</span></li>
                     <li><span><strong>Aplicación:</strong> 3 a 4 manos.</span></li>
                 </ul></div></section></div></div>
-
-        <!-- BLOQUE 4 — SELECCIÓN DEL CANAL DE COMPRA -->
-        <section class="channels-section" aria-labelledby="channels-heading">
-            <div class="container">
-                <h2 class="channels-heading" id="channels-heading">¿Desde dónde nos comprás?</h2>
-
-                <div class="channels-grid">
-                    <!-- BLOQUE IZQUIERDO — CÓRDOBA CAPITAL Y ALREDEDORES -->
-                    <article class="channel-card card-cordoba" id="compra-cordoba" aria-labelledby="card-cba-title">
-                        <div class="channel-body">
-                            <header class="channel-geo">
-                                <h3 class="channel-geo-title" id="card-cba-title">
-                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.3-7-11.5a7 7 0 1 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-                                    <span>CÓRDOBA CAPITAL</span>
-                                </h3>
-                                <span class="channel-geo-sub">Y alrededores</span>
-                            </header>
-
-                            <p class="channel-kicker">Compra directa de fábrica</p>
-
-                            <div class="channel-finance">
-                                <span class="finance-prefix">Hasta</span>
-                                <strong class="finance-number">15</strong>
-                                <span class="finance-label">CUOTAS SIN INTERÉS</span>
-                                <span class="finance-note">Según tarjeta y banco.</span>
-                            </div>
-
-                            <div class="channel-benefits">
-                                <div class="channel-benefit">
-                                    <span class="benefit-head">
-                                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="14" height="12" rx="1.5"/><path d="M15 8h4l3 3v5h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
-                                        <span>ENVÍO GRATIS</span>
-                                    </span>
-                                    <span class="benefit-sub">En ciudad de Córdoba.</span>
-                                </div>
-
-                                <div class="channel-benefit benefit-priority">
-                                    <span class="benefit-head">
-                                        <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-                                        <span>ENTREGA EN EL DÍA</span>
-                                    </span>
-                                    <span class="benefit-sub">Pedidos antes de las 11 h. Sujeto a zona de cobertura y disponibilidad.</span>
-                                </div>
-                            </div>
-
-                            <div class="channel-trust-box">
-                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
-                                <span>PAGÁ CUANDO RECIBÍS</span>
-                            </div>
-                        </div>
-
-                        <a class="channel-btn btn-buy-cordoba" data-bf-event="buy_whatsapp_cordoba" data-bf-position="main" href="https://wa.me/5493512661626?text=Hola%2C%20estoy%20interesado%20en%20comprar%20Blindaje%20para%20Techos%20de%2020%20kg.%20Quisiera%20consultar%20las%20opciones%20de%20pago%20y%20entrega." target="_blank" rel="noopener noreferrer">
-                            <span class="btn-main-row">
-                                <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#25D366" d="M16.01 3.2A12.7 12.7 0 0 0 5.1 22.4L3.3 29l6.8-1.8A12.8 12.8 0 1 0 16 3.2zm0 23.3c-2 0-4-.5-5.6-1.6l-.4-.2-4 1.1 1.1-3.9-.3-.4A10.6 10.6 0 1 1 16 26.5zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.2 1.4 3.4c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.6.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg>
-                                <span>COMPRÁ ACÁ</span>
-                            </span>
-                            <span class="btn-sub-row">Atención por WhatsApp</span>
-                        </a>
-                    </article>
-
-                    <!-- BLOQUE DERECHO — RESTO DEL PAÍS (MERCADO LIBRE) -->
-                    <article class="channel-card card-ml" id="compra-nacional" aria-labelledby="card-ml-title">
-                        <div class="channel-body">
-                            <header class="channel-geo">
-                                <h3 class="channel-geo-title" id="card-ml-title">
-                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.3-7-11.5a7 7 0 1 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-                                    <span>RESTO DEL PAÍS</span>
-                                </h3>
-                                <span class="channel-geo-sub">Argentina</span>
-                            </header>
-
-                            <p class="channel-kicker">Comprá a través de</p>
-
-                            <div class="ml-logo-wrap">
-                                <img src="assets/images/mercadolibre.png" alt="Mercado Libre"/>
-                            </div>
-
-                            <div class="channel-finance">
-                                <span class="finance-prefix">Hasta</span>
-                                <strong class="finance-number">9</strong>
-                                <span class="finance-label">CUOTAS SIN INTERÉS</span>
-                            </div>
-
-                            <div class="channel-benefits">
-                                <div class="channel-benefit">
-                                    <span class="benefit-head">
-                                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="14" height="12" rx="1.5"/><path d="M15 8h4l3 3v5h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
-                                        <span>ENVÍO GRATIS</span>
-                                    </span>
-                                    <span class="benefit-sub">Según condiciones de la publicación.</span>
-                                </div>
-
-                                <div class="channel-benefit">
-                                    <span class="benefit-head">
-                                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                                        <span>COMPRA PROTEGIDA</span>
-                                    </span>
-                                </div>
-                            </div>
-
-                            <div class="channel-trust-box">
-                                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-                                <span>PAGÁ CON SEGURIDAD</span>
-                            </div>
-
-                            <p class="ml-disclaimer">Financiación, envío y protección de compra sujetos a las condiciones vigentes de Mercado Libre.</p>
-                        </div>
-
-                        <a class="channel-btn btn-buy-ml" data-bf-event="buy_mercadolibre" data-bf-position="main" href="https://www.mercadolibre.com.ar/membrana-liquida-impermeabilizante-techos-20kg-blindaflex/up/MLAU5969930032?wid=MLA4215477568" target="_blank" rel="noopener noreferrer">
-                            <span class="btn-main-row">COMPRÁ ACÁ</span>
-                            <span class="btn-sub-row">A través de Mercado Libre</span>
-                        </a>
-                    </article>
-                </div>
-            </div>
-        </section>
 
         <!-- BLOQUE 5 — CONTACTO DIRECTO -->
         <section class="contact-section" aria-labelledby="contact-heading">
