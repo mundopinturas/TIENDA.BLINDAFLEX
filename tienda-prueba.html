@@ -1462,6 +1462,17 @@
 .channels-grid{gap:26px}
 .channels-heading{margin-bottom:16px}
 
+
+/* Jerarquía comercial: precio y ubicación */
+.product-hero .product-title{font-size:clamp(23px,6.3vw,36px)}
+.hero-offer .price-ticket{padding:12px 12px 13px}
+.price-discount{display:flex;align-items:center;justify-content:center;gap:12px;margin:5px 0 4px;line-height:1.2}
+.price-discount del{font-size:clamp(19px,5.5vw,28px);font-weight:650;color:#697980;text-decoration-thickness:2px}
+.price-discount span{background:#00afc6;color:#071a24;font-size:clamp(13px,4vw,19px);font-weight:900;padding:5px 9px;border-radius:5px;white-space:nowrap}
+.quick-card{padding-top:12px}
+.quick-card h3{font-size:clamp(17px,5.1vw,25px);line-height:1.04;letter-spacing:-.025em;font-weight:900}
+.quick-card .quick-zone{font-size:clamp(13px,3.8vw,17px);font-weight:750;margin:5px 0 7px}
+
 </style>
 </head>
 <body>
@@ -1484,11 +1495,11 @@
 
 <div class="hero-offer">                <div class="product-bucket-wrap">
                     <img src="assets/images/balde.techo.png" alt="Blindaje para Techos de 20 kg – Blindaflex" fetchpriority="high"/>
-                </div><div class="price-ticket"><span class="price-label">PRECIO FINAL</span><div class="price-main">$168.000</div><p class="price-sub">Balde de 20 kg</p><p class="tax-price">Precio sin impuestos nacionales: $138.842,98</p></div></div>
+                </div><div class="price-ticket"><span class="price-label">PRECIO FINAL</span><div class="price-discount"><del aria-label="Precio anterior: 210.000 pesos">$210.000</del><span>20% OFF</span></div><div class="price-main">$168.000</div><p class="price-sub">Balde de 20 kg</p><p class="tax-price">Precio sin impuestos nacionales: $138.842,98</p></div></div>
 <h2 class="quick-heading">Elegí dónde comprar</h2>
 <div class="quick-grid" aria-label="Financiación y compra directa">
-<article class="quick-card quick-cba"><h3>CÓRDOBA CAPITAL</h3><p class="quick-zone">Y alrededores</p><div class="quick-brand-slot"><span class="quick-reembolso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>PAGO CONTRA REEMBOLSO</span></div><div class="quick-finance"><span>Hasta</span><strong>15</strong><b>CUOTAS SIN INTERÉS</b></div><p class="quick-note">Según tarjeta y banco</p><p class="quick-shipping">Envío gratis en ciudad de Córdoba</p><a class="quick-buy" href="https://wa.me/5493512661626?text=Hola%2C%20estoy%20interesado%20en%20comprar%20Blindaje%20para%20Techos%20de%2020%20kg.%20Quisiera%20consultar%20las%20opciones%20de%20pago%20y%20entrega." target="_blank" rel="noopener noreferrer" data-bf-event="buy_whatsapp_cordoba" data-bf-position="hero">COMPRÁ ACÁ<span>Por WhatsApp</span></a></article>
-<article class="quick-card quick-ml"><h3>RESTO DEL PAÍS</h3><p class="quick-zone">Argentina</p><div class="quick-brand-slot"><img src="assets/images/mercadolibre.png" alt="Mercado Libre" width="106" height="30"/></div><div class="quick-finance"><span>Hasta</span><strong>9</strong><b>CUOTAS SIN INTERÉS</b></div><p class="quick-note">Según publicación</p><p class="quick-shipping">Envío gratis según publicación</p><a class="quick-buy" href="https://www.mercadolibre.com.ar/membrana-liquida-impermeabilizante-techos-20kg-blindaflex/up/MLAU5969930032?wid=MLA4215477568" target="_blank" rel="noopener noreferrer" data-bf-event="buy_mercadolibre" data-bf-position="hero">COMPRÁ ACÁ<span>Por Mercado Libre</span></a></article></div>
+<article class="quick-card quick-cba"><h3>CÓRDOBA<br>CAPITAL</h3><p class="quick-zone">Y alrededores</p><div class="quick-brand-slot"><span class="quick-reembolso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>PAGO CONTRA REEMBOLSO</span></div><div class="quick-finance"><span>Hasta</span><strong>15</strong><b>CUOTAS SIN INTERÉS</b></div><p class="quick-note">Según tarjeta y banco</p><p class="quick-shipping">Envío gratis en ciudad de Córdoba</p><a class="quick-buy" href="https://wa.me/5493512661626?text=Hola%2C%20estoy%20interesado%20en%20comprar%20Blindaje%20para%20Techos%20de%2020%20kg.%20Quisiera%20consultar%20las%20opciones%20de%20pago%20y%20entrega." target="_blank" rel="noopener noreferrer" data-bf-event="buy_whatsapp_cordoba" data-bf-position="hero">COMPRÁ ACÁ<span>Por WhatsApp</span></a></article>
+<article class="quick-card quick-ml"><h3>RESTO<br>DEL PAÍS</h3><p class="quick-zone">Argentina</p><div class="quick-brand-slot"><img src="assets/images/mercadolibre.png" alt="Mercado Libre" width="106" height="30"/></div><div class="quick-finance"><span>Hasta</span><strong>9</strong><b>CUOTAS SIN INTERÉS</b></div><p class="quick-note">Según publicación</p><p class="quick-shipping">Envío gratis según publicación</p><a class="quick-buy" href="https://www.mercadolibre.com.ar/membrana-liquida-impermeabilizante-techos-20kg-blindaflex/up/MLAU5969930032?wid=MLA4215477568" target="_blank" rel="noopener noreferrer" data-bf-event="buy_mercadolibre" data-bf-position="hero">COMPRÁ ACÁ<span>Por Mercado Libre</span></a></article></div>
 <a class="quick-more" href="#product-details">↓ Conocé todos los beneficios</a>
 
 
