@@ -1415,7 +1415,21 @@
             color: rgba(255, 255, 255, 0.62);
             margin-top: 4px;
         }
-    </style>
+    
+/* Ajustes de presentación y conversión, exclusivos de esta página */
+.product-info{max-width:680px;margin:0 auto;border:1px solid #dbe5e9;border-radius:14px;overflow:hidden;text-align:left}
+.product-summary{background:#102e3d;padding:13px 10px 10px;color:white}
+.product-desc{color:white;text-align:center;font-size:14px;line-height:1.45;margin:0 auto 10px}
+.features-row{border-top:1px solid #45606c;border-bottom:0;margin:0 auto;padding:10px 0 0;gap:5px}
+.feature-icon{background:#244653;color:#63e2ee;width:32px;height:32px}.feature-label{color:white;font-size:clamp(10px,2.7vw,13px)}
+.specs-list{display:grid;grid-template-columns:1fr 1fr;gap:0 12px;max-width:none;background:#f2f6f7;padding:7px 12px;font-size:13px;text-align:left}
+.specs-list li{display:block;padding:6px 0;border-bottom:1px solid #dbe5e9;line-height:1.35}.specs-list li::before{display:none}.specs-list li:nth-child(4){grid-column:1/-1;grid-row:3}.specs-list li:nth-child(4){border-bottom:0}
+.price-block{padding:12px 0 18px}.price-ticket{max-width:680px;margin:auto;background:#f2f6f7;border:1px solid #dbe5e9;border-top:3px solid #00afc6;border-radius:12px;padding:13px 10px}.price-label{font-size:11px;font-weight:800;letter-spacing:.09em;display:block;margin-bottom:6px}.price-sub{font-size:15px;margin-top:7px}.tax-price{font-size:12px;margin-top:5px;color:#52636b}
+.channels-heading{margin-bottom:10px}.channel-jumps{display:grid;grid-template-columns:1fr 1fr;gap:7px;max-width:680px;margin:0 auto 10px}.channel-jumps a{padding:9px 5px;border-radius:8px;background:#e4f6f8;color:#071a24;font-size:12px;font-weight:800;text-align:center;display:flex;align-items:center;justify-content:center;min-height:44px}.channel-jumps a:last-child{background:#fff2a1}.channels-grid{grid-template-columns:1fr;gap:12px;max-width:680px;margin:auto}.channel-card{padding:12px;scroll-margin-top:75px;gap:8px}.channel-body{display:grid;grid-template-columns:minmax(0, .9fr) minmax(0,1.1fr);gap:7px 10px;align-items:center}.channel-geo{grid-column:1/-1;margin:0;flex-direction:row;justify-content:center;flex-wrap:wrap;gap:4px 7px}.channel-geo-title{font-size:17px}.channel-geo-sub{font-size:13px}.card-cordoba .channel-geo-sub{color:#071a24}.channel-kicker{grid-column:1/-1;margin:0;font-size:13px}.channel-finance{margin:0;padding:8px 4px}.finance-number{font-size:46px}.finance-label{font-size:12px}.finance-note,.finance-prefix{font-size:12px}.channel-benefits{margin:0;gap:7px;text-align:left}.channel-benefit{align-items:flex-start}.benefit-head{font-size:12px;justify-content:flex-start}.benefit-sub{font-size:11px}.card-cordoba .benefit-priority{background:transparent;padding:0}.channel-trust-box{grid-column:1/-1;margin:0;padding:8px;font-size:13px}.channel-btn{min-height:48px;padding:8px}.btn-main-row{font-size:16px}.btn-sub-row{font-size:12px}.card-ml .channel-kicker{display:none}.ml-logo-wrap{grid-column:1/-1;margin:0 auto;padding:3px 12px}.ml-logo-wrap img{width:115px;max-height:45px;object-fit:contain}.ml-disclaimer{grid-column:1/-1;margin:0;font-size:11px}.channels-section{padding-bottom:18px}
+.roof-compare{position:relative;max-width:680px;margin:auto;overflow:hidden;border-radius:12px;background:#dbe5e9;isolation:isolate}.roof-compare img{width:100%;height:auto;display:block}.roof-compare .roof-before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(0 calc(100% - var(--split)) 0 0)}.roof-tag{position:absolute;top:10px;padding:5px 9px;border-radius:5px;font-size:12px;font-weight:800;background:#071a24;color:white;pointer-events:none}.roof-tag.before{left:10px}.roof-tag.after{right:10px;background:#00afc6;color:#071a24}.roof-divider{position:absolute;top:0;bottom:0;left:var(--split);width:3px;background:white;transform:translateX(-50%);pointer-events:none}.roof-divider span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:white;color:#071a24;border:2px solid #00afc6;display:grid;place-items:center;font-size:23px;font-weight:800}.roof-compare input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}.roof-compare:focus-within{outline:3px solid #00899c;outline-offset:3px}.compare-hint{text-align:center;font-size:13px;font-weight:600;margin-top:8px}.factory-card img[hidden]{display:none}.factory-body{padding:14px}.factory-body .illustrative-note{font-size:11px}
+@media(min-width:768px){.channel-card{padding:16px 22px}.channel-body{gap:10px 22px}.benefit-head{font-size:15px}.benefit-sub{font-size:13px}.finance-label{font-size:15px}.specs-list{font-size:15px}}
+
+</style>
 </head>
 <body>
 
@@ -1439,7 +1453,7 @@
                     <img src="assets/images/balde.techo.png" alt="Blindaje para Techos de 20 kg – Blindaflex" fetchpriority="high"/>
                 </div>
 
-                <p class="product-desc">Membrana líquida impermeabilizante elastomérica 100% acrílica con nanotecnología hidrorrepelente. Forma una película flexible que protege tu techo de las filtraciones y la humedad.</p>
+                <div class="product-info"><div class="product-summary"><p class="product-desc">Membrana líquida impermeabilizante elastomérica 100% acrílica con nanotecnología hidrorrepelente. Forma una película flexible que protege tu techo de las filtraciones y la humedad.</p>
 
                 <div class="features-row" aria-label="Características principales">
                     <div class="feature-item">
@@ -1468,21 +1482,22 @@
                     </div>
                 </div>
 
-                <ul class="specs-list" aria-label="Especificaciones técnicas">
+                </div><ul class="specs-list" aria-label="Especificaciones técnicas">
                     <li><span><strong>Presentación:</strong> 20 kg.</span></li>
-                    <li><span>Ideal para techos de losa y chapa.</span></li>
+                    <li><span><strong>Superficies:</strong> Losa y chapa.</span></li>
                     <li><span><strong>Colores:</strong> blanco y gris.</span></li>
                     <li><span><strong>Consumo mínimo recomendado:</strong> 1 kg/m² para el sistema completo.</span></li>
                     <li><span><strong>Aplicación:</strong> 3 a 4 manos.</span></li>
-                </ul>
+                </ul></div>
             </div>
         </section>
 
         <!-- BLOQUE 3 — PRECIO -->
         <section class="price-block" aria-label="Precio del producto">
             <div class="container">
+                <div class="price-ticket"><span class="price-label">PRECIO DEL PRODUCTO</span>
                 <div class="price-main">$168.000</div>
-                <p class="price-sub">Precio final · Presentación de 20 kg</p>
+                <p class="price-sub">Precio final · Presentación de 20 kg</p><p class="tax-price">Precio sin impuestos nacionales: $138.842,98</p></div>
             </div>
         </section>
 
@@ -1491,9 +1506,9 @@
             <div class="container">
                 <h2 class="channels-heading" id="channels-heading">¿Desde dónde nos comprás?</h2>
 
-                <div class="channels-grid">
+                <nav class="channel-jumps" aria-label="Elegí tu zona de compra"><a href="#compra-cordoba">Córdoba y alrededores ↓</a><a href="#compra-nacional">Resto del país · Mercado Libre ↓</a></nav><div class="channels-grid">
                     <!-- BLOQUE IZQUIERDO — CÓRDOBA CAPITAL Y ALREDEDORES -->
-                    <article class="channel-card card-cordoba" aria-labelledby="card-cba-title">
+                    <article class="channel-card card-cordoba" id="compra-cordoba" aria-labelledby="card-cba-title">
                         <div class="channel-body">
                             <header class="channel-geo">
                                 <h3 class="channel-geo-title" id="card-cba-title">
@@ -1546,7 +1561,7 @@
                     </article>
 
                     <!-- BLOQUE DERECHO — RESTO DEL PAÍS (MERCADO LIBRE) -->
-                    <article class="channel-card card-ml" aria-labelledby="card-ml-title">
+                    <article class="channel-card card-ml" id="compra-nacional" aria-labelledby="card-ml-title">
                         <div class="channel-body">
                             <header class="channel-geo">
                                 <h3 class="channel-geo-title" id="card-ml-title">
@@ -1683,17 +1698,14 @@
                 <!-- BLOQUE 7 — MIRÁ LA DIFERENCIA -->
                 <section class="info-block" aria-labelledby="compare-heading">
                     <h2 class="block-title" id="compare-heading">Mirá la diferencia</h2>
-                    <div class="compare-header-bar">ANTES | DESPUÉS</div>
-                    <div class="compare-grid">
-                        <figure class="compare-figure">
-                            <img src="assets/images/techo-sin-blindaflex.png" alt="Techo sin aplicación de Blindaflex" loading="lazy" decoding="async"/>
-                            <figcaption class="compare-caption">ANTES</figcaption>
-                        </figure>
-                        <figure class="compare-figure">
-                            <img src="assets/images/techo-con-blindaflex.png" alt="Techo protegido con Blindaje para Techos Blindaflex" loading="lazy" decoding="async"/>
-                            <figcaption class="compare-caption after">DESPUÉS</figcaption>
-                        </figure>
-                    </div>
+                    
+                    <div class="roof-compare" style="--split:50%">
+                        <img src="assets/images/techo-con-blindaflex.png" alt="Techo protegido con Blindaflex" loading="lazy" decoding="async"/>
+                        <img class="roof-before" src="assets/images/techo-sin-blindaflex.png" alt="Techo antes de la aplicación" loading="lazy" decoding="async"/>
+                        <span class="roof-tag before">ANTES</span><span class="roof-tag after">DESPUÉS</span>
+                        <div class="roof-divider" aria-hidden="true"><span>↔</span></div>
+                        <input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después" oninput="this.parentElement.style.setProperty('--split',this.value+'%')"/>
+                    </div><p class="compare-hint">Deslizá para descubrir la diferencia.</p>
                     <p class="illustrative-note">Imágenes ilustrativas del resultado tras una correcta preparación de la superficie y aplicación de Blindaje para Techos.</p>
                 </section>
 
@@ -1701,7 +1713,7 @@
                 <section class="info-block" aria-labelledby="factory-heading">
                     <h2 class="block-title" id="factory-heading">Somos fabricantes</h2>
                     <figure class="factory-card">
-                        <img src="assets/images/somos-fabricantes.jpeg" alt="Blindaflex, fabricantes argentinos de pinturas impermeabilizantes" loading="lazy" decoding="async"/>
+                        <img src="assets/images/somos-fabricantes.jpeg" onerror="this.hidden=true" alt="Blindaflex, fabricantes argentinos de pinturas impermeabilizantes" loading="lazy" decoding="async"/>
                         <figcaption class="factory-body">
                             <p>Somos fabricantes argentinos de pinturas impermeabilizantes y recubrimientos hidrorrepelentes. Desarrollamos nuestros productos en Córdoba y brindamos asesoramiento directo del fabricante.</p>
                             <p class="illustrative-note">Imagen ilustrativa.</p>
