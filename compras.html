@@ -44,10 +44,19 @@
     }
     </script>
 
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7L3FQBX14T"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-7L3FQBX14T');
+    </script>
+
     <!-- Preparación de medición publicitaria (GA4 y TikTok Pixel) -->
     <script>
         window.BF_TRACKING_CONFIG = {
-            ga4Id: '',
+            ga4Id: 'G-7L3FQBX14T',
             tiktokPixelId: ''
         };
 
