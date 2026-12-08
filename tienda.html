@@ -1376,8 +1376,27 @@ html { scroll-behavior:auto!important; }
 #main-store .bf-vbtn,#main-store .bf-sound,.pricing-loader {backdrop-filter:none!important;-webkit-backdrop-filter:none!important;}
 /* Los elementos de interfaz no deben superponer una capa oscura al contenido. */
 #cart-overlay,#mobile-overlay {display:none!important;}
-</style></head>
+</style><!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1504854331579817');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
+</head>
 <body>
+<!-- Meta Pixel fallback -->
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1504854331579817&ev=PageView&noscript=1"
+/></noscript>
+
 <!-- HEADER -->
 <header>
 <div class="container header-content">
@@ -3037,7 +3056,13 @@ html { scroll-behavior:auto!important; }
 </script>
 <dialog aria-label="Demostración Blindaflex" class="bf-video-dialog" id="bf-video-dialog"><button aria-label="Cerrar video" class="bf-video-close" type="button">×</button><div id="bf-video-player"></div><nav aria-label="Navegar entre videos" class="bf-modal-nav"><button aria-label="Video anterior" id="bf-modal-prev" type="button">‹</button><div id="bf-modal-swipe"><strong aria-live="polite" id="bf-modal-count"></strong><span>Deslizá aquí para cambiar de video</span></div><button aria-label="Video siguiente" id="bf-modal-next" type="button">›</button></nav><a id="bf-video-external" rel="noopener noreferrer" target="_blank">Ver en YouTube si no se reproduce</a></dialog>
 <script>
-window.bfTrackEvent=function(name){window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:name,product:'blindaje_techos'});};
+window.bfTrackEvent=function(name){
+  window.dataLayer=window.dataLayer||[];
+  window.dataLayer.push({event:name,product:'blindaje_techos'});
+  if (['whatsapp_direct_order','whatsapp_order','whatsapp_application','whatsapp_assistance','whatsapp_checkout'].includes(name) && typeof window.fbq === 'function') {
+    try { window.fbq('track','Contact',{content_name:'Blindaje para Techos',contact_method:'WhatsApp',contact_source:name}); } catch (err) { /* Tracking must not interrupt WhatsApp. */ }
+  }
+};
 (function(){const track=document.getElementById('bf-more-track'), dialog=document.getElementById('bf-video-dialog'), player=document.getElementById('bf-video-player');let trigger;
 for(const [id,dir] of [['bf-more-prev',-1],['bf-more-next',1]])document.getElementById(id).addEventListener('click',()=>track.scrollBy({left:dir*track.clientWidth*.8,behavior:'smooth'}));
 const tiles=Array.from(track.querySelectorAll('[data-video-id]'));let current=0;
