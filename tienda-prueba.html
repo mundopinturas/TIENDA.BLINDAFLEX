@@ -1325,6 +1325,21 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 #main-store .bf-finance-banner img{display:block;width:100%;height:auto;object-fit:contain;border-radius:12px}
 @media(max-width:600px){#main-store .bf-finance-banner{width:calc(100% - 24px);margin-bottom:22px}}
 </style>
+
+<style id="bf-logistics-photos-larger-v13">
+/* Fotografías de entrega y pago más legibles, manteniendo el ancho de las tarjetas. */
+#main-store .bf-logistics-row{gap:15px!important;padding:14px 15px!important;align-items:center!important}
+#main-store .bf-logistics-photo{width:112px!important;height:112px!important;flex:0 0 112px!important;border-radius:12px!important;border:1px solid #c9dde2!important;background:#fff!important}
+#main-store .bf-logistics-photo img{width:100%!important;height:100%!important;object-fit:cover!important}
+#main-store .bf-logistics-content{flex:1 1 0!important;min-width:0!important}
+@media(max-width:420px){
+ #main-store .bf-logistics-row{gap:12px!important;padding:12px!important}
+ #main-store .bf-logistics-photo{width:100px!important;height:100px!important;flex:0 0 100px!important}
+ #main-store .bf-logistics-content strong{font-size:16px!important}
+ #main-store .bf-logistics-content p{font-size:13px!important}
+}
+@media(max-width:350px){#main-store .bf-logistics-photo{width:88px!important;height:88px!important;flex-basis:88px!important}}
+</style>
 </head>
 <body>
 <!-- HEADER -->
