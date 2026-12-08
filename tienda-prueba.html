@@ -1165,6 +1165,40 @@ html{scroll-behavior:smooth;scroll-padding-top:86px}
 @media (max-width:500px){#main-store .bf-finance-actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px}#main-store .bf-finance-select{width:100%;min-width:0;padding:9px 7px;font-size:14px}#main-store .bf-other-plans{min-width:0;max-width:none;width:100%}#main-store .bf-other-plans summary{font-size:14px;padding:9px 7px}#main-store .bf-other-plans[open]{grid-column:span 2}}
 @media (min-width:750px){#main-store .bf-finance-list{display:grid;grid-template-columns:1fr 1fr;gap:15px}#main-store .bf-finance-card{display:flex;flex-direction:column}#main-store .bf-finance-actions{margin-top:auto;padding-top:13px}#main-store .bf-finance-card .bf-other-plans[open]{flex:1 1 100%}}
 @media (max-width:500px){#main-store .bf-hero-proof{gap:6px}#main-store .bf-hero-proof span{font-size:13px}#main-store .bf-finance-offer{padding:17px 13px}#main-store .bf-finance-bank strong{font-size:19px}#main-store .bf-finance-card{padding:16px 12px}#main-store .bf-finance-price-number{font-size:36px}#main-store .bf-finance-select{flex:1 1 145px}#main-store .bf-finance-conditions{font-size:13px}}
+
+/* Diseño compacto de financiación: valor de cuota primero, total siempre visible */
+#main-store .bf-finance-offer{max-width:840px;padding:18px 15px;border-radius:13px;box-shadow:none}
+#main-store .bf-finance-head h2{font-size:23px;text-align:left;margin:5px 0}
+#main-store .bf-finance-head{text-align:left}
+#main-store .bf-finance-intro{font-size:16px;font-weight:600;margin:4px 0}
+#main-store .bf-finance-reference{font-size:13px;margin:5px 0 16px}
+#main-store .bf-finance-list{display:flex;flex-direction:column;gap:0}
+#main-store .bf-plan-row{padding:15px 0;border-top:1px solid #dce7e9;background:#fff}
+#main-store .bf-plan-top{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+#main-store .bf-plan-logo{width:83px;min-width:83px;height:42px;display:flex;align-items:center;justify-content:center;gap:2px;border:1px solid #d9e4e7;border-radius:7px;background:#fff;overflow:hidden}
+#main-store .bf-brand-name{font-weight:900;font-size:14px;letter-spacing:-.4px}
+#main-store .bf-brand-cordobesa{color:#008b9c}#main-store .bf-brand-santander{color:#e52329}#main-store .bf-brand-naranja{color:#fa6900}
+#main-store .bf-brand-visa{font-style:italic;font-weight:900;font-size:18px;color:#193b89}
+#main-store .bf-brand-master{display:flex;margin-left:2px}#main-store .bf-brand-master i{width:16px;height:16px;border-radius:50%;background:#e52d27;display:block}#main-store .bf-brand-master i+i{background:#f6a51b;margin-left:-6px;opacity:.88}
+#main-store .bf-plan-identity{display:flex;flex-direction:column;gap:2px;min-width:0}#main-store .bf-plan-identity strong{font-size:16px;line-height:1.15;color:#071a24}#main-store .bf-plan-identity small{font-size:12px;color:#64747a}
+#main-store .bf-plan-middle{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#main-store .bf-plan-main{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+#main-store .bf-plan-count{font-size:15px;font-weight:750;color:#243944}
+#main-store .bf-plan-installment{font-size:clamp(24px,6.5vw,33px);font-weight:900;color:#00879a;letter-spacing:-.6px;line-height:1.1}
+#main-store .bf-plan-off{font-size:13px;background:#f65a03;color:#fff;font-weight:900;border-radius:5px;padding:5px 7px;white-space:nowrap}
+#main-store .bf-plan-bottom{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:5px;color:#586970;font-size:13px}#main-store .bf-plan-bottom strong{color:#243944}#main-store .bf-plan-old{color:#8a969a}
+#main-store .bf-plan-change{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:11px}
+#main-store .bf-plan-change label{font-size:14px;color:#34434a;font-weight:700}
+#main-store .bf-plan-change select{width:145px;max-width:52%;height:42px;border:1.5px solid #a9c8cf;border-radius:7px;padding:5px 9px;background:#fff;color:#071a24;font-size:15px;font-weight:800}
+#main-store .bf-plan-choose{display:block;width:100%;text-align:center;margin-top:10px;background:#eaf8fa;color:#006c80;border:1px solid #a4dbe4;border-radius:7px;min-height:42px;padding:8px 10px;font-size:14px;font-weight:850;cursor:pointer}
+#main-store .bf-plan-choose span{font-size:21px;vertical-align:-1px;margin-left:3px}
+#main-store .bf-cash-banner{margin-top:8px;padding:13px;justify-content:space-between;text-align:left;gap:9px;border-radius:10px;background:#f3fbfc}
+#main-store .bf-cash-banner-badge{font-size:18px;padding:8px}
+#main-store .bf-cash-banner-info{align-items:flex-start;flex:1;min-width:140px}
+#main-store .bf-cash-banner-info strong{font-size:29px}
+#main-store .bf-cash-banner button{font-size:13px;min-height:40px;padding:8px 10px}
+@media(min-width:750px){#main-store .bf-finance-list{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}#main-store .bf-plan-row{padding:17px 0}}
+
 </style></head>
 <body>
 <!-- HEADER -->
@@ -1659,43 +1693,52 @@ html{scroll-behavior:smooth;scroll-padding-top:86px}
 
         /* Oferta superior: las cuotas están a la vista, los planes alternativos son opcionales. */
         function renderOfferPlans(basePrice) {
-            const container = document.getElementById('bf-finance-list');
-            if (!container || state.renderedOfferPrice === basePrice) return;
-            state.renderedOfferPrice = basePrice;
-            const groups = [
-                {card:'Cordobesa', bank:'Bancor', name:'Cordobesa', note:'Tarjeta Cordobesa'},
-                {card:'Santander', bank:'Santander', name:'Santander', note:'Visa o Mastercard Santander'},
-                {card:'Visa', bank:'', name:'Visa / Mastercard', note:'Otros bancos adheridos · según entidad'},
-                {card:'Naranja X', bank:'Naranja X', name:'Naranja X', note:'Tarjeta Naranja X'}
+            const container=document.getElementById('bf-finance-list');
+            if(!container || state.renderedOfferPrice===basePrice) return;
+            state.renderedOfferPrice=basePrice;
+            const groups=[
+                {card:'Cordobesa',bank:'Bancor',name:'Cordobesa',sub:'Banco de Córdoba',brand:'cordobesa'},
+                {card:'Santander',bank:'Santander',name:'Santander',sub:'Visa y Mastercard Santander',brand:'santander'},
+                {card:'Visa',bank:'',name:'Visa / Mastercard',sub:'Otros bancos adheridos',brand:'visa'},
+                {card:'Naranja X',bank:'Naranja X',name:'Naranja X',sub:'Tarjeta Naranja X',brand:'naranja'}
             ];
-            container.innerHTML = groups.map((g,idx)=>{
-                const scales=g.bank ? BLINDAFLEX_FINANCING.getInstallments(g.card,g.bank) : BLINDAFLEX_FINANCING.scales.general;
+            container.innerHTML=groups.map((g,idx)=>{
+                const scales=g.bank?BLINDAFLEX_FINANCING.getInstallments(g.card,g.bank):BLINDAFLEX_FINANCING.scales.general;
                 const max=scales[0];
-                const leadPay={method:'credito',installments:max};
-                const off=bfDiscountPercent(leadPay);
-                const total=bfPromoTotal(basePrice,leadPay);
-                const other=scales.slice(1).map(n=>{
-                    const p={method:'credito',installments:n};
-                    const pct=bfDiscountPercent(p);
-                    const price=bfPromoTotal(basePrice,p);
-                    return `<button type="button" class="bf-installment-choice" onclick="appPricing.selectOfferPlan('${g.card}','${g.bank}',${n})" aria-label="Elegir ${n} cuotas con ${g.name}">
-                        <span class="bf-choice-left"><strong>${n} cuotas sin interés</strong>${pct?`<span class="bf-off-chip">${pct}% OFF</span>`:''}</span>
-                        <span class="bf-choice-right"><strong>${fmtMoney(price/n)}</strong><small>por cuota</small></span>
-                    </button>`;
-                }).join('');
-                return `<article class="bf-finance-card ${idx===0?'bf-finance-featured':''}">
-                    <div class="bf-finance-bank"><strong>${g.name}</strong><span>${g.note}</span></div>
-                    <div class="bf-finance-terms"><span class="bf-finance-count">${max} cuotas sin interés</span>${off?`<span class="bf-off-chip">${off}% OFF</span>`:''}</div>
-                    <div class="bf-finance-price"><span class="bf-finance-price-number">${fmtMoney(total/max)}</span><span class="bf-finance-price-unit">por cuota</span></div>
-                    <div class="bf-finance-small">Total del plan: ${fmtMoney(total)}</div>
-                    <div class="bf-finance-actions"><button class="bf-finance-select" type="button" onclick="appPricing.selectOfferPlan('${g.card}','${g.bank}',${max})">Elegir este plan</button>
-                    ${other?`<details class="bf-other-plans"><summary>Ver otras cuotas <span aria-hidden="true">▾</span></summary><div class="bf-other-options">${other}</div></details>`:''}</div>
+                const pct=bfDiscountPercent({method:'credito',installments:max});
+                const total=bfPromoTotal(basePrice,{method:'credito',installments:max});
+                const options=scales.map(n=>`<option value="${n}">${n} cuotas${bfDiscountPercent({method:'credito',installments:n})?' · '+bfDiscountPercent({method:'credito',installments:n})+'% OFF':''}</option>`).join('');
+                const brand=g.brand==='visa'?'<span class="bf-brand-visa">VISA</span><span class="bf-brand-master"><i></i><i></i></span>':`<span class="bf-brand-name bf-brand-${g.brand}">${g.name}</span>`;
+                return `<article class="bf-plan-row" data-plan="${idx}" data-card="${g.card}" data-bank="${g.bank}">
+                    <div class="bf-plan-top"><div class="bf-plan-logo" aria-label="${g.name}">${brand}</div><div class="bf-plan-identity"><strong>${g.name}</strong><small>${g.sub}</small></div></div>
+                    <div class="bf-plan-middle"><div class="bf-plan-main"><span class="bf-plan-count">${max} cuotas sin interés de</span><strong class="bf-plan-installment">${fmtMoney(total/max)}</strong></div><span class="bf-plan-off" ${pct?'':'hidden'}>${pct}% OFF</span></div>
+                    <div class="bf-plan-bottom"><span class="bf-plan-total">Total: <strong>${fmtMoney(total)}</strong></span><span class="bf-plan-old" ${pct?'':'hidden'}>Antes <s>${fmtMoney(basePrice)}</s></span></div>
+                    <div class="bf-plan-change"><label for="bf-plan-qty-${idx}">¿Preferís menos cuotas?</label><select id="bf-plan-qty-${idx}" aria-label="Cantidad de cuotas ${g.name}" onchange="appPricing.previewOfferPlan(${idx},this.value)">${options}</select></div>
+                    <button type="button" class="bf-plan-choose" onclick="appPricing.choosePreviewOffer(${idx})">Armar pedido con esta financiación <span aria-hidden="true">›</span></button>
                 </article>`;
             }).join('');
-            const totalPrice = document.getElementById('bf-regular-price');
-            const cashPrice = document.getElementById('bf-offer-cash');
-            if (totalPrice) totalPrice.textContent = fmtMoney(basePrice);
-            if (cashPrice) cashPrice.textContent = fmtMoney(bfPromoTotal(basePrice,{method:'efectivo'}));
+            const regular=document.getElementById('bf-regular-price');
+            const cash=document.getElementById('bf-offer-cash');
+            if(regular) regular.textContent=fmtMoney(basePrice);
+            if(cash) cash.textContent=fmtMoney(bfPromoTotal(basePrice,{method:'efectivo'}));
+        }
+        function previewOfferPlan(index,n){
+            const el=document.querySelector(`.bf-plan-row[data-plan="${index}"]`);
+            if(!el || !state.renderedOfferPrice) return;
+            n=Number(n);
+            const pct=bfDiscountPercent({method:'credito',installments:n});
+            const total=bfPromoTotal(state.renderedOfferPrice,{method:'credito',installments:n});
+            el.querySelector('.bf-plan-count').textContent=`${n} cuotas sin interés de`;
+            el.querySelector('.bf-plan-installment').textContent=fmtMoney(total/n);
+            el.querySelector('.bf-plan-total strong').textContent=fmtMoney(total);
+            const chip=el.querySelector('.bf-plan-off'),old=el.querySelector('.bf-plan-old');
+            chip.hidden=!pct;old.hidden=!pct;
+            if(pct)chip.textContent=`${pct}% OFF`;
+        }
+        function choosePreviewOffer(index){
+            const el=document.querySelector(`.bf-plan-row[data-plan="${index}"]`);
+            if(!el)return;
+            selectOfferPlan(el.dataset.card,el.dataset.bank,Number(el.querySelector('select').value));
         }
         function selectOfferPlan(card,bank,installments) {
             hideCartConfirm(); clearPayError();
@@ -2555,6 +2598,8 @@ html{scroll-behavior:smooth;scroll-padding-top:86px}
             init,
             selectOfferPlan,
             selectOfferCash,
+            previewOfferPlan,
+            choosePreviewOffer,
             onPaymentMethodChange,
             onCreditCardChange,
             onCreditBankChange,
