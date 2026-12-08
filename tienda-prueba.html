@@ -1299,6 +1299,17 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 #main-store .tech-calculator .bf-calc-cta{display:block;max-width:470px;margin:11px auto 0;padding:11px 12px;border-radius:10px;background:#078b67;color:#fff;font-size:15px;font-weight:800;text-decoration:none;line-height:1.3}
 #main-store .tech-calculator .bf-calc-cta:hover{background:#047655}
 @media(min-width:650px){#main-store .tech-calculator.section-gap{padding:24px 30px!important}}
+</style><style id="bf-v8-adjustments">
+/* Espacios reservados para fotografías de entrega y cobro, sin alterar la altura de las etiquetas */
+#main-store .bf-logistics-row{flex-direction:row!important;align-items:center!important;text-align:left!important;gap:12px!important}
+#main-store .bf-logistics-photo{width:64px;height:68px;flex:0 0 64px;display:block;border-radius:9px;background:#e6f1f3;border:1px dashed #a9cbd1;overflow:hidden}
+#main-store .bf-logistics-photo img{display:block;width:100%;height:100%;object-fit:cover}
+#main-store .bf-logistics-content{align-items:flex-start!important;text-align:left!important;min-width:0}
+#main-store .bf-plan-row[data-card="Visa"] .bf-plan-identity small{font-size:12px!important;font-weight:850!important;color:#176577!important;line-height:1.3!important;letter-spacing:.005em}
+#main-store .tech-calculator .bf-calc-cta{display:none!important}
+/* Evita repintados de desenfoque en controles de video durante el desplazamiento móvil */
+#main-store .bf-vbtn,#main-store .bf-sound{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+@media(max-width:420px){#main-store .bf-logistics-photo{width:56px;height:62px;flex-basis:56px}#main-store .bf-logistics-row{gap:10px!important;padding:11px 12px!important}}
 </style></head>
 <body>
 <!-- HEADER -->
@@ -1373,7 +1384,7 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 </figure><div aria-label="Características destacadas" class="bf-hero-proof"><span>✓ Losa y chapa</span><span>✓ Alta elasticidad</span><span>✓ Repelencia al agua</span><span>✓ Resistencia UV</span></div>
 <!-- Beneficios con Íconos SVG Corregidos a medida -->
 </div>
-</section><section aria-label="Entrega y pago" class="bf-trust-strip"><div class="bf-logistics-row"><span aria-hidden="true" class="bf-logistics-icon">🚚</span><div class="bf-logistics-content"><span class="bf-logistics-tag">ENTREGA RÁPIDA</span><strong>ENVÍO GRATIS EN CÓRDOBA</strong><span class="bf-logistics-emphasis">¡Recibilo en el día!</span><p>Pedidos confirmados antes de las 11 h, según disponibilidad. Dentro de Circunvalación y zonas de cobertura.</p></div></div><div class="bf-logistics-row"><span aria-hidden="true" class="bf-logistics-icon">✓</span><div class="bf-logistics-content"><strong>PAGÁ CONTRA ENTREGA</strong><p>Coordinamos una franja horaria para recibir tu pedido.</p></div></div></section><section aria-labelledby="bf-offer-title" class="bf-finance-offer" id="oferta">
+</section><section aria-label="Entrega y pago" class="bf-trust-strip"><div class="bf-logistics-row"><span class="bf-logistics-photo"><img src="assets/images/entrega-en-el-dia.jpg" alt="" loading="lazy" onerror="this.style.visibility='hidden'"/></span><div class="bf-logistics-content"><span class="bf-logistics-tag">ENTREGA RÁPIDA</span><strong>ENVÍO GRATIS EN CÓRDOBA</strong><span class="bf-logistics-emphasis">¡Recibilo en el día!</span><p>Pedidos confirmados antes de las 11 h, según disponibilidad. Dentro de Circunvalación y zonas de cobertura.</p></div></div><div class="bf-logistics-row"><span class="bf-logistics-photo"><img src="assets/images/pago-contra-entrega.jpg" alt="" loading="lazy" onerror="this.style.visibility='hidden'"/></span><div class="bf-logistics-content"><strong>PAGÁ CONTRA ENTREGA</strong><p>Coordinamos una franja horaria para recibir tu pedido.</p></div></div></section><section aria-labelledby="bf-offer-title" class="bf-finance-offer" id="oferta">
 <header class="bf-finance-head"><span class="bf-eyebrow">BLINDAJE PARA TECHOS · 20 KG</span>
 <h2 id="bf-offer-title">PRECIOS Y FORMAS DE PAGO</h2>
 <p class="bf-finance-intro">¡Elegí la cuota que más te conviene!</p>
@@ -1386,7 +1397,7 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 <h2 id="tech-calc-title">¿CUÁNTA MEMBRANA NECESITÁS?</h2>
 <p>Ingresá los m² de tu techo y conocé cuántos baldes de 20 kg necesitás.</p>
 <div class="tech-calc-input"><label for="calc-area">Superficie de tu techo</label><div class="tech-calc-field"><input id="calc-area" inputmode="decimal" min="1" oninput="appPricing.calculateSurface()" placeholder="Ej.: 40" step="1" type="number"/><span>m²</span></div></div>
-<div aria-live="polite" class="tech-calc-result" id="calc-result">Estimación orientativa: consumo mínimo de 1 kg/m².</div><a class="bf-calc-cta" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20consultar%20por%20Blindaje%20para%20Techos." id="bf-calc-whatsapp" rel="noopener noreferrer" target="_blank">Consultar por WhatsApp →</a>
+<div aria-live="polite" class="tech-calc-result" id="calc-result">Estimación orientativa: consumo mínimo de 1 kg/m².</div>
 <p class="tech-calc-note">El consumo real depende del estado de la superficie.</p>
 </section><div class="tech-comparer-wrap section-gap"> <section class="comparer-section">
 <div class="comparer-header">
@@ -1800,7 +1811,7 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
             const groups=[
                 {card:'Cordobesa',bank:'Bancor',name:'Cordobesa',sub:'Banco de Córdoba',brand:'cordobesa'},
                 {card:'Santander',bank:'Santander',name:'Santander',sub:'Visa y Mastercard Santander',brand:'santander'},
-                {card:'Visa',bank:'',name:'Visa / Mastercard',sub:'Otros bancos adheridos',brand:'visa'},
+                {card:'Visa',bank:'',name:'Visa / Mastercard',sub:'TODOS LOS BANCOS · TODAS LAS TARJETAS VISA Y MASTERCARD',brand:'visa'},
                 {card:'Naranja X',bank:'Naranja X',name:'Naranja X',sub:'Tarjeta Naranja X',brand:'naranja'}
             ];
             container.innerHTML=groups.map((g,idx)=>{
@@ -3018,5 +3029,5 @@ window.addEventListener('pageshow', function () {
   if(menuOverlay && (!menu || !menu.classList.contains('active'))) menuOverlay.classList.remove('active');
 });
 </script>
-<script>(function(){const el=document.getElementById('calc-area');const a=document.getElementById('bf-calc-whatsapp');if(!el||!a)return;const update=()=>{const n=Number(String(el.value).replace(',','.'));const msg=n>0?`Hola, tengo un techo de ${n} m² y quiero consultar por ${Math.ceil(n/20)} balde(s) de Blindaje para Techos de 20 kg.`:'Hola, quiero consultar por Blindaje para Techos de 20 kg.';a.href='https://wa.me/5493512661626?text='+encodeURIComponent(msg)};el.addEventListener('input',update);update()})();</script></body>
+</body>
 </html>
