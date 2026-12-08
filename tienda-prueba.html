@@ -1233,6 +1233,40 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 #main-store .bf-plan-row .bf-plan-change { margin-bottom:0!important; }
 @media(max-width:749px){#main-store .bf-finance-list { display:flex!important; flex-direction:column!important; gap:11px!important; }}
 </style>
+
+<style>
+/* Separación visual y lectura inmediata por entidad, sin alargar excesivamente el scroll. */
+#main-store .bf-finance-reference { margin:4px 0 27px!important; padding-bottom:2px; }
+#main-store .bf-finance-list { gap:15px!important; }
+#main-store .bf-plan-row {
+  border:1.5px solid #bfd2d8!important;
+  border-left:4px solid #00afc6!important;
+  background:#fff!important;
+  box-shadow:0 3px 10px rgba(7,26,36,.065)!important;
+  padding:0 13px 12px!important;
+  overflow:hidden;
+}
+#main-store .bf-plan-top {
+  background:#eef6f8;
+  margin:0 -13px 10px!important;
+  padding:9px 13px;
+  border-bottom:1px solid #d4e5e9;
+  gap:11px!important;
+}
+#main-store .bf-plan-identity strong {font-size:18px!important;line-height:1.25!important;}
+#main-store .bf-plan-identity small {font-size:13px!important;}
+#main-store .bf-plan-middle {padding:2px 0 0;}
+#main-store .bf-plan-count {font-size:15px!important;}
+#main-store .bf-plan-bottom {margin-top:7px!important;}
+#main-store .bf-plan-change {border-top:1px solid #e2ebee;padding-top:9px;margin-top:10px!important;}
+#main-store .bf-plan-change label {font-size:14px!important;}
+#main-store .bf-plan-row[data-card="Naranja X"] {border-left-color:#f65a03!important;}
+#main-store .bf-plan-row[data-card="Naranja X"] .bf-plan-top {background:#fff4ec;}
+@media(max-width:749px) {
+  #main-store .bf-finance-list {gap:14px!important;}
+  #main-store .bf-plan-row {padding-bottom:11px!important;}
+}
+</style>
 </head>
 <body>
 <!-- HEADER -->
@@ -1678,7 +1712,11 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
     function bfDiscountPercent(payment) {
         if (!payment || !payment.method) return 0;
         if (['efectivo','transferencia','debito'].includes(payment.method)) return BLINDAFLEX_PROMOS.contado;
-        if (payment.method === 'credito') return BLINDAFLEX_PROMOS.cuotas[Number(payment.installments)] || 0;
+        if (payment.method === 'credito') {
+            // Naranja X: 6 cuotas a precio de lista; 3 cuotas con 10% OFF.
+            if (payment.card === 'Naranja X') return Number(payment.installments) === 3 ? 10 : 0;
+            return BLINDAFLEX_PROMOS.cuotas[Number(payment.installments)] || 0;
+        }
         return 0;
     }
     function bfPromoTotal(base, payment) {
@@ -1739,9 +1777,9 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
             container.innerHTML=groups.map((g,idx)=>{
                 const scales=g.bank?BLINDAFLEX_FINANCING.getInstallments(g.card,g.bank):BLINDAFLEX_FINANCING.scales.general;
                 const max=scales[0];
-                const pct=bfDiscountPercent({method:'credito',installments:max});
-                const total=bfPromoTotal(basePrice,{method:'credito',installments:max});
-                const options=scales.map(n=>`<option value="${n}">${n} cuotas${bfDiscountPercent({method:'credito',installments:n})?' · '+bfDiscountPercent({method:'credito',installments:n})+'% OFF':''}</option>`).join('');
+                const pct=bfDiscountPercent({method:'credito',card:g.card,installments:max});
+                const total=bfPromoTotal(basePrice,{method:'credito',card:g.card,installments:max});
+                const options=scales.map(n=>`<option value="${n}">${n} cuotas${bfDiscountPercent({method:'credito',card:g.card,installments:n})?' · '+bfDiscountPercent({method:'credito',card:g.card,installments:n})+'% OFF':''}</option>`).join('');
                 const brand=g.brand==='visa'?'<span class="bf-brand-visa">VISA</span><span class="bf-brand-master"><i></i><i></i></span>':`<span class="bf-brand-name bf-brand-${g.brand}">${g.name}</span>`;
                 return `<article class="bf-plan-row" data-plan="${idx}" data-card="${g.card}" data-bank="${g.bank}">
                     <div class="bf-plan-top"><div class="bf-plan-logo" aria-label="${g.name}">${brand}</div><div class="bf-plan-identity"><strong>${g.name}</strong><small>${g.sub}</small></div></div>
@@ -1760,8 +1798,8 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
             const el=document.querySelector(`.bf-plan-row[data-plan="${index}"]`);
             if(!el || !state.renderedOfferPrice) return;
             n=Number(n);
-            const pct=bfDiscountPercent({method:'credito',installments:n});
-            const total=bfPromoTotal(state.renderedOfferPrice,{method:'credito',installments:n});
+            const pct=bfDiscountPercent({method:'credito',card:el.dataset.card,installments:n});
+            const total=bfPromoTotal(state.renderedOfferPrice,{method:'credito',card:el.dataset.card,installments:n});
             el.querySelector('.bf-plan-count').textContent=`${n} cuotas sin interés de`;
             el.querySelector('.bf-plan-installment').textContent=fmtMoney(total/n);
             el.querySelector('.bf-plan-total strong').textContent=fmtMoney(total);
@@ -2056,8 +2094,8 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 
             let opts = '<option value="" disabled>Seleccioná las cuotas</option>';
             scales.forEach(c => {
-                const pct = bfDiscountPercent({method:'credito',installments:c});
-                const cuotaVal = bfPromoTotal(totalOrder,{method:'credito',installments:c}) / c;
+                const pct = bfDiscountPercent({method:'credito',card:p.card,installments:c});
+                const cuotaVal = bfPromoTotal(totalOrder,{method:'credito',card:p.card,installments:c}) / c;
                 const label = `${c} cuotas sin interés de ${fmtMoney(cuotaVal)}${pct ? ` · ${pct}% OFF` : ''}`;
                 opts += `<option value="${c}">${label}</option>`;
             });
