@@ -1233,7 +1233,6 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 #main-store .bf-plan-row .bf-plan-change { margin-bottom:0!important; }
 @media(max-width:749px){#main-store .bf-finance-list { display:flex!important; flex-direction:column!important; gap:11px!important; }}
 </style>
-
 <style>
 /* Separación visual y lectura inmediata por entidad, sin alargar excesivamente el scroll. */
 #main-store .bf-finance-reference { margin:4px 0 27px!important; padding-bottom:2px; }
@@ -1267,7 +1266,6 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
   #main-store .bf-plan-row {padding-bottom:11px!important;}
 }
 </style>
-
 <style id="bf-overlay-stability-fix">
 /* Sin capas de oscurecimiento en ningún estado: evita parpadeos de composición en Android. */
 #cart-overlay, #mobile-overlay {display:none!important;opacity:0!important;visibility:hidden!important;pointer-events:none!important;background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;transition:none!important;animation:none!important;}
@@ -1277,12 +1275,31 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 #main-store .bf-plan-off {font-size:15px!important;padding:7px 10px!important;border-radius:7px!important;line-height:1.2!important;letter-spacing:.01em;box-shadow:0 1px 3px rgba(246,90,3,.14)}
 #main-store .bf-plan-off[hidden] {display:none!important;}
 </style>
-
 <style>
 /* Destacar la invitación a consultar descuentos, sin cambiar tamaño ni distribución. */
 #main-store .bf-plan-change label { color: #cf4c00 !important; }
 </style>
-</head>
+<style>/* Simplified direct-to-WhatsApp conversion flow */
+.tech-buy-layout[hidden]{display:none!important}
+.cart-icon-container,.cart-count,#cart-counter{display:none!important}
+.bf-more-videos .bf-video-tile:focus-visible{outline:3px solid #f65a03;outline-offset:3px}
+</style><style>
+/* Calculadora compacta: una única tarjeta azul, jerarquía simple y conversión directa */
+#main-store .tech-calculator.section-gap{max-width:900px;margin:12px auto 24px!important;padding:22px 20px 20px!important;border-radius:19px;background:linear-gradient(135deg,#071a24 0%,#0b3040 100%);box-shadow:0 8px 22px rgba(7,26,36,.11);text-align:center}
+#main-store .tech-calculator h2{font-size:clamp(21px,4.5vw,27px);line-height:1.2;margin:0 0 7px!important;color:#35d0df;letter-spacing:-.025em}
+#main-store .tech-calculator>p:not(.tech-calc-note){font-size:14px;line-height:1.4;margin:0 auto 14px;max-width:440px;color:#e3eef1}
+#main-store .tech-calculator .tech-calc-input{margin:0 auto 10px!important;padding:11px 14px!important;border:1px solid #41606d;background:#ffffff0c;border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:470px}
+#main-store .tech-calculator .tech-calc-input label{margin:0!important;font-size:15px;font-weight:700;color:#fff;text-align:left;line-height:1.25}
+#main-store .tech-calculator .tech-calc-field{gap:7px;flex-shrink:0;font-size:17px;color:#6ce5ed}
+#main-store .tech-calculator .tech-calc-field input{width:98px;max-width:100px;padding:8px 6px;font-size:20px;border:2px solid #00afc6;border-radius:8px}
+#main-store .tech-calculator .tech-calc-result{max-width:470px;margin:0 auto;padding:11px 12px!important;min-height:46px;background:#f4fafb;border-radius:11px;gap:2px;color:#071a24;font-size:14px;line-height:1.3}
+#main-store .tech-calculator .tech-calc-result strong{font-size:23px}
+#main-store .tech-calculator .tech-calc-buckets{font-size:19px}
+#main-store .tech-calculator .tech-calc-note{margin:10px auto 0!important;font-size:12px;color:#bed0d7;line-height:1.4;max-width:470px}
+#main-store .tech-calculator .bf-calc-cta{display:block;max-width:470px;margin:11px auto 0;padding:11px 12px;border-radius:10px;background:#078b67;color:#fff;font-size:15px;font-weight:800;text-decoration:none;line-height:1.3}
+#main-store .tech-calculator .bf-calc-cta:hover{background:#047655}
+@media(min-width:650px){#main-store .tech-calculator.section-gap{padding:24px 30px!important}}
+</style></head>
 <body>
 <!-- HEADER -->
 <header>
@@ -1360,15 +1377,38 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 <header class="bf-finance-head"><span class="bf-eyebrow">BLINDAJE PARA TECHOS · 20 KG</span>
 <h2 id="bf-offer-title">PRECIOS Y FORMAS DE PAGO</h2>
 <p class="bf-finance-intro">¡Elegí la cuota que más te conviene!</p>
-
 </header>
 <div class="bf-cash-banner"><span class="bf-cash-banner-badge">20% OFF</span>
 <div class="bf-cash-banner-info"><span>PAGO DE CONTADO</span><strong id="bf-offer-cash">Consultando...</strong><small>Efectivo, transferencia, débito o prepaga</small></div>
-
 </div><div class="bf-finance-reference">Precio de lista: <strong id="bf-regular-price">Consultando...</strong></div><div aria-live="polite" class="bf-finance-list" id="bf-finance-list"><p class="bf-finance-loading">Cargando cuotas y promociones...</p></div>
 <p class="bf-finance-conditions">Cuotas sin interés según tarjeta y banco. Promociones sujetas a disponibilidad y autorización de la operación.</p>
-
-</section><section aria-labelledby="bf-wa-direct-title" class="bf-wa-direct"><h2 id="bf-wa-direct-title">¿QUERÉS HACER TU PEDIDO DIRECTAMENTE POR WHATSAPP?</h2><a class="bf-wa-direct-btn" data-bf-event="whatsapp_direct_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos." rel="noopener noreferrer" target="_blank"><span aria-hidden="true">✆</span> HACÉ TU PEDIDO POR WHATSAPP</a><p>Te ayudamos a elegir y coordinamos la entrega.</p></section><div class="tech-buy-layout"> <div class="buy-wrapper" id="compra">
+</section><section aria-labelledby="bf-wa-direct-title" class="bf-wa-direct"><h2 id="bf-wa-direct-title">¿QUERÉS HACER TU PEDIDO DIRECTAMENTE POR WHATSAPP?</h2><a class="bf-wa-direct-btn" data-bf-event="whatsapp_direct_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos." rel="noopener noreferrer" target="_blank"><span aria-hidden="true">✆</span> HACÉ TU PEDIDO POR WHATSAPP</a><p>Te ayudamos a elegir y coordinamos la entrega.</p></section><section aria-labelledby="tech-calc-title" class="tech-calculator section-gap">
+<h2 id="tech-calc-title">¿CUÁNTA MEMBRANA NECESITÁS?</h2>
+<p>Ingresá los m² de tu techo y conocé cuántos baldes de 20 kg necesitás.</p>
+<div class="tech-calc-input"><label for="calc-area">Superficie de tu techo</label><div class="tech-calc-field"><input id="calc-area" inputmode="decimal" min="1" oninput="appPricing.calculateSurface()" placeholder="Ej.: 40" step="1" type="number"/><span>m²</span></div></div>
+<div aria-live="polite" class="tech-calc-result" id="calc-result">Estimación orientativa: consumo mínimo de 1 kg/m².</div><a class="bf-calc-cta" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20consultar%20por%20Blindaje%20para%20Techos." id="bf-calc-whatsapp" rel="noopener noreferrer" target="_blank">Consultar por WhatsApp →</a>
+<p class="tech-calc-note">El consumo real depende del estado de la superficie.</p>
+</section><div class="tech-comparer-wrap section-gap"> <section class="comparer-section">
+<div class="comparer-header">
+<h2 class="comparer-h2">MIRÁ LA DIFERENCIA</h2>
+<p class="comparer-subtitle">Compará el aspecto antes y después de aplicar Blindaflex.</p>
+</div>
+<div class="bf-compare-frame"><div class="comparer-container" id="comparer-container">
+<img alt="Antes" class="comparer-img-before" src="assets/images/techo-sin-blindaflex.png"/>
+<div class="comparer-label label-before">SIN BLINDAFLEX</div>
+<img alt="Después" class="comparer-img-after" id="comparer-img-after" src="assets/images/techo-con-blindaflex.png"/>
+<div class="comparer-label label-after">CON BLINDAFLEX</div>
+<div class="comparer-divider" id="comparer-divider">
+<div class="comparer-handle" tabindex="0"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path></svg></div>
+</div>
+</div>
+<div class="comparer-help">←   Deslizá para comparar   →</div></div>
+<p class="bf-compare-note">Imágenes ilustrativas del resultado tras una correcta preparación de la superficie y aplicación de Blindaje para Techos.</p>
+</section></div><section aria-labelledby="bf-factory-title" class="bf-factory-section">
+<div class="bf-factory-title"><span class="bf-eyebrow">BLINDAFLEX</span><h2 id="bf-factory-title">SOMOS FABRICANTES</h2>
+<p>Desarrollamos y fabricamos impermeabilizantes de alto desempeño para proteger tu hogar.</p></div>
+<img alt="Productos de la línea Blindaflex, con Blindaje para Techos en primer plano" decoding="async" height="864" loading="lazy" src="assets/images/blindaflex-somos-fabricantes.jpg" width="1536"/>
+</section><section aria-labelledby="bf-more-title" class="bf-more-videos"><span class="bf-eyebrow">BLINDAFLEX EN ACCIÓN</span><h2 id="bf-more-title">La protección se demuestra, no se promete.</h2><p>Conocé nuestras demostraciones. Tocá un video para verlo sin salir de la tienda.</p><div class="bf-video-controls"><button aria-label="Videos anteriores" id="bf-more-prev" type="button">‹</button><button aria-label="Videos siguientes" id="bf-more-next" type="button">›</button></div><div class="bf-video-track" id="bf-more-track"><button aria-label="Ver demostración 1" class="bf-video-tile" data-video-id="YBNPG2GLb0Y" type="button"><img alt="" decoding="async" loading="lazy" src="https://i.ytimg.com/vi/YBNPG2GLb0Y/hqdefault.jpg"/><span aria-hidden="true">▶</span><b>Video 1</b></button><button aria-label="Ver demostración 2" class="bf-video-tile" data-video-id="dPh75I_W298" type="button"><img alt="" decoding="async" loading="lazy" src="https://i.ytimg.com/vi/dPh75I_W298/hqdefault.jpg"/><span aria-hidden="true">▶</span><b>Video 2</b></button><button aria-label="Ver demostración 3" class="bf-video-tile" data-video-id="cWLD5dT7Hn8" type="button"><img alt="" decoding="async" loading="lazy" src="https://i.ytimg.com/vi/cWLD5dT7Hn8/hqdefault.jpg"/><span aria-hidden="true">▶</span><b>Video 3</b></button><button aria-label="Ver demostración 4" class="bf-video-tile" data-video-id="bbMAXtjAhco" type="button"><img alt="" decoding="async" loading="lazy" src="https://i.ytimg.com/vi/bbMAXtjAhco/hqdefault.jpg"/><span aria-hidden="true">▶</span><b>Video 4</b></button><button aria-label="Ver demostración 5" class="bf-video-tile" data-video-id="2TMGRnDKHr8" type="button"><img alt="" decoding="async" loading="lazy" src="https://i.ytimg.com/vi/2TMGRnDKHr8/hqdefault.jpg"/><span aria-hidden="true">▶</span><b>Video 5</b></button></div></section><section aria-labelledby="bf-app-title" class="bf-app-main" id="aplicadores-asociados"><img alt="Aplicación de membrana líquida blanca con rodillo sobre un techo de losa" class="bf-app-photo" decoding="async" height="410" loading="lazy" src="assets/images/aplicacion-techos.webp" width="1199"/><div class="bf-app-main-copy"><div class="bf-app-kicker"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="7" rx="2" width="15" x="3" y="3"></rect><path d="M18 6h3v7h-9v4"></path><rect height="5" rx="1" width="4" x="10" y="17"></rect></svg> APLICADORES ASOCIADOS</div><h2 id="bf-app-title">¿Necesitás un profesional para impermeabilizar tu techo?</h2><p>Te conectamos con aplicadores que trabajan con productos Blindaflex para que puedas solicitar una evaluación de tu techo y un presupuesto personalizado.</p><div class="bf-app-zone">Córdoba y alrededores</div></div><div class="bf-app-main-action"><a data-bf-event="whatsapp_application" href="https://wa.me/5493512661626?text=Hola%2C%20quisiera%20solicitar%20una%20cotizaci%C3%B3n%20para%20la%20aplicaci%C3%B3n%20de%20Blindaje%20para%20Techos." rel="noopener noreferrer" target="_blank">Solicitar cotización de aplicación</a><small>Servicio opcional. La mano de obra se presupuesta, contrata y abona por separado al profesional. Sujeto a evaluación técnica y disponibilidad.</small></div></section><div aria-hidden="true" class="tech-buy-layout" hidden=""> <div class="buy-wrapper" id="compra">
 <div class="pricing-loader" id="pricing-loader">
 <div class="spinner"></div>
 <p style="font-size:14px; color:var(--c-texto); font-weight:700;">Conectando ofertas vigentes...</p>
@@ -1501,33 +1541,7 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 </div>
 </div>
 </section>
-</div></div><section aria-labelledby="bf-factory-title" class="bf-factory-section">
-<div class="bf-factory-title"><span class="bf-eyebrow">BLINDAFLEX</span><h2 id="bf-factory-title">SOMOS FABRICANTES</h2>
-<p>Desarrollamos y fabricamos impermeabilizantes de alto desempeño para proteger tu hogar.</p></div>
-<img alt="Productos de la línea Blindaflex, con Blindaje para Techos en primer plano" decoding="async" height="864" loading="lazy" src="assets/images/blindaflex-somos-fabricantes.jpg" width="1536"/>
-</section><section aria-labelledby="tech-calc-title" class="tech-calculator section-gap">
-<h2 id="tech-calc-title">¿CUÁNTA MEMBRANA NECESITÁS?</h2>
-<p>Ingresá los m² de tu techo y calculá cuántos baldes de 20 kg podrías necesitar.</p>
-<div class="tech-calc-input"><label for="calc-area">Superficie a impermeabilizar</label><div class="tech-calc-field"><input id="calc-area" inputmode="decimal" min="1" oninput="appPricing.calculateSurface()" placeholder="Ej.: 40" step="1" type="number"/><span>m²</span></div></div>
-<div aria-live="polite" class="tech-calc-result" id="calc-result">Estimación orientativa: consumo mínimo de 1 kg/m².</div>
-<p class="tech-calc-note">El consumo real depende del estado de la superficie.</p>
-</section><div class="tech-comparer-wrap section-gap"> <section class="comparer-section">
-<div class="comparer-header">
-<h2 class="comparer-h2">MIRÁ LA DIFERENCIA</h2>
-<p class="comparer-subtitle">Compará el aspecto antes y después de aplicar Blindaflex.</p>
-</div>
-<div class="bf-compare-frame"><div class="comparer-container" id="comparer-container">
-<img alt="Antes" class="comparer-img-before" src="assets/images/techo-sin-blindaflex.png"/>
-<div class="comparer-label label-before">SIN BLINDAFLEX</div>
-<img alt="Después" class="comparer-img-after" id="comparer-img-after" src="assets/images/techo-con-blindaflex.png"/>
-<div class="comparer-label label-after">CON BLINDAFLEX</div>
-<div class="comparer-divider" id="comparer-divider">
-<div class="comparer-handle" tabindex="0"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path></svg></div>
-</div>
-</div>
-<div class="comparer-help">←   Deslizá para comparar   →</div></div>
-<p class="bf-compare-note">Imágenes ilustrativas del resultado tras una correcta preparación de la superficie y aplicación de Blindaje para Techos.</p>
-</section></div><section aria-labelledby="bf-app-title" class="bf-app-main" id="aplicadores-asociados"><img alt="Aplicación de membrana líquida blanca con rodillo sobre un techo de losa" class="bf-app-photo" decoding="async" height="410" loading="lazy" src="assets/images/aplicacion-techos.webp" width="1199"/><div class="bf-app-main-copy"><div class="bf-app-kicker"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="7" rx="2" width="15" x="3" y="3"></rect><path d="M18 6h3v7h-9v4"></path><rect height="5" rx="1" width="4" x="10" y="17"></rect></svg> APLICADORES ASOCIADOS</div><h2 id="bf-app-title">¿Necesitás un profesional para impermeabilizar tu techo?</h2><p>Te conectamos con aplicadores que trabajan con productos Blindaflex para que puedas solicitar una evaluación de tu techo y un presupuesto personalizado.</p><div class="bf-app-zone">Córdoba y alrededores</div></div><div class="bf-app-main-action"><a data-bf-event="whatsapp_application" href="https://wa.me/5493512661626?text=Hola%2C%20quisiera%20solicitar%20una%20cotizaci%C3%B3n%20para%20la%20aplicaci%C3%B3n%20de%20Blindaje%20para%20Techos." rel="noopener noreferrer" target="_blank">Solicitar cotización de aplicación</a><small>Servicio opcional. La mano de obra se presupuesta, contrata y abona por separado al profesional. Sujeto a evaluación técnica y disponibilidad.</small></div></section><section aria-labelledby="bf-more-title" class="bf-more-videos"><span class="bf-eyebrow">BLINDAFLEX EN ACCIÓN</span><h2 id="bf-more-title">La protección se demuestra, no se promete.</h2><p>Conocé nuestras demostraciones. Tocá un video para verlo sin salir de la tienda.</p><div class="bf-video-controls"><button aria-label="Videos anteriores" id="bf-more-prev" type="button">‹</button><button aria-label="Videos siguientes" id="bf-more-next" type="button">›</button></div><div class="bf-video-track" id="bf-more-track"><button aria-label="Ver demostración 1" class="bf-video-tile" data-video-id="YBNPG2GLb0Y" type="button"><img alt="" decoding="async" loading="lazy" src="https://i.ytimg.com/vi/YBNPG2GLb0Y/hqdefault.jpg"/><span aria-hidden="true">▶</span><b>Video 1</b></button><button aria-label="Ver demostración 2" class="bf-video-tile" data-video-id="dPh75I_W298" type="button"><img alt="" decoding="async" loading="lazy" src="https://i.ytimg.com/vi/dPh75I_W298/hqdefault.jpg"/><span aria-hidden="true">▶</span><b>Video 2</b></button><button aria-label="Ver demostración 3" class="bf-video-tile" data-video-id="bADvzYfvZGc" type="button"><img alt="" decoding="async" loading="lazy" src="https://i.ytimg.com/vi/bADvzYfvZGc/hqdefault.jpg"/><span aria-hidden="true">▶</span><b>Video 3</b></button><button aria-label="Ver demostración 4" class="bf-video-tile" data-video-id="bbMAXtjAhco" type="button"><img alt="" decoding="async" loading="lazy" src="https://i.ytimg.com/vi/bbMAXtjAhco/hqdefault.jpg"/><span aria-hidden="true">▶</span><b>Video 4</b></button><button aria-label="Ver demostración 5" class="bf-video-tile" data-video-id="2TMGRnDKHr8" type="button"><img alt="" decoding="async" loading="lazy" src="https://i.ytimg.com/vi/2TMGRnDKHr8/hqdefault.jpg"/><span aria-hidden="true">▶</span><b>Video 5</b></button></div></section><section class="bf-brand-block"><span class="bf-eyebrow">CONOCÉ BLINDAFLEX</span><h2>Tecnología al servicio de la protección.</h2><p>Desarrollamos y fabricamos soluciones impermeabilizantes. Conocé nuestra marca, nuestra tecnología y nuestros productos.</p><a class="bf-brand-link" href="https://blindaflex.com/blindaje-para-techos.html" rel="noopener noreferrer" target="_blank">Conocé la tecnología detrás de Blindaje para Techos ↗</a></section><div class="bf-faq-final">
+</div></div><section class="bf-brand-block"><span class="bf-eyebrow">CONOCÉ BLINDAFLEX</span><h2>Tecnología al servicio de la protección.</h2><p>Desarrollamos y fabricamos soluciones impermeabilizantes. Conocé nuestra marca, nuestra tecnología y nuestros productos.</p><a class="bf-brand-link" href="https://blindaflex.com/blindaje-para-techos.html" rel="noopener noreferrer" target="_blank">Conocé la tecnología detrás de Blindaje para Techos ↗</a></section><div class="bf-faq-final">
 <div>
 <section class="section-gap card">
 <div style="margin-bottom:16px;">
@@ -1550,7 +1564,7 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 </section>
 </div>
 </div></div>
-<section class="bf-order-end bf-more-videos"><h2>¿Listo para proteger tu techo?</h2><p>Hacé tu pedido sin pagar por adelantado.</p><a class="bf-direct-order" data-bf-event="whatsapp_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos.%20%C2%BFMe%20pueden%20asesorar%3F" rel="noopener noreferrer" target="_blank">Hacer mi pedido por WhatsApp</a><a href="#compra" style="text-decoration:underline;font-weight:800">Volver a precios y pedido</a></section>
+<section class="bf-order-end bf-more-videos"><h2>¿Listo para proteger tu techo?</h2><p>Hacé tu pedido sin pagar por adelantado.</p><a class="bf-direct-order" data-bf-event="whatsapp_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos.%20%C2%BFMe%20pueden%20asesorar%3F" rel="noopener noreferrer" target="_blank">Hacer mi pedido por WhatsApp</a><a href="#oferta" style="text-decoration:underline;font-weight:800">Volver a precios y financiación</a></section>
 <section aria-labelledby="bf-pa-title" class="bf-pa-card bf-pa-anchor" id="pintores-asociados" style="width:100%;max-width:none;"><div><h2 id="bf-pa-title">¿Sos pintor o aplicador?</h2><p>Tenemos beneficios exclusivos para profesionales como vos.</p></div><a class="bf-pa-cta" href="https://wa.me/5493512661626?text=Hola%2C%20soy%20pintor/aplicador%20y%20me%20interesa%20formar%20parte%20del%20Programa%20de%20Pintores%20Asociados%20Blindaflex.%20Quisiera%20recibir%20m%C3%A1s%20informaci%C3%B3n%20sobre%20c%C3%B3mo%20funciona%20y%20cu%C3%A1les%20son%20los%20beneficios.%20%C2%A1Gracias%21" rel="noopener noreferrer" target="_blank">QUIERO SER PINTOR ASOCIADO</a></section>
 </main>
 <div class="tech-sticky-bar" id="tech-sticky-bar"><strong>BLINDAJE PARA TECHOS</strong><a href="#oferta">VER CUOTAS</a></div>
@@ -3004,5 +3018,5 @@ window.addEventListener('pageshow', function () {
   if(menuOverlay && (!menu || !menu.classList.contains('active'))) menuOverlay.classList.remove('active');
 });
 </script>
-</body>
+<script>(function(){const el=document.getElementById('calc-area');const a=document.getElementById('bf-calc-whatsapp');if(!el||!a)return;const update=()=>{const n=Number(String(el.value).replace(',','.'));const msg=n>0?`Hola, tengo un techo de ${n} m² y quiero consultar por ${Math.ceil(n/20)} balde(s) de Blindaje para Techos de 20 kg.`:'Hola, quiero consultar por Blindaje para Techos de 20 kg.';a.href='https://wa.me/5493512661626?text='+encodeURIComponent(msg)};el.addEventListener('input',update);update()})();</script></body>
 </html>
