@@ -1325,7 +1325,6 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 #main-store .bf-finance-banner img{display:block;width:100%;height:auto;object-fit:contain;border-radius:12px}
 @media(max-width:600px){#main-store .bf-finance-banner{width:calc(100% - 24px);margin-bottom:22px}}
 </style>
-
 <style id="bf-logistics-photos-larger-v13">
 /* Fotografías de entrega y pago más legibles, manteniendo el ancho de las tarjetas. */
 #main-store .bf-logistics-row{gap:15px!important;padding:14px 15px!important;align-items:center!important}
@@ -1340,45 +1339,45 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 }
 @media(max-width:350px){#main-store .bf-logistics-photo{width:88px!important;height:88px!important;flex-basis:88px!important}}
 </style>
-</head>
+<style>
+/* Ajuste final: encabezado centrado y confianza sin duplicar el eslogan del logo */
+header .header-content { position:relative; }
+header .bf-header-trust {display:flex;align-items:center;justify-content:flex-end;gap:6px;color:#b6eaf0;font-weight:800;font-size:10px;line-height:1.15;letter-spacing:.035em;text-align:left;white-space:nowrap;}
+header .bf-header-trust svg {flex:none;}
+@media(max-width:767px){
+ header .header-content {display:grid!important;grid-template-columns:48px minmax(0,1fr) 48px!important;align-items:center!important;gap:2px!important;}
+ header .header-content>.menu-btn {grid-column:1;justify-self:start;}
+ header .header-content>.logo {grid-column:2;justify-self:center;min-width:0;}
+ header .header-content>.logo img {max-width:min(100%,205px)!important;width:auto!important;height:auto!important;max-height:49px!important;}
+ header .header-content>.bf-header-trust {grid-column:3;justify-self:end;}
+ header .bf-header-trust span {display:none;}
+ header .bf-header-trust svg {width:25px;height:25px;}
+}
+@media(min-width:768px){
+ header .header-content>.logo {position:absolute;left:50%;transform:translateX(-50%);}
+ header .header-content>.desktop-nav {margin-left:auto;}
+ header .bf-header-trust {display:none;}
+}
+/* Espacio real entre el CTA de compra y la calculadora, sin inflar las tarjetas. */
+#main-store .bf-wa-direct {margin-bottom:0!important;}
+#main-store .tech-calculator.section-gap {margin-top:48px!important;}
+@media(min-width:768px){#main-store .tech-calculator.section-gap{margin-top:60px!important;}}
+</style><style>/* Landing de campaña: encabezado sin navegación, logo centrado */
+header .header-content{display:grid!important;grid-template-columns:1fr auto 1fr!important;align-items:center!important;}
+header .header-content>.logo{grid-column:2!important;justify-self:center!important;}
+header .header-content>.bf-header-trust{grid-column:3!important;justify-self:end!important;}
+</style></head>
 <body>
 <!-- HEADER -->
 <header>
 <div class="container header-content">
-<button aria-label="Menú" class="menu-btn" onclick="toggleMobileMenu()">
-<svg height="24" viewbox="0 0 24 24" width="24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"></path></svg>
-</button>
-<a class="logo" href="index.html"><img alt="BLINDAFLEX" src="assets/images/logo.png"/></a>
-<nav class="desktop-nav">
-<a href="index.html">Inicio</a>
-<a class="active" href="index.html#productos">Productos</a>
-<a href="index.html#confianza">Envíos y pagos</a>
-<a href="#footer">Contacto</a>
-</nav>
 
-</div>
+<a class="logo" href="#main-store"><img alt="BLINDAFLEX" src="assets/images/logo.png"/></a>
+
+<div aria-label="Pago al recibir" class="bf-header-trust"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="22"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path><path d="m9 12 2 2 4-4"></path></svg><span>PAGO AL<br/>RECIBIR</span></div></div>
 </header>
-<div class="mobile-menu-overlay" id="mobile-overlay" onclick="toggleMobileMenu()"></div>
-<nav class="mobile-menu" id="mobile-menu">
-<div class="mm-header">
-<img alt="Blindaflex" src="assets/images/logo.png"/>
-<button class="mm-close" onclick="toggleMobileMenu()">×</button>
-</div>
-<div class="mm-nav">
-<a class="mm-link" href="index.html">Inicio</a>
-<div class="mm-products-label">PRODUCTOS</div>
-<div class="mm-products-list">
-<a href="tienda-barrera-impermeable.html">Barrera Impermeable</a>
-<a href="tienda-blindaje-techos.html" style="color:var(--c-turquesa);font-weight:800;">Blindaje para Techos</a>
-<a href="tienda-blindaje-atermico.html">Blindaje Atérmico</a>
-<a href="tienda-bindaje-transparente.html">Blindaje Transparente</a>
-<a href="tienda-barrera-antihongo.html">Barrera Antihongo</a>
-</div>
-<a class="mm-link" href="index.html#confianza" onclick="toggleMobileMenu()">Envíos y pagos</a>
-<a class="mm-link" href="index.html#mayoristas" onclick="toggleMobileMenu()">Ventas mayoristas</a>
-<a class="mm-link" href="#footer" onclick="toggleMobileMenu()">Contacto</a>
-</div>
-</nav>
+
+
 <main id="main-store">
 <div class="container">
 <!-- HERO SECTION -->
@@ -1411,7 +1410,7 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 </figure><div aria-label="Características destacadas" class="bf-hero-proof"><span>✓ Losa y chapa</span><span>✓ Alta elasticidad</span><span>✓ Repelencia al agua</span><span>✓ Resistencia UV</span></div>
 <!-- Beneficios con Íconos SVG Corregidos a medida -->
 </div>
-</section><section aria-label="Entrega y pago" class="bf-trust-strip"><div class="bf-logistics-row"><span class="bf-logistics-photo"><img alt="" loading="lazy" onerror="this.style.visibility='hidden'" src="assets/images/entrega-en-el-dia.jpg"/></span><div class="bf-logistics-content"><span class="bf-logistics-tag">ENTREGA RÁPIDA</span><strong>ENVÍO GRATIS EN CÓRDOBA</strong><span class="bf-logistics-emphasis">¡Recibilo en el día!</span><p>Pedidos confirmados antes de las 11 h, según disponibilidad. Dentro de Circunvalación y zonas de cobertura.</p></div></div><div class="bf-logistics-row"><span class="bf-logistics-photo"><img alt="" loading="lazy" onerror="this.style.visibility='hidden'" src="assets/images/pago-contra-entrega.jpg"/></span><div class="bf-logistics-content"><strong>PAGÁ CONTRA ENTREGA</strong><p>Coordinamos una franja horaria para recibir tu pedido.</p></div></div></section><section class="bf-finance-banner" aria-label="Promoción de financiación Blindaflex"><img src="assets/images/financiacion-blindaflex-20-y-15-cuotas.png" alt="Opciones de financiación Blindaflex" loading="lazy" decoding="async" onerror="this.closest('.bf-finance-banner').style.display='none'"></section><section aria-labelledby="bf-offer-title" class="bf-finance-offer" id="oferta">
+</section><section aria-label="Entrega y pago" class="bf-trust-strip"><div class="bf-logistics-row"><span class="bf-logistics-photo"><img alt="" loading="lazy" onerror="this.style.visibility='hidden'" src="assets/images/entrega-en-el-dia.jpg"/></span><div class="bf-logistics-content"><span class="bf-logistics-tag">ENTREGA RÁPIDA</span><strong>ENVÍO GRATIS EN CÓRDOBA</strong><span class="bf-logistics-emphasis">¡Recibilo en el día!</span><p>Pedidos confirmados antes de las 11 h, según disponibilidad. Dentro de Circunvalación y zonas de cobertura.</p></div></div><div class="bf-logistics-row"><span class="bf-logistics-photo"><img alt="" loading="lazy" onerror="this.style.visibility='hidden'" src="assets/images/pago-contra-entrega.jpg"/></span><div class="bf-logistics-content"><strong>PAGÁ CONTRA ENTREGA</strong><p>Coordinamos una franja horaria para recibir tu pedido.</p></div></div></section><section aria-label="Promoción de financiación Blindaflex" class="bf-finance-banner"><img alt="Opciones de financiación Blindaflex" decoding="async" loading="lazy" onerror="this.closest('.bf-finance-banner').style.display='none'" src="assets/images/financiacion-blindaflex-20-y-15-cuotas.png"/></section><section aria-labelledby="bf-offer-title" class="bf-finance-offer" id="oferta">
 <header class="bf-finance-head"><span class="bf-eyebrow">BLINDAJE PARA TECHOS · 20 KG</span>
 <h2 id="bf-offer-title">PRECIOS Y FORMAS DE PAGO</h2>
 <p class="bf-finance-intro">¡Elegí la cuota que más te conviene!</p>
@@ -1434,12 +1433,12 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 <div class="bf-compare-frame"><div class="comparer-container" id="comparer-container">
 <img alt="Antes" class="comparer-img-before" src="assets/images/techo-sin-blindaflex.png"/>
 <div class="comparer-label label-before">SIN BLINDAFLEX</div>
-<img alt="Después" class="comparer-img-after" id="comparer-img-after" src="assets/images/techo-con-blindaflex.png"/>
+<img alt="Después" class="comparer-img-after" id="comparer-img-after" src="assets/images/techo-con-blindaflex.png">
 <div class="comparer-label label-after">CON BLINDAFLEX</div>
 <div class="comparer-divider" id="comparer-divider">
 <div class="comparer-handle" tabindex="0"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path></svg></div>
 </div>
-</div>
+</img></div>
 <div class="comparer-help">←   Deslizá para comparar   →</div></div>
 <p class="bf-compare-note">Imágenes ilustrativas del resultado tras una correcta preparación de la superficie y aplicación de Blindaje para Techos.</p>
 </section></div><section aria-labelledby="bf-factory-title" class="bf-factory-section">
