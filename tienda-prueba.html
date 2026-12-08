@@ -1319,7 +1319,7 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 #main-store .bf-wa-direct-btn{max-width:570px;min-height:56px;padding:14px 15px!important;border-radius:11px;background:#087d43!important;font-size:clamp(16px,3vw,19px)!important;font-weight:850!important;box-shadow:0 3px 7px rgba(0,0,0,.08)}
 #main-store .bf-wa-direct-btn:hover,#main-store .bf-wa-direct-btn:focus-visible{background:#056936!important}
 #main-store .bf-wa-direct .bf-wa-reassurance{max-width:590px;margin:13px auto 0!important;color:#34434a;font-size:14px;line-height:1.45}
-</style></head>
+</style><style id="bf-cart-removed">header .cart-btn,header .cart-count{display:none!important}</style></head>
 <body>
 <!-- HEADER -->
 <header>
@@ -1334,10 +1334,7 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 <a href="index.html#confianza">Envíos y pagos</a>
 <a href="#footer">Contacto</a>
 </nav>
-<button aria-label="Ver mi pedido" class="cart-btn" onclick="appPricing.openCart()">
-<svg height="28" viewbox="0 0 24 24" width="28"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"></path></svg>
-<span class="cart-count" id="cart-counter">0</span>
-</button>
+
 </div>
 </header>
 <div class="mobile-menu-overlay" id="mobile-overlay" onclick="toggleMobileMenu()"></div>
@@ -1393,7 +1390,7 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 </figure><div aria-label="Características destacadas" class="bf-hero-proof"><span>✓ Losa y chapa</span><span>✓ Alta elasticidad</span><span>✓ Repelencia al agua</span><span>✓ Resistencia UV</span></div>
 <!-- Beneficios con Íconos SVG Corregidos a medida -->
 </div>
-</section><section aria-label="Entrega y pago" class="bf-trust-strip"><div class="bf-logistics-row"><span class="bf-logistics-photo"><img alt="" loading="lazy" onerror="this.style.visibility='hidden'" src="assets/images/entrega-en-el-dia.png"/></span><div class="bf-logistics-content"><span class="bf-logistics-tag">ENTREGA RÁPIDA</span><strong>ENVÍO GRATIS EN CÓRDOBA</strong><span class="bf-logistics-emphasis">¡Recibilo en el día!</span><p>Pedidos confirmados antes de las 11 h, según disponibilidad. Dentro de Circunvalación y zonas de cobertura.</p></div></div><div class="bf-logistics-row"><span class="bf-logistics-photo"><img alt="" loading="lazy" onerror="this.style.visibility='hidden'" src="assets/images/pago-contra-entrega.png"/></span><div class="bf-logistics-content"><strong>PAGÁ CONTRA ENTREGA</strong><p>Coordinamos una franja horaria para recibir tu pedido.</p></div></div></section><section aria-labelledby="bf-offer-title" class="bf-finance-offer" id="oferta">
+</section><section aria-label="Entrega y pago" class="bf-trust-strip"><div class="bf-logistics-row"><span class="bf-logistics-photo"><img alt="" loading="lazy" onerror="this.style.visibility='hidden'" src="assets/images/entrega-en-el-dia.jpg"/></span><div class="bf-logistics-content"><span class="bf-logistics-tag">ENTREGA RÁPIDA</span><strong>ENVÍO GRATIS EN CÓRDOBA</strong><span class="bf-logistics-emphasis">¡Recibilo en el día!</span><p>Pedidos confirmados antes de las 11 h, según disponibilidad. Dentro de Circunvalación y zonas de cobertura.</p></div></div><div class="bf-logistics-row"><span class="bf-logistics-photo"><img alt="" loading="lazy" onerror="this.style.visibility='hidden'" src="assets/images/pago-contra-entrega.jpg"/></span><div class="bf-logistics-content"><strong>PAGÁ CONTRA ENTREGA</strong><p>Coordinamos una franja horaria para recibir tu pedido.</p></div></div></section><section aria-labelledby="bf-offer-title" class="bf-finance-offer" id="oferta">
 <header class="bf-finance-head"><span class="bf-eyebrow">BLINDAJE PARA TECHOS · 20 KG</span>
 <h2 id="bf-offer-title">PRECIOS Y FORMAS DE PAGO</h2>
 <p class="bf-finance-intro">¡Elegí la cuota que más te conviene!</p>
@@ -1402,7 +1399,7 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 <div class="bf-cash-banner-info"><span>PAGO DE CONTADO</span><strong id="bf-offer-cash">Consultando...</strong><small>Efectivo, transferencia, débito o prepaga</small></div>
 </div><div class="bf-finance-reference">Precio de lista: <strong id="bf-regular-price">Consultando...</strong></div><div aria-live="polite" class="bf-finance-list" id="bf-finance-list"><p class="bf-finance-loading">Cargando cuotas y promociones...</p></div>
 <p class="bf-finance-conditions">Cuotas sin interés según tarjeta y banco. Promociones sujetas a disponibilidad y autorización de la operación.</p>
-</section><section aria-labelledby="bf-wa-direct-title" class="bf-wa-direct"><h2 id="bf-wa-direct-title">HACÉ TU PEDIDO POR WHATSAPP</h2><p class="bf-wa-intro">Elegí la forma de pago que más te convenga y escribinos para coordinar tu compra.</p><a class="bf-wa-direct-btn" data-bf-event="whatsapp_direct_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos." rel="noopener noreferrer" target="_blank">HACER MI PEDIDO POR WHATSAPP</a><p class="bf-wa-reassurance">Te asesoramos, confirmamos la disponibilidad y coordinamos la entrega. En Córdoba, pagás cuando recibís.</p></section><section aria-labelledby="tech-calc-title" class="tech-calculator section-gap">
+</section><section aria-labelledby="bf-wa-direct-title" class="bf-wa-direct"><h2 id="bf-wa-direct-title">HACÉ TU PEDIDO POR WHATSAPP</h2><p class="bf-wa-intro">Hacé tu pedido directamente por WhatsApp. Te ayudamos con las opciones de pago y coordinamos la entrega.</p><a class="bf-wa-direct-btn" data-bf-event="whatsapp_direct_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos." rel="noopener noreferrer" target="_blank">PEDIR POR WHATSAPP</a><p class="bf-wa-reassurance">Te asesoramos, confirmamos la disponibilidad y coordinamos la entrega. En Córdoba, pagás cuando recibís.</p></section><section aria-labelledby="tech-calc-title" class="tech-calculator section-gap">
 <h2 id="tech-calc-title">¿CUÁNTA MEMBRANA NECESITÁS?</h2>
 <p>Ingresá los m² de tu techo y conocé cuántos baldes de 20 kg necesitás.</p>
 <div class="tech-calc-input"><label for="calc-area">Superficie de tu techo</label><div class="tech-calc-field"><input id="calc-area" inputmode="decimal" min="1" oninput="appPricing.calculateSurface()" placeholder="Ej.: 40" step="1" type="number"/><span>m²</span></div></div>
