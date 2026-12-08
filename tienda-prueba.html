@@ -1319,7 +1319,13 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 #main-store .bf-wa-direct-btn{max-width:570px;min-height:56px;padding:14px 15px!important;border-radius:11px;background:#087d43!important;font-size:clamp(16px,3vw,19px)!important;font-weight:850!important;box-shadow:0 3px 7px rgba(0,0,0,.08)}
 #main-store .bf-wa-direct-btn:hover,#main-store .bf-wa-direct-btn:focus-visible{background:#056936!important}
 #main-store .bf-wa-direct .bf-wa-reassurance{max-width:590px;margin:13px auto 0!important;color:#34434a;font-size:14px;line-height:1.45}
-</style><style id="bf-cart-removed">header .cart-btn,header .cart-count{display:none!important}</style></head>
+</style><style id="bf-cart-removed">header .cart-btn,header .cart-count{display:none!important}</style><style>
+/* Banner entre beneficios de entrega y precios, sin alterar el resto de la tienda. */
+#main-store .bf-finance-banner{width:min(900px,calc(100% - 24px));margin:0 auto 28px;text-align:center}
+#main-store .bf-finance-banner img{display:block;width:100%;height:auto;object-fit:contain;border-radius:12px}
+@media(max-width:600px){#main-store .bf-finance-banner{width:calc(100% - 24px);margin-bottom:22px}}
+</style>
+</head>
 <body>
 <!-- HEADER -->
 <header>
@@ -1390,7 +1396,7 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 </figure><div aria-label="Características destacadas" class="bf-hero-proof"><span>✓ Losa y chapa</span><span>✓ Alta elasticidad</span><span>✓ Repelencia al agua</span><span>✓ Resistencia UV</span></div>
 <!-- Beneficios con Íconos SVG Corregidos a medida -->
 </div>
-</section><section aria-label="Entrega y pago" class="bf-trust-strip"><div class="bf-logistics-row"><span class="bf-logistics-photo"><img alt="" loading="lazy" onerror="this.style.visibility='hidden'" src="assets/images/entrega-en-el-dia.jpg"/></span><div class="bf-logistics-content"><span class="bf-logistics-tag">ENTREGA RÁPIDA</span><strong>ENVÍO GRATIS EN CÓRDOBA</strong><span class="bf-logistics-emphasis">¡Recibilo en el día!</span><p>Pedidos confirmados antes de las 11 h, según disponibilidad. Dentro de Circunvalación y zonas de cobertura.</p></div></div><div class="bf-logistics-row"><span class="bf-logistics-photo"><img alt="" loading="lazy" onerror="this.style.visibility='hidden'" src="assets/images/pago-contra-entrega.jpg"/></span><div class="bf-logistics-content"><strong>PAGÁ CONTRA ENTREGA</strong><p>Coordinamos una franja horaria para recibir tu pedido.</p></div></div></section><section aria-labelledby="bf-offer-title" class="bf-finance-offer" id="oferta">
+</section><section aria-label="Entrega y pago" class="bf-trust-strip"><div class="bf-logistics-row"><span class="bf-logistics-photo"><img alt="" loading="lazy" onerror="this.style.visibility='hidden'" src="assets/images/entrega-en-el-dia.jpg"/></span><div class="bf-logistics-content"><span class="bf-logistics-tag">ENTREGA RÁPIDA</span><strong>ENVÍO GRATIS EN CÓRDOBA</strong><span class="bf-logistics-emphasis">¡Recibilo en el día!</span><p>Pedidos confirmados antes de las 11 h, según disponibilidad. Dentro de Circunvalación y zonas de cobertura.</p></div></div><div class="bf-logistics-row"><span class="bf-logistics-photo"><img alt="" loading="lazy" onerror="this.style.visibility='hidden'" src="assets/images/pago-contra-entrega.jpg"/></span><div class="bf-logistics-content"><strong>PAGÁ CONTRA ENTREGA</strong><p>Coordinamos una franja horaria para recibir tu pedido.</p></div></div></section><section class="bf-finance-banner" aria-label="Promoción de financiación Blindaflex"><img src="assets/images/financiacion-blindaflex-20-y-15-cuotas.png" alt="Opciones de financiación Blindaflex" loading="lazy" decoding="async" onerror="this.closest('.bf-finance-banner').style.display='none'"></section><section aria-labelledby="bf-offer-title" class="bf-finance-offer" id="oferta">
 <header class="bf-finance-head"><span class="bf-eyebrow">BLINDAJE PARA TECHOS · 20 KG</span>
 <h2 id="bf-offer-title">PRECIOS Y FORMAS DE PAGO</h2>
 <p class="bf-finance-intro">¡Elegí la cuota que más te conviene!</p>
