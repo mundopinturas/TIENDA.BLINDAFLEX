@@ -1,7 +1,7 @@
 
 <html lang="es-AR">
 <head>
-<meta charset="utf-8"/>
+<meta charset="utf-8"/><meta content="light" name="color-scheme"/>
 <meta content="width=device-width, initial-scale=1.0, maximum-scale=5.0" name="viewport"/>
 <!-- SEO OPTIMIZADO -->
 <title>Membrana Líquida para Techos | Blindaje para Techos – Blindaflex</title>
@@ -1199,6 +1199,28 @@ html{scroll-behavior:smooth;scroll-padding-top:86px}
 #main-store .bf-cash-banner button{font-size:13px;min-height:40px;padding:8px 10px}
 @media(min-width:750px){#main-store .bf-finance-list{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}#main-store .bf-plan-row{padding:17px 0}}
 
+
+/* Ajustes de conversión y compatibilidad visual en móviles */
+:root,html,body { color-scheme:light!important; }
+html { background:#ffffff!important; }
+body,#main-store { background:#ffffff!important; color:#071a24; }
+#main-store .bf-finance-offer { background:#ffffff!important; }
+#main-store .bf-plan-row { box-sizing:border-box; padding:12px 13px 11px; margin:0 0 9px; border:1px solid #d7e3e6; border-radius:11px; background:#f8fbfc!important; transition:border-color .15s,background .15s; }
+#main-store .bf-plan-row:focus-within { border-color:#00afc6; background:#edf9fb!important; }
+#main-store .bf-plan-top { margin-bottom:5px; gap:10px; }
+#main-store .bf-plan-logo { width:76px; min-width:76px; height:37px; }
+#main-store .bf-plan-middle { gap:7px; }
+#main-store .bf-plan-bottom { margin-top:3px; }
+#main-store .bf-plan-change { margin-top:7px; }
+#main-store .bf-plan-change label { font-size:14px; }
+#main-store .bf-plan-change select { height:39px; }
+#main-store .bf-plan-choose { min-height:37px; margin-top:7px; padding:6px 10px; background:#fff; }
+#main-store .bf-cash-banner { margin:12px 0 9px; border:2px solid #b8dde2; background:#e9f8fa!important; }
+#main-store .bf-finance-reference { margin:0 0 13px; }
+#main-store .bf-finance-list { gap:0; }
+#main-store .bf-factory-section { background:#fff!important; }
+#main-store .bf-factory-section img { background:#fff; }
+@media(min-width:750px){#main-store .bf-finance-list{column-gap:12px;row-gap:0}#main-store .bf-plan-row{margin-bottom:12px}}
 </style></head>
 <body>
 <!-- HEADER -->
@@ -1277,14 +1299,14 @@ html{scroll-behavior:smooth;scroll-padding-top:86px}
 <header class="bf-finance-head"><span class="bf-eyebrow">BLINDAJE PARA TECHOS · 20 KG</span>
 <h2 id="bf-offer-title">PRECIOS Y FORMAS DE PAGO</h2>
 <p class="bf-finance-intro">¡Elegí la cuota que más te conviene!</p>
-<div class="bf-finance-reference">Precio de lista: <strong id="bf-regular-price">Consultando...</strong></div>
+
 </header>
-<div aria-live="polite" class="bf-finance-list" id="bf-finance-list"><p class="bf-finance-loading">Cargando cuotas y promociones...</p></div>
-<p class="bf-finance-conditions">Cuotas sin interés según tarjeta y banco. Promociones sujetas a disponibilidad y autorización de la operación.</p>
 <div class="bf-cash-banner"><span class="bf-cash-banner-badge">20% OFF</span>
 <div class="bf-cash-banner-info"><span>PAGO DE CONTADO</span><strong id="bf-offer-cash">Consultando...</strong><small>Efectivo, transferencia, débito o prepaga</small></div>
 <button onclick="appPricing.selectOfferCash()" type="button">Elegir contado</button>
-</div>
+</div><div class="bf-finance-reference">Precio de lista: <strong id="bf-regular-price">Consultando...</strong></div><div aria-live="polite" class="bf-finance-list" id="bf-finance-list"><p class="bf-finance-loading">Cargando cuotas y promociones...</p></div>
+<p class="bf-finance-conditions">Cuotas sin interés según tarjeta y banco. Promociones sujetas a disponibilidad y autorización de la operación.</p>
+
 </section><section aria-labelledby="bf-wa-direct-title" class="bf-wa-direct"><h2 id="bf-wa-direct-title">¿QUERÉS HACER TU PEDIDO DIRECTAMENTE POR WHATSAPP?</h2><a class="bf-wa-direct-btn" data-bf-event="whatsapp_direct_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos." rel="noopener noreferrer" target="_blank"><span aria-hidden="true">✆</span> HACÉ TU PEDIDO POR WHATSAPP</a><p>Te ayudamos a elegir y coordinamos la entrega.</p></section><div class="tech-buy-layout"> <div class="buy-wrapper" id="compra">
 <div class="pricing-loader" id="pricing-loader">
 <div class="spinner"></div>
@@ -1713,8 +1735,8 @@ html{scroll-behavior:smooth;scroll-padding-top:86px}
                     <div class="bf-plan-top"><div class="bf-plan-logo" aria-label="${g.name}">${brand}</div><div class="bf-plan-identity"><strong>${g.name}</strong><small>${g.sub}</small></div></div>
                     <div class="bf-plan-middle"><div class="bf-plan-main"><span class="bf-plan-count">${max} cuotas sin interés de</span><strong class="bf-plan-installment">${fmtMoney(total/max)}</strong></div><span class="bf-plan-off" ${pct?'':'hidden'}>${pct}% OFF</span></div>
                     <div class="bf-plan-bottom"><span class="bf-plan-total">Total: <strong>${fmtMoney(total)}</strong></span><span class="bf-plan-old" ${pct?'':'hidden'}>Antes <s>${fmtMoney(basePrice)}</s></span></div>
-                    <div class="bf-plan-change"><label for="bf-plan-qty-${idx}">¿Preferís menos cuotas?</label><select id="bf-plan-qty-${idx}" aria-label="Cantidad de cuotas ${g.name}" onchange="appPricing.previewOfferPlan(${idx},this.value)">${options}</select></div>
-                    <button type="button" class="bf-plan-choose" onclick="appPricing.choosePreviewOffer(${idx})">Armar pedido con esta financiación <span aria-hidden="true">›</span></button>
+                    <div class="bf-plan-change"><label for="bf-plan-qty-${idx}">Descubrí más descuentos</label><select id="bf-plan-qty-${idx}" aria-label="Cantidad de cuotas ${g.name}" onchange="appPricing.previewOfferPlan(${idx},this.value)">${options}</select></div>
+                    <button type="button" class="bf-plan-choose" onclick="appPricing.choosePreviewOffer(${idx})">Elegir esta financiación <span aria-hidden="true">›</span></button>
                 </article>`;
             }).join('');
             const regular=document.getElementById('bf-regular-price');
