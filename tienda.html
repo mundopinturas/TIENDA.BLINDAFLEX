@@ -1366,18 +1366,24 @@ header .bf-header-trust svg {flex:none;}
 header .header-content{display:grid!important;grid-template-columns:1fr auto 1fr!important;align-items:center!important;}
 header .header-content>.logo{grid-column:2!important;justify-self:center!important;}
 header .header-content>.bf-header-trust{grid-column:3!important;justify-self:end!important;}
+</style><style id="bf-android-render-stability-v16">
+/* Reducir capas aceleradas y repintados costosos en navegadores Android. */
+html { scroll-behavior:auto!important; }
+#bf-vcarousel, #bf-vcarousel .bf-vslide {will-change:auto!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;}
+#bf-vcarousel .bf-vslide {transition:none!important;}
+#bf-vcarousel video {filter:none!important;-webkit-filter:none!important;mix-blend-mode:normal!important;backface-visibility:visible!important;}
+#main-store .tech-sticky-bar, .tech-sticky-bar {transition:none!important;will-change:auto!important;filter:none!important;backdrop-filter:none!important;}
+#main-store .bf-vbtn,#main-store .bf-sound,.pricing-loader {backdrop-filter:none!important;-webkit-backdrop-filter:none!important;}
+/* Los elementos de interfaz no deben superponer una capa oscura al contenido. */
+#cart-overlay,#mobile-overlay {display:none!important;}
 </style></head>
 <body>
 <!-- HEADER -->
 <header>
 <div class="container header-content">
-
 <a class="logo" href="#main-store"><img alt="BLINDAFLEX" src="assets/images/logo.png"/></a>
-
 <div aria-label="Pago al recibir" class="bf-header-trust"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="22"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path><path d="m9 12 2 2 4-4"></path></svg><span>PAGO AL<br/>RECIBIR</span></div></div>
 </header>
-
-
 <main id="main-store">
 <div class="container">
 <!-- HERO SECTION -->
@@ -1433,12 +1439,12 @@ header .header-content>.bf-header-trust{grid-column:3!important;justify-self:end
 <div class="bf-compare-frame"><div class="comparer-container" id="comparer-container">
 <img alt="Antes" class="comparer-img-before" src="assets/images/techo-sin-blindaflex.png"/>
 <div class="comparer-label label-before">SIN BLINDAFLEX</div>
-<img alt="Después" class="comparer-img-after" id="comparer-img-after" src="assets/images/techo-con-blindaflex.png">
+<img alt="Después" class="comparer-img-after" id="comparer-img-after" src="assets/images/techo-con-blindaflex.png"/>
 <div class="comparer-label label-after">CON BLINDAFLEX</div>
 <div class="comparer-divider" id="comparer-divider">
 <div class="comparer-handle" tabindex="0"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path></svg></div>
 </div>
-</img></div>
+</div>
 <div class="comparer-help">←   Deslizá para comparar   →</div></div>
 <p class="bf-compare-note">Imágenes ilustrativas del resultado tras una correcta preparación de la superficie y aplicación de Blindaje para Techos.</p>
 </section></div><section aria-labelledby="bf-factory-title" class="bf-factory-section">
@@ -1602,7 +1608,7 @@ header .header-content>.bf-header-trust{grid-column:3!important;justify-self:end
 </div>
 </div></div>
 <section class="bf-order-end bf-more-videos"><h2>¿Listo para proteger tu techo?</h2><p>Hacé tu pedido sin pagar por adelantado.</p><a class="bf-direct-order" data-bf-event="whatsapp_order" href="https://wa.me/5493512661626?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Blindaje%20para%20Techos.%20%C2%BFMe%20pueden%20asesorar%3F" rel="noopener noreferrer" target="_blank">Hacer mi pedido por WhatsApp</a><a href="#oferta" style="text-decoration:underline;font-weight:800">Volver a precios y financiación</a></section>
-<section aria-labelledby="bf-pa-title" class="bf-pa-card bf-pa-anchor" id="pintores-asociados" style="width:100%;max-width:none;"><div><h2 id="bf-pa-title">¿Sos pintor o aplicador?</h2><p>Tenemos beneficios exclusivos para profesionales como vos.</p></div><a class="bf-pa-cta" href="https://wa.me/5493512661626?text=Hola%2C%20soy%20pintor/aplicador%20y%20me%20interesa%20formar%20parte%20del%20Programa%20de%20Pintores%20Asociados%20Blindaflex.%20Quisiera%20recibir%20m%C3%A1s%20informaci%C3%B3n%20sobre%20c%C3%B3mo%20funciona%20y%20cu%C3%A1les%20son%20los%20beneficios.%20%C2%A1Gracias%21" rel="noopener noreferrer" target="_blank">QUIERO SER PINTOR ASOCIADO</a></section>
+
 </main>
 <div class="tech-sticky-bar" id="tech-sticky-bar"><strong>BLINDAJE PARA TECHOS</strong><a href="#oferta">VER CUOTAS</a></div>
 <!-- FOOTER -->
