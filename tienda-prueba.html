@@ -1267,6 +1267,18 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
   #main-store .bf-plan-row {padding-bottom:11px!important;}
 }
 </style>
+
+<style id="bf-overlay-stability-fix">
+/* La capa oscura solo puede existir mientras su panel correspondiente esté realmente abierto. */
+#cart-overlay, #mobile-overlay { -webkit-backdrop-filter:none!important; backdrop-filter:none!important; transition:none!important; }
+body:not(:has(#cart-drawer.open)) #cart-overlay { display:none!important; }
+body:has(#cart-drawer.open) #cart-overlay { display:block; }
+body:not(:has(#mobile-menu.active)) #mobile-overlay { display:none!important; }
+body:has(#mobile-menu.active) #mobile-overlay { display:block; }
+/* Mejor legibilidad de la etiqueta promocional sin desproporcionarla. */
+#main-store .bf-plan-off {font-size:15px!important; padding:7px 10px!important; border-radius:7px!important; line-height:1.2!important; letter-spacing:.01em; box-shadow:0 1px 3px rgba(246,90,3,.14);}
+#main-store .bf-plan-off[hidden] {display:none!important;}
+</style>
 </head>
 <body>
 <!-- HEADER -->
@@ -2978,6 +2990,16 @@ let start=null;swipe.addEventListener('touchstart',e=>{const t=e.changedTouches[
 dialog.querySelector('button').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{player.replaceChildren();if(trigger)trigger.focus();});
 document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a||!a.href.startsWith('https://wa.me/'))return;window.bfTrackEvent(a.dataset.bfEvent||'whatsapp_assistance');});
 })();
+</script>
+<script id="bf-overlay-restore-fix">
+window.addEventListener('pageshow', function () {
+  var drawer=document.getElementById('cart-drawer');
+  var overlay=document.getElementById('cart-overlay');
+  var menu=document.getElementById('mobile-menu');
+  var menuOverlay=document.getElementById('mobile-overlay');
+  if(overlay && (!drawer || !drawer.classList.contains('open'))) overlay.classList.remove('open');
+  if(menuOverlay && (!menu || !menu.classList.contains('active'))) menuOverlay.classList.remove('active');
+});
 </script>
 </body>
 </html>
