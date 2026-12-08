@@ -1221,7 +1221,19 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 #main-store .bf-factory-section { background:#fff!important; }
 #main-store .bf-factory-section img { background:#fff; }
 @media(min-width:750px){#main-store .bf-finance-list{column-gap:12px;row-gap:0}#main-store .bf-plan-row{margin-bottom:12px}}
-</style></head>
+</style><style>
+/* Refinamiento de precios: opciones informativas, bien delimitadas y sin CTA individual. */
+#main-store .bf-finance-head { text-align:center!important; padding:8px 8px 0!important; }
+#main-store .bf-finance-head h2 { text-align:center!important; margin:12px auto 12px!important; line-height:1.25!important; }
+#main-store .bf-finance-intro { margin:0 auto 20px!important; line-height:1.5!important; }
+#main-store .bf-cash-banner { margin-top:7px!important; }
+#main-store .bf-finance-list { gap:12px!important; }
+#main-store .bf-plan-row { border:1.5px solid #b8cdd3!important; border-left:4px solid #00afc6!important; border-radius:12px!important; background:#f5f9fa!important; box-shadow:0 2px 7px rgba(7,26,36,.055)!important; padding:13px 14px 12px!important; margin:0!important; }
+#main-store .bf-plan-row:focus-within { border-color:#008fa3!important; border-left-color:#008fa3!important; background:#eaf8fa!important; }
+#main-store .bf-plan-row .bf-plan-change { margin-bottom:0!important; }
+@media(max-width:749px){#main-store .bf-finance-list { display:flex!important; flex-direction:column!important; gap:11px!important; }}
+</style>
+</head>
 <body>
 <!-- HEADER -->
 <header>
@@ -1303,7 +1315,7 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
 </header>
 <div class="bf-cash-banner"><span class="bf-cash-banner-badge">20% OFF</span>
 <div class="bf-cash-banner-info"><span>PAGO DE CONTADO</span><strong id="bf-offer-cash">Consultando...</strong><small>Efectivo, transferencia, débito o prepaga</small></div>
-<button onclick="appPricing.selectOfferCash()" type="button">Elegir contado</button>
+
 </div><div class="bf-finance-reference">Precio de lista: <strong id="bf-regular-price">Consultando...</strong></div><div aria-live="polite" class="bf-finance-list" id="bf-finance-list"><p class="bf-finance-loading">Cargando cuotas y promociones...</p></div>
 <p class="bf-finance-conditions">Cuotas sin interés según tarjeta y banco. Promociones sujetas a disponibilidad y autorización de la operación.</p>
 
@@ -1736,7 +1748,7 @@ body,#main-store { background:#ffffff!important; color:#071a24; }
                     <div class="bf-plan-middle"><div class="bf-plan-main"><span class="bf-plan-count">${max} cuotas sin interés de</span><strong class="bf-plan-installment">${fmtMoney(total/max)}</strong></div><span class="bf-plan-off" ${pct?'':'hidden'}>${pct}% OFF</span></div>
                     <div class="bf-plan-bottom"><span class="bf-plan-total">Total: <strong>${fmtMoney(total)}</strong></span><span class="bf-plan-old" ${pct?'':'hidden'}>Antes <s>${fmtMoney(basePrice)}</s></span></div>
                     <div class="bf-plan-change"><label for="bf-plan-qty-${idx}">Descubrí más descuentos</label><select id="bf-plan-qty-${idx}" aria-label="Cantidad de cuotas ${g.name}" onchange="appPricing.previewOfferPlan(${idx},this.value)">${options}</select></div>
-                    <button type="button" class="bf-plan-choose" onclick="appPricing.choosePreviewOffer(${idx})">Elegir esta financiación <span aria-hidden="true">›</span></button>
+
                 </article>`;
             }).join('');
             const regular=document.getElementById('bf-regular-price');
