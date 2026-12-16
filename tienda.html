@@ -1390,6 +1390,26 @@ fbq('init', '1504854331579817');
 fbq('track', 'PageView');
 </script>
 <!-- End Meta Pixel Code -->
+<style id="bf-finance-compact-20261216">
+#main-store .bf-finance-head{padding:0!important;height:auto;position:static}
+#main-store .bf-finance-head h2{margin:6px auto!important}
+#main-store .bf-finance-intro{margin:0 auto 9px!important}
+#main-store .bf-finance-reference{margin:4px 0 10px!important;font-size:15px}
+#main-store .bf-finance-list{gap:8px!important}
+#main-store .bf-plan-row{padding:0 10px 7px!important}
+#main-store .bf-plan-top{margin:0 -10px 4px!important;padding:4px 10px;gap:8px!important}
+#main-store .bf-plan-logo{height:30px}
+#main-store .bf-plan-identity strong{font-size:18px!important}
+#main-store .bf-plan-identity small,#main-store .bf-plan-row[data-card="Visa"] .bf-plan-identity small{font-size:14px!important}
+#main-store .bf-plan-main{gap:4px 8px}
+#main-store .bf-plan-count{font-size:16px!important}
+#main-store .bf-plan-bottom{margin-top:2px!important;font-size:15px;color:#34434a}
+#main-store .bf-plan-change{margin-top:4px!important;padding-top:4px;gap:6px}
+#main-store .bf-plan-change label{font-size:15px!important}
+#main-store .bf-plan-change select{width:160px;max-width:58%;height:44px;font-size:16px;padding:3px 5px}
+#main-store .bf-plan-scale{font-size:15px;font-weight:750;color:#34434a;line-height:1.35;margin-top:4px}
+#main-store .bf-finance-conditions{margin-top:8px;font-size:14px}
+</style>
 </head>
 <body>
 <!-- Meta Pixel fallback -->
@@ -1558,7 +1578,7 @@ src="https://www.facebook.com/tr?id=1504854331579817&ev=PageView&noscript=1"
 <option disabled="" selected="" value="">Seleccioná las cuotas</option>
 </select><span aria-live="polite" class="bf-selected-discount" hidden="" id="bf-selected-discount"></span>
 </div>
-<p class="bf-pay-disclaimer">* Beneficios especiales para Bancor y Santander en Visa y Mastercard.</p>
+<p class="bf-pay-disclaimer">* Beneficios especiales para Bancor en Visa y Mastercard.</p>
 <p class="bf-pay-disclaimer">La aceptación y financiación efectivas están sujetas a la habilitación de la tarjeta y autorización de la operación.</p>
 </div>
 <div class="bf-pay-fields" hidden="" id="bf-debit-fields">
@@ -1723,12 +1743,6 @@ src="https://www.facebook.com/tr?id=1504854331579817&ev=PageView&noscript=1"
                 banks: ['Bancor']
             },
             {
-                id: 'Santander',
-                label: 'Santander',
-                autoBank: 'Santander',
-                banks: ['Santander']
-            },
-            {
                 id: 'Visa',
                 label: 'Visa',
                 autoBank: null,
@@ -1768,9 +1782,8 @@ src="https://www.facebook.com/tr?id=1504854331579817&ev=PageView&noscript=1"
         ],
         scales: {
             cordobesa: [15, 12, 9, 6, 3],
-            santanderVisaMaster: [12, 9, 6, 3],
             naranjaPropia: [6, 3],
-            general: [9, 6, 3],
+            general: [12, 9, 6, 3],
             amex: [10, 9, 6, 3],
             single: [1]
         },
@@ -1782,9 +1795,6 @@ src="https://www.facebook.com/tr?id=1504854331579817&ev=PageView&noscript=1"
             if (!cfg || !cfg.banks.includes(bank)) return [];
             if (cardId === 'Cordobesa' || bank === 'Bancor') return this.scales.cordobesa.slice();
             if (cardId === 'Naranja X') return this.scales.naranjaPropia.slice();
-            if (bank === 'Santander' && ['Visa', 'Mastercard', 'Santander'].includes(cardId)) {
-                return this.scales.santanderVisaMaster.slice();
-            }
             return (cardId === 'American Express' ? this.scales.amex : this.scales.general).slice();
         },
         cardLabel(c) {
@@ -1807,7 +1817,6 @@ src="https://www.facebook.com/tr?id=1504854331579817&ev=PageView&noscript=1"
         if (payment.method === 'credito') {
             // Naranja X: 6 cuotas a precio de lista; 3 cuotas con 10% OFF.
             if (payment.card === 'Naranja X') return Number(payment.installments) === 3 ? 10 : 0;
-            if (Number(payment.installments) === 9 && ['Visa', 'Mastercard'].includes(payment.card) && !['Bancor', 'Santander'].includes(payment.bank)) return 0;
             return BLINDAFLEX_PROMOS.cuotas[Number(payment.installments)] || 0;
         }
         return 0;
@@ -1863,8 +1872,7 @@ src="https://www.facebook.com/tr?id=1504854331579817&ev=PageView&noscript=1"
             state.renderedOfferPrice=basePrice;
             const groups=[
                 {card:'Cordobesa',bank:'Bancor',name:'Cordobesa',sub:'Banco de Córdoba',brand:'cordobesa'},
-                {card:'Santander',bank:'Santander',name:'Santander',sub:'Visa y Mastercard Santander',brand:'santander'},
-                {card:'Visa',bank:'',name:'Visa / Mastercard',sub:'TODOS LOS BANCOS · TODAS LAS TARJETAS VISA Y MASTERCARD',brand:'visa'},
+                {card:'Visa',bank:'',name:'Visa / Mastercard',sub:'Todos los bancos',brand:'visa'},
                 {card:'Naranja X',bank:'Naranja X',name:'Naranja X',sub:'Tarjeta Naranja X',brand:'naranja'}
             ];
             container.innerHTML=groups.map((g,idx)=>{
@@ -1878,7 +1886,8 @@ src="https://www.facebook.com/tr?id=1504854331579817&ev=PageView&noscript=1"
                     <div class="bf-plan-top"><div class="bf-plan-logo" aria-label="${g.name}">${brand}</div><div class="bf-plan-identity"><strong>${g.name}</strong><small>${g.sub}</small></div></div>
                     <div class="bf-plan-middle"><div class="bf-plan-main"><span class="bf-plan-count">${max} cuotas sin interés de</span><strong class="bf-plan-installment">${fmtMoney(total/max)}</strong></div><span class="bf-plan-off" ${pct?'':'hidden'}>${pct}% OFF</span></div>
                     <div class="bf-plan-bottom"><span class="bf-plan-total">Total: <strong>${fmtMoney(total)}</strong></span><span class="bf-plan-old" ${pct?'':'hidden'}>Antes <s>${fmtMoney(basePrice)}</s></span></div>
-                    <div class="bf-plan-change"><label for="bf-plan-qty-${idx}">Descubrí más descuentos</label><select id="bf-plan-qty-${idx}" aria-label="Cantidad de cuotas ${g.name}" onchange="appPricing.previewOfferPlan(${idx},this.value)">${options}</select></div>
+                    ${g.brand==='visa'?'<div class="bf-plan-scale">9 cuotas: 3% OFF · 6 cuotas: 10% OFF · 3 cuotas: 15% OFF</div>':''}
+                    <div class="bf-plan-change"><label for="bf-plan-qty-${idx}">Elegí tus cuotas</label><select id="bf-plan-qty-${idx}" aria-label="Cantidad de cuotas ${g.name}" onchange="appPricing.previewOfferPlan(${idx},this.value)">${options}</select></div>
 
                 </article>`;
             }).join('');
