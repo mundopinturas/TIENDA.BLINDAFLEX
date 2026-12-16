@@ -1407,7 +1407,6 @@ fbq('track', 'PageView');
 #main-store .bf-plan-change{margin-top:4px!important;padding-top:4px;gap:6px}
 #main-store .bf-plan-change label{font-size:15px!important}
 #main-store .bf-plan-change select{width:160px;max-width:58%;height:44px;font-size:16px;padding:3px 5px}
-#main-store .bf-plan-scale{font-size:15px;font-weight:750;color:#34434a;line-height:1.35;margin-top:4px}
 #main-store .bf-finance-conditions{margin-top:8px;font-size:14px}
 </style>
 </head>
@@ -1886,7 +1885,6 @@ src="https://www.facebook.com/tr?id=1504854331579817&ev=PageView&noscript=1"
                     <div class="bf-plan-top"><div class="bf-plan-logo" aria-label="${g.name}">${brand}</div><div class="bf-plan-identity"><strong>${g.name}</strong><small>${g.sub}</small></div></div>
                     <div class="bf-plan-middle"><div class="bf-plan-main"><span class="bf-plan-count">${max} cuotas sin interés de</span><strong class="bf-plan-installment">${fmtMoney(total/max)}</strong></div><span class="bf-plan-off" ${pct?'':'hidden'}>${pct}% OFF</span></div>
                     <div class="bf-plan-bottom"><span class="bf-plan-total">Total: <strong>${fmtMoney(total)}</strong></span><span class="bf-plan-old" ${pct?'':'hidden'}>Antes <s>${fmtMoney(basePrice)}</s></span></div>
-                    ${g.brand==='visa'?'<div class="bf-plan-scale">9 cuotas: 3% OFF · 6 cuotas: 10% OFF · 3 cuotas: 15% OFF</div>':''}
                     <div class="bf-plan-change"><label for="bf-plan-qty-${idx}">Elegí tus cuotas</label><select id="bf-plan-qty-${idx}" aria-label="Cantidad de cuotas ${g.name}" onchange="appPricing.previewOfferPlan(${idx},this.value)">${options}</select></div>
 
                 </article>`;
