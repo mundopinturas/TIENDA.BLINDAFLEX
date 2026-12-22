@@ -1416,6 +1416,21 @@ fbq('track', 'PageView');
 #main-store .bf-plan-bottom{margin-top:0!important}
 #main-store .bf-finance-list{gap:7px!important}
 </style>
+<style id="bf-finance-balanced-v2">
+#main-store .bf-finance-list{gap:12px!important;grid-template-columns:1fr!important}
+#main-store .bf-plan-row{padding:0!important;margin:0!important;overflow:hidden;border-radius:12px!important}
+#main-store .bf-plan-top{margin:0!important;padding:10px 12px!important;gap:10px!important}
+#main-store .bf-plan-identity strong{font-size:17px!important;line-height:1.25!important}
+#main-store .bf-plan-identity small,#main-store .bf-plan-row[data-card="Visa"] .bf-plan-identity small{font-size:12px!important;line-height:1.35!important}
+#main-store .bf-plan-middle{padding:12px!important;display:block!important}
+#main-store .bf-plan-main{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center!important;gap:10px!important;width:100%}
+#main-store .bf-plan-count{font-size:15px!important;line-height:1.35!important;font-weight:700!important}
+#main-store .bf-plan-installment{font-size:clamp(23px,6vw,28px)!important;line-height:1.15!important;white-space:nowrap;text-align:right;letter-spacing:-.5px!important}
+#main-store .bf-plan-bottom{display:none!important}
+#main-store .bf-finance-reference{margin:12px 0 14px!important}
+#main-store .bf-finance-conditions{margin-top:14px!important;line-height:1.5!important}
+@media(max-width:350px){#main-store .bf-plan-middle{padding:10px!important}#main-store .bf-plan-count{font-size:14px!important}#main-store .bf-plan-installment{font-size:21px!important}}
+</style>
 </head>
 <body>
 <!-- Meta Pixel fallback -->
@@ -1874,8 +1889,8 @@ src="https://www.facebook.com/tr?id=1504854331579817&ev=PageView&noscript=1"
                 const brand=g.brand==='visa'?'<span class="bf-brand-visa">VISA</span><span class="bf-brand-master"><i></i><i></i></span>':`<span class="bf-brand-name bf-brand-${g.brand}">${g.name}</span>`;
                 return `<article class="bf-plan-row" data-plan="${idx}" data-card="${g.card}" data-bank="${g.bank}">
                     <div class="bf-plan-top"><div class="bf-plan-logo" aria-label="${g.name}">${brand}</div><div class="bf-plan-identity"><strong>${g.name}</strong><small>${g.sub}</small></div></div>
-                    <div class="bf-plan-middle"><div class="bf-plan-main"><span class="bf-plan-count">Hasta ${max} cuotas sin interés de</span><strong class="bf-plan-installment">${fmtMoney(total/max)}</strong></div></div>
-                    <div class="bf-plan-bottom"><span class="bf-plan-total">Total: <strong>${fmtMoney(total)}</strong></span></div>
+                    <div class="bf-plan-middle"><div class="bf-plan-main"><span class="bf-plan-count">Hasta ${max} cuotas<br>sin interés</span><strong class="bf-plan-installment">${fmtMoney(total/max)}</strong></div></div>
+                    <div class="bf-plan-bottom" hidden><span class="bf-plan-total">Total: <strong>${fmtMoney(total)}</strong></span></div>
 
                 </article>`;
             }).join('');
